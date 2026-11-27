@@ -213,7 +213,27 @@ export function practiceView(ctx) {
 
   function meta(s, extra) {
     const scene = sceneById.get(s.scene);
-    return h('div', { class: 'meta' }, `${scene.title} · ${groupOf(s).title}`, extra ? `　${extra}` : '');
+    return h('div', { class: 'meta-row' },
+      h('div', { class: 'meta' }, `${scene.title} · ${groupOf(s).title}`, extra ? `　${extra}` : ''),
+      h('button', { type: 'button', class: 'easy-btn', disabled: !!ui.busy, onClick: skipEasy }, '太简单，跳过'));
+  }
+
+  // 这句已经完全掌握：以后不再复习，本次练习里它后面的回翻也一起去掉
+  function skipEasy() {
+    const done = session.markEasy();
+    if (!done) return;
+    stop();
+    ui = {};
+    itemKey = '';
+    paint();
+    window.scrollTo(0, 0);
+    ctx.toast('已跳过，这句以后不再复习', {
+      action: '撤销',
+      onAction: () => update(state => {
+        if (done.before) state.cards[done.sid] = { ...done.before, u: Date.now() };
+        else state.cards[done.sid] = { ...state.cards[done.sid], learned: false, easy: false, step: -1, due: '', u: Date.now() };
+      }),
+    });
   }
 
   function typeTag(s) {
@@ -467,6 +487,7 @@ export function practiceView(ctx) {
     const ok = list.filter(r => r.verdict === 'ok').length;
     const meh = list.filter(r => r.verdict === 'meh').length;
     const bad = list.filter(r => r.verdict === 'bad' || r.verdict === 'skip');
+    const easy = list.filter(r => r.verdict === 'easy').length;
     const more = session.kind !== 'test' ? nextNewGroup() : null;
     const body = [
       h('div', { class: 'topbar' }, h('button', { type: 'button', class: 'icon-btn', 'aria-label': '关闭', onClick: leave }, icon.close()), h('div'), h('div', { class: 'count' })),
@@ -479,6 +500,7 @@ export function practiceView(ctx) {
     if (session.kind === 'test') {
       body.push(h('p', { class: 'note' }, '答对的句子已经算学过，一周后再考。没答对的留在场景里，以后正式学。'));
     }
+    if (easy) body.push(h('p', { class: 'note' }, `跳过了 ${easy} 句太简单的，它们以后不再复习。想恢复可以去“我的 → 跳过的句子”。`));
     if (bad.length) {
       body.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '这几句要再练'),
         h('div', { class: 'list' }, bad.map(r => {

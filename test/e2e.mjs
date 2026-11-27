@@ -185,7 +185,7 @@ async function staticFlow(browser) {
   await shot(page, 'scene');
   await page.locator('.sentence-row').first().click();
   await page.waitForSelector('.words');
-  await page.click('.flag');
+  await page.click('.flag:not(.easy-toggle)');
   await page.waitForSelector('.flag.on');
   await shot(page, 'sentence');
   assert.equal(Object.keys((await state(page)).flags).length, 1, '标记了一句有问题');
@@ -241,6 +241,37 @@ async function staticFlow(browser) {
   assert.equal(Object.keys(exported.state.cards).length, Object.keys((await state(page)).cards).length);
   await page.click('.seg-btn >> text=深色');
   step('进度、生词本、语法本、设置、浅色外观、导出');
+
+  // 太简单，跳过：这句不再复习，本次练习里它后面的回翻也去掉；可以撤销，也可以在“跳过的句子”里恢复
+  await page.goto(pathToFileURL(join(dist, 'static.html')).href + '#library');
+  await page.waitForSelector('h1:has-text("句库")');
+  await page.locator('.scene-row').nth(2).locator('.scene-main').click();
+  await page.click('text=学这个场景');
+  await page.waitForSelector('.stepper');
+  const firstItem = await current(page);
+  const queueBefore = await page.evaluate(() => window.__nihongo.session().queue.length);
+  await page.click('.easy-btn');
+  await page.waitForSelector('.toast-action');
+  await shot(page, 'easy-toast');
+  st = await state(page);
+  assert.equal(st.cards[firstItem.sid].easy, true, '跳过的句子标记为太简单');
+  assert.equal(await page.evaluate(() => window.__nihongo.session().queue.length), queueBefore - 2, '学新句和之后的回翻都去掉了');
+  assert.notEqual((await current(page)).sid, firstItem.sid);
+  await page.click('.toast-action');
+  st = await state(page);
+  assert.ok(!st.cards[firstItem.sid] || !st.cards[firstItem.sid].easy, '撤销后恢复原样');
+  const secondItem = await current(page);
+  await page.click('.easy-btn');
+  await page.click('.topbar .icon-btn');
+  await page.goto(pathToFileURL(join(dist, 'static.html')).href + '#easy');
+  await page.waitForSelector('.vocab-row');
+  await shot(page, 'easy-list');
+  await page.click('.vocab-row >> text=恢复');
+  await page.waitForSelector('text=练习时觉得某句已经完全掌握');
+  st = await state(page);
+  assert.equal(st.cards[secondItem.sid].easy, undefined, '在列表里恢复后重新复习');
+  assert.equal(st.cards[secondItem.sid].learned, true);
+  step('太简单可以跳过，能撤销，也能在“跳过的句子”里恢复');
 
   assert.deepEqual(problems, []);
   await context.close();

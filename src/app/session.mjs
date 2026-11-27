@@ -1,7 +1,7 @@
 // 一次练习（一组）的编排：出哪些句子、按什么顺序、每句的结果怎么记。
 import { scenes, sceneById, sentenceById, allSentences } from './data.mjs';
 import { getState, update, card, today } from './store.mjs';
-import { isDue, isMastered, schedule } from '../shared/srs.mjs';
+import { isDue, isMastered, schedule, markEasy } from '../shared/srs.mjs';
 import { plain } from '../shared/ruby.mjs';
 
 export const GROUP_SIZE = 5;
@@ -80,6 +80,18 @@ class Session {
 
   advance() {
     this.i += 1;
+  }
+
+  // “太简单，跳过”：这句算已掌握、不再复习；本次练习里它剩下的项目（比如学完后的回翻）一起去掉。
+  // 去掉当前项以后，this.i 已经指向下一项，不用再 advance()。返回原来的卡片，用于撤销。
+  markEasy() {
+    const item = this.current;
+    if (!item) return null;
+    const before = getState().cards[item.sid];
+    update(state => { state.cards[item.sid] = markEasy(state.cards[item.sid]); });
+    this.queue = [...this.queue.slice(0, this.i), ...this.queue.slice(this.i).filter(q => q.sid !== item.sid)];
+    this.results.push({ sid: item.sid, verdict: 'easy', mode: item.mode });
+    return { sid: item.sid, before };
   }
 
   // 记下一句的结果并安排下次复习。types 是错误类别，vocab 是要加入生词本的词。

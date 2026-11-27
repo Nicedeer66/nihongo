@@ -37,6 +37,7 @@ export function sanitizeState(raw) {
         u: Number.isFinite(c.u) ? c.u : 0,
       };
       if (c.want) card.want = true;
+      if (c.easy) card.easy = true;
       out.cards[sid] = card;
     }
   }

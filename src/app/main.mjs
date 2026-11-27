@@ -7,7 +7,7 @@ import { initPlatform, MODE } from './platform.mjs';
 import { onAudioChange, stop } from './audio.mjs';
 import { practiceView } from './practice.mjs';
 import { noteHash } from './nav.mjs';
-import { todayView, libraryView, sceneView, sentenceView, meView, vocabView, grammarView, settingsView, loginView, flagsView } from './views.mjs';
+import { todayView, libraryView, sceneView, sentenceView, meView, vocabView, grammarView, settingsView, loginView, flagsView, easyView } from './views.mjs';
 
 const app = document.getElementById('app');
 const VIEWS = {
@@ -18,6 +18,7 @@ const VIEWS = {
   me: meView,
   vocab: vocabView,
   flags: flagsView,
+  easy: easyView,
   grammar: grammarView,
   prefs: settingsView,
   practice: practiceView,
@@ -61,12 +62,14 @@ const ctx = {
     document.body.append(sheetEl);
     close.focus();
   },
-  toast(text) {
+  // 底部的提示条。opts.action 是按钮文字（比如“撤销”），点了执行 opts.onAction
+  toast(text, opts = {}) {
     document.querySelectorAll('.toast').forEach(el => el.remove());
-    const el = h('div', { class: 'toast', role: 'status' }, text);
+    const el = h('div', { class: 'toast', role: 'status' }, h('span', null, text),
+      opts.action && h('button', { type: 'button', class: 'toast-action', onClick: () => { el.remove(); opts.onAction(); } }, opts.action));
     document.body.append(el);
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => el.remove(), 2600);
+    toastTimer = setTimeout(() => el.remove(), opts.action ? 6000 : 2600);
   },
   onKey(fn) {
     keyHandler = fn;

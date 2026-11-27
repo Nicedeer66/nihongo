@@ -79,6 +79,10 @@ a { color: inherit; }
 .sub { font-size: 13px; color: var(--text2); }
 .sub.pad { margin-top: 12px; }
 .meta { margin-top: 12px; font-size: 12px; color: var(--text2); }
+.meta-row { margin-top: 4px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.meta-row .meta { margin-top: 0; min-width: 0; }
+.easy-btn { flex: none; min-height: 44px; padding: 0 0 0 8px; border: 0; background: transparent; color: var(--text2); font-size: 13px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.easy-btn:disabled { opacity: 0.45; }
 .link { font-size: 13px; text-underline-offset: 3px; }
 .link.small { font-size: 12px; color: var(--text2); }
 .block { margin-top: 16px; display: flex; flex-direction: column; gap: 6px; }
@@ -308,8 +312,11 @@ a.sentence-main { text-decoration: none; }
 .sheet-close { position: absolute; top: 8px; right: 8px; margin: 0; }
 .toast {
   position: fixed; left: 50%; bottom: calc(88px + env(safe-area-inset-bottom)); z-index: 30; transform: translateX(-50%);
-  max-width: 90vw; padding: 10px 16px; border-radius: 999px; background: var(--text); color: var(--bg); font-size: 14px;
+  max-width: 90vw; padding: 6px 8px 6px 16px; border-radius: 999px; background: var(--text); color: var(--bg); font-size: 14px;
+  display: flex; align-items: center; gap: 8px; min-height: 44px;
+  width: max-content; max-width: calc(100vw - 32px);
 }
+.toast-action { flex: none; white-space: nowrap; min-height: 36px; padding: 0 10px; border: 0; border-radius: 999px; background: transparent; color: var(--bg); font-size: 14px; font-weight: 700; text-decoration: underline; cursor: pointer; }
 
 /* —— 电脑：导航移到左侧，批改结果分两栏 —— */
 @media (min-width: 960px) {

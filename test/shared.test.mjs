@@ -3,7 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { plain, kana, parse, checkMarkup, hasBareKanji, jaSegments, sameAnswer, speechText, ttsText } from '../src/shared/ruby.mjs';
-import { STEPS, schedule, emptyCard, addDays, daysBetween, isDue, isMastered, streak, nextReviewText } from '../src/shared/srs.mjs';
+import { STEPS, schedule, emptyCard, addDays, daysBetween, isDue, isMastered, streak, nextReviewText, markEasy, unmarkEasy } from '../src/shared/srs.mjs';
 import { emptyState, sanitizeState, mergeState } from '../src/shared/merge.mjs';
 import { parseGrade } from '../src/shared/grading.mjs';
 
@@ -103,6 +103,22 @@ test('复习安排：直接考，对了跳到 7 天，错了留到以后学', ()
   assert.equal(isDue(bad, day), false);
 });
 
+test('太简单跳过：算已掌握、不再到期；恢复后明天再考', () => {
+  const day = '2026-11-26';
+  const learning = { ...emptyCard(), learned: true, step: 1, due: day };
+  const easy = markEasy(learning, 5);
+  assert.equal(easy.easy, true);
+  assert.equal(isDue(easy, '2030-01-01'), false);
+  assert.equal(isMastered(easy), true);
+  const fresh = markEasy(undefined, 5);
+  assert.equal(fresh.learned, true);
+  const back = unmarkEasy(easy, day, 6);
+  assert.equal(back.easy, undefined);
+  assert.equal(back.due, '2026-11-27');
+  assert.equal(isDue(back, '2026-11-27'), true);
+  assert.equal(unmarkEasy(fresh, day).step, 0);
+});
+
 test('日期：跨月、跨年、提示文字', () => {
   assert.equal(addDays('2026-12-30', 3), '2027-01-02');
   assert.equal(daysBetween('2026-02-27', '2026-03-01'), 2);
@@ -120,7 +136,7 @@ test('连续天数：今天还没学时从昨天往前数', () => {
 
 test('记录整理：坏数据被丢掉，不会让程序出错', () => {
   const s = sanitizeState({
-    cards: { 's01-01': { learned: 1, step: 2.5, due: 'tomorrow', u: 5 }, 'bad id': { learned: true }, 's01-02': 'x' },
+    cards: { 's01-01': { learned: 1, step: 2.5, due: 'tomorrow', u: 5, easy: true }, 'bad id': { learned: true }, 's01-02': 'x' },
     days: { '2026-11-26': { n: '3' }, nope: { n: 1 } },
     events: [{ t: 1, sid: 's01-01', verdict: 'ok' }, { t: 'x' }, { t: 2, sid: 's01-01', verdict: 'weird' }],
     vocab: { 払えます: { ja: '{払|はら}えます', zh: '能付' }, bad: 5 },
@@ -131,6 +147,7 @@ test('记录整理：坏数据被丢掉，不会让程序出错', () => {
   assert.deepEqual(Object.keys(s.cards), ['s01-01']);
   assert.equal(s.cards['s01-01'].step, -1);
   assert.equal(s.cards['s01-01'].due, '');
+  assert.equal(s.cards['s01-01'].easy, true, '跳过标记在同步时保留');
   assert.deepEqual(Object.keys(s.days), ['2026-11-26']);
   assert.equal(s.events.length, 1);
   assert.deepEqual(Object.keys(s.vocab), ['払えます']);

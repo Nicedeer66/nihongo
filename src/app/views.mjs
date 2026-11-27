@@ -3,7 +3,7 @@ import { h, ja, prose, icon, button, rubyNodes } from './dom.mjs';
 import { scenes, sceneById, sentenceById, grammar, grammarById, sentencesWithGrammar } from './data.mjs';
 import { getState, update, card, today, exportJson, importJson, sync, hasRemote } from './store.mjs';
 import { dueList, nextNewGroup, todayCount, sceneProgress, startDaily, startTest, overview, weakness } from './session.mjs';
-import { streak, isMastered } from '../shared/srs.mjs';
+import { streak, isMastered, markEasy, unmarkEasy } from '../shared/srs.mjs';
 import { typeName } from '../shared/grading.mjs';
 import { plain } from '../shared/ruby.mjs';
 import { sentenceNode, wordList, flagButton, grammarSheet, altBlock } from './practice.mjs';
@@ -134,7 +134,7 @@ export function libraryView(ctx) {
 
 function statusDot(c) {
   const cls = !c.learned ? '' : isMastered(c) ? ' done' : ' now';
-  const label = !c.learned ? '还没学' : isMastered(c) ? '已掌握' : '正在学';
+  const label = !c.learned ? '还没学' : c.easy ? '太简单，已跳过' : isMastered(c) ? '已掌握' : '正在学';
   return h('span', { class: 'dot' + cls, role: 'img', 'aria-label': label });
 }
 
@@ -168,7 +168,7 @@ export function sentenceView(ctx, id) {
   const c = card(s.id);
   const scene = sceneById.get(s.scene);
   const rate = getState().settings.rate;
-  const status = !c.learned ? '还没学' : `${isMastered(c) ? '已掌握' : '正在学'}，下次复习 ${c.due}`;
+  const status = !c.learned ? '还没学' : c.easy ? '太简单，已跳过' : `${isMastered(c) ? '已掌握' : '正在学'}，下次复习 ${c.due}`;
   return page(null,
     backBar('#scene-' + s.scene, scene.title),
     h('div', { class: 'meta' }, s.type === 'say' ? '要会说' : `只要听懂 · ${s.who}说的话`, '　', status),
@@ -186,7 +186,19 @@ export function sentenceView(ctx, id) {
     })),
     altBlock(s),
     s.note && h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)),
+    easyButton(s),
     flagButton(s));
+}
+
+// 句子详情页上的“太简单，跳过”和“恢复复习”
+function easyButton(s) {
+  const c = card(s.id);
+  return h('button', {
+    type: 'button', class: 'flag easy-toggle',
+    onClick: () => update(state => {
+      state.cards[s.id] = c.easy ? unmarkEasy(state.cards[s.id], today()) : markEasy(state.cards[s.id]);
+    }),
+  }, c.easy ? '这句已跳过，恢复复习' : '这句太简单，跳过');
 }
 
 // —— 我的进度 ——
@@ -198,6 +210,7 @@ export function meView() {
   const vocabCount = Object.values(st.vocab).filter(v => !v.del).length;
   const grammarCount = encounteredGrammar().length;
   const flagCount = Object.values(st.flags).filter(f => !f.del).length;
+  const easyCount = Object.entries(st.cards).filter(([sid, c]) => c.easy && sentenceById.has(sid)).length;
   return page('me',
     h('div', { class: 'head-row' }, h('h1', { class: 'h1' }, '我的进度')),
     h('div', { class: 'tiles' },
@@ -217,6 +230,7 @@ export function meView() {
       h('a', { href: '#vocab', class: 'row-link' }, h('span', { class: 'row-title' }, '生词本'), h('span', { class: 'row-side' }, `${vocabCount} 个词`, icon.right())),
       h('a', { href: '#grammar', class: 'row-link' }, h('span', { class: 'row-title' }, '语法本'), h('span', { class: 'row-side' }, `${grammarCount} 个语法点`, icon.right())),
       h('a', { href: '#flags', class: 'row-link' }, h('span', { class: 'row-title' }, '有问题的句子'), h('span', { class: 'row-side' }, `${flagCount} 句`, icon.right())),
+      h('a', { href: '#easy', class: 'row-link' }, h('span', { class: 'row-title' }, '跳过的句子'), h('span', { class: 'row-side' }, `${easyCount} 句`, icon.right())),
       h('a', { href: '#prefs', class: 'row-link' }, h('span', { class: 'row-title' }, '设置和备份'), h('span', { class: 'row-side' }, icon.right()))),
     h('p', { class: 'sub pad' }, `句库共 ${o.total} 句，已经学过 ${o.learned} 句。`),
     syncLine());
@@ -259,6 +273,25 @@ export function flagsView() {
           h('p', { class: 'sub' }, s.zh)),
         h('button', { type: 'button', class: 'icon-btn', 'aria-label': '取消标记',
           onClick: () => update(state => { state.flags[sid] = { ...state.flags[sid], del: true, u: Date.now() }; }) }, icon.close(16)));
+    })));
+}
+
+// —— 跳过的句子 ——
+export function easyView() {
+  const st = getState();
+  const list = Object.entries(st.cards).filter(([sid, c]) => c.easy && sentenceById.has(sid)).sort((a, b) => b[1].u - a[1].u);
+  return page(null,
+    backBar('#me', '跳过的句子'),
+    h('p', { class: 'sub pad' }, list.length
+      ? '这些是你觉得太简单、选择跳过的句子，它们不再出现在复习里。点“恢复”会从明天起重新复习。'
+      : '练习时觉得某句已经完全掌握，点右上角的“太简单，跳过”，它就会列在这里，以后不再复习。'),
+    h('div', { class: 'list' }, list.map(([sid]) => {
+      const s = sentenceById.get(sid);
+      return h('div', { class: 'vocab-row' },
+        h('a', { href: '#sentence-' + sid, class: 'sentence-main' },
+          h('p', { class: 'ja ja-small', lang: 'ja' }, rubyNodes(s.ja)),
+          h('p', { class: 'sub' }, s.zh)),
+        button('btn-outline small', '恢复', () => update(state => { state.cards[sid] = unmarkEasy(state.cards[sid], today()); })));
     })));
 }
 

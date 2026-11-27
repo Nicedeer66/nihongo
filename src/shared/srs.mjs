@@ -8,6 +8,7 @@
 //   seen     一共练过几次
 //   last     最近一次的结果 ok / meh / bad / skip
 //   want     “直接考”没过，需要正式学一遍
+//   easy     用户点了“太简单，跳过”：算已掌握，不再复习，可以恢复
 //   u        最后修改时间（毫秒），同步时用来判断哪份更新
 
 // 间隔表（天）：1 天、3 天、7 天、半个月、一个月，之后继续拉长
@@ -38,11 +39,27 @@ export function emptyCard() {
 }
 
 export function isDue(card, today) {
-  return !!card && card.learned && card.due <= today;
+  return !!card && card.learned && !card.easy && card.due <= today;
 }
 
 export function isMastered(card) {
-  return !!card && card.learned && card.step >= MASTERED_STEP;
+  return !!card && card.learned && (!!card.easy || card.step >= MASTERED_STEP);
+}
+
+// “太简单，跳过”：算已掌握，以后不再复习
+export function markEasy(card, now = Date.now()) {
+  const c = { ...emptyCard(), ...card, learned: true, easy: true, u: now };
+  delete c.want;
+  return c;
+}
+
+// 恢复复习：明天再考一次，之后照常安排
+export function unmarkEasy(card, today, now = Date.now()) {
+  const c = { ...emptyCard(), ...card, learned: true, u: now };
+  delete c.easy;
+  if (c.step < 0) c.step = 0;
+  c.due = addDays(today, 1);
+  return c;
 }
 
 // 根据这次的结果算出新的卡片。
