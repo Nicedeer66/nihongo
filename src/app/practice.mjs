@@ -29,7 +29,7 @@ export function sentenceNode(s, { cls, onWord, activeWord, marks } = {}) {
     const w = plain(wj);
     const at = text.indexOf(w, from);
     if (at < 0) return;
-    spans.push({ start: at, end: at + w.length, i });
+    spans[i] = { start: at, end: at + w.length, i };
     from = at + w.length;
   });
   let off = 0;
@@ -38,7 +38,7 @@ export function sentenceNode(s, { cls, onWord, activeWord, marks } = {}) {
   for (const piece of parse(s.ja)) {
     const atoms = piece.r ? [piece] : [...piece.t].map(ch => ({ t: ch }));
     for (const atom of atoms) {
-      const span = spans.find(x => off >= x.start && off < x.end);
+      const span = spans.find(x => x && off >= x.start && off < x.end);
       const wi = span ? span.i : -1;
       // 句号、逗号不单独留在行首：和前面的词放进同一个不换行的盒子
       const last = el.lastChild;
@@ -53,10 +53,13 @@ export function sentenceNode(s, { cls, onWord, activeWord, marks } = {}) {
       }
       if (wi !== holderWord || !holder) {
         holderWord = wi;
-        // 一个词放在一个不换行的盒子里，句子换行时就不会把词拆开
+        // 一个词放在一个不换行的盒子里，句子换行时就不会把词拆开（太长的词除外，免得撑出屏幕）
+        const keep = wi >= 0 && spans[wi] && spans[wi].end - spans[wi].start <= 8 ? 'w' : '';
         holder = wi < 0 ? h('span')
-          : onWord ? h('button', { type: 'button', class: 'w word' + (wi === activeWord ? ' on' : ''), onClick: () => onWord(wi) })
-            : h('span', { class: 'w' });
+          : onWord ? h('button', { type: 'button', class: (keep + ' word' + (wi === activeWord ? ' on' : '')).trim(), onClick: () => onWord(wi) })
+            : h('span', { class: keep });
+        // 词和词之间明确标出可以换行的位置。iPhone 的浏览器不会在两个不换行的盒子之间自己换行
+        if (el.lastChild) el.append(document.createElement('wbr'));
         el.append(holder);
       }
       const node = atom.r ? h('ruby', null, atom.t, h('rt', null, atom.r)) : atom.t;

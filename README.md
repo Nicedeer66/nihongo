@@ -183,6 +183,8 @@ npm run validate
 | `node test/worker-smoke.mjs` | 在本机模拟 Cloudflare 运行，检查登录、同步、批改 |
 | `node tools/ai-check.mjs` | 用 24 道准备好的答案测 AI 批改准不准，换模型或改批改规则后跑一遍 |
 | `node tools/tts.mjs` | 用 DeepSeek 生成朗读音频，只重做改过的句子。需要 ffmpeg 和 DeepSeek 密钥 |
+| `python3 tools/audio-check.py` | 检查音频有没有“说完后又多出一段声音”，可疑的用 `node tools/tts.mjs 编号` 重做 |
+| `node test/layout-check.mjs` | 在手机宽度下逐句检查有没有内容撑出屏幕（模拟 iPhone 的换行方式） |
 | `python3 tools/reading-risk.py --mp3 待听.mp3` | 列出模型可能念错的句子，并把它们的音频拼成一个文件，听一遍就能查完 |
 
 | 目录 | 内容 |

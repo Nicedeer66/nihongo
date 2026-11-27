@@ -27,4 +27,5 @@
 - 句子里不写会过时的事实（价格、押金、制度），note 里也不写。
 - 判题时汉字写成假名算对；习惯写成拉丁字母的词（Suica、Wi-Fi、LINE 等）在 `src/shared/ruby.mjs` 的 `LOAN` 表里登记了片假名写法。
 - 新增汉字后运行 `python3 tools/fonts.py` 更新字体子集。
-- 改了句子或备选说法后运行 `node tools/tts.mjs` 更新音频。交给语音合成的是 `ttsText()`：平常带汉字的写法。不要改回整句假名，实测会念错（「…はなんですか」念成「なに」）。`tools/reading-risk.py` 列出需要人工听的句子。
+- 改了句子或备选说法后运行 `node tools/tts.mjs` 更新音频。交给语音合成的是 `ttsText()`：平常带汉字的写法。不要改回整句假名，实测会念错（「…はなんですか」念成「なに」）。`tools/reading-risk.py` 列出需要人工听的句子。生成后再跑 `python3 tools/audio-check.py`，DeepSeek 偶尔会在句尾多出一段声音，可疑的重做。
+- 句子用 `sentenceNode()` 画：每个词放进不换行的盒子，盒子之间必须有 `<wbr>`，否则 iPhone 上整句不换行、撑出屏幕。改了这里要跑 `node test/layout-check.mjs`。
