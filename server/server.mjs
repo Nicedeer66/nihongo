@@ -299,7 +299,7 @@ export function createApp(config) {
       const sentence = sentences.get(String(body.sid || ''));
       const answer = String(body.answer || '').trim().slice(0, 200);
       if (!sentence || !answer) return send(res, 400, { error: 'bad request' });
-      if (sameAnswer(answer, sentence.ja)) {
+      if (sameAnswer(answer, sentence.ja) || (sentence.alt || []).some(alt => sameAnswer(answer, alt.ja))) {
         return send(res, 200, { grade: { verdict: 'ok', corrected: '', errors: [], comment: '' } });
       }
       if (!config.aiKey) return send(res, 503, { error: 'ai not configured' });

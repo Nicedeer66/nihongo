@@ -129,8 +129,20 @@ for (const file of files) {
       if (s.alt !== undefined) {
         if (s.type !== 'say') err(w, 'alt 只用于 say 句');
         if (!Array.isArray(s.alt) || s.alt.length > 2) err(w, 'alt 应是 0–2 项');
-        else for (const a of s.alt) {
-          if (checkJa(`${w} alt`, a) && ok && plain(a) === plain(s.ja)) err(w, 'alt 和原句相同');
+        else {
+          const seen = new Set();
+          for (const a of s.alt) {
+            if (!a || typeof a !== 'object' || Array.isArray(a)) { err(w, 'alt 每项应是 {"ja": …, "note": …}'); continue; }
+            for (const k of Object.keys(a)) if (!['ja', 'note'].includes(k)) err(w, `alt 里多余的字段 ${k}`);
+            if (checkJa(`${w} alt`, a.ja) && ok) {
+              if (plain(a.ja) === plain(s.ja)) err(w, 'alt 和原句相同');
+              if (seen.has(plain(a.ja))) err(w, `alt 重复：${plain(a.ja)}`);
+              seen.add(plain(a.ja));
+            }
+            if (!a.note) err(w, `alt「${plain(a.ja || '')}」缺 note（说明它和原句有什么不同）`);
+            else if ([...a.note.replace(/\{([^|}]*)\|[^}]*\}/g, '$1')].length > 50) err(w, `alt「${plain(a.ja)}」的 note 超过 50 个字`);
+            else checkProse(`${w} alt note`, a.note);
+          }
         }
       }
       if (s.note !== undefined) {

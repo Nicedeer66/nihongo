@@ -6,7 +6,8 @@ import { dueList, nextNewGroup, todayCount, sceneProgress, startDaily, startTest
 import { streak, isMastered } from '../shared/srs.mjs';
 import { typeName } from '../shared/grading.mjs';
 import { plain } from '../shared/ruby.mjs';
-import { sentenceNode, wordList, flagButton } from './practice.mjs';
+import { sentenceNode, wordList, flagButton, grammarSheet, altBlock } from './practice.mjs';
+import { canGoBack } from './nav.mjs';
 import { play, audioAvailable } from './audio.mjs';
 import { MODE, login, logout, saveFile } from './platform.mjs';
 
@@ -20,9 +21,15 @@ function page(active, ...kids) {
   return h('div', { class: 'page' + (active ? ' with-tabs' : '') }, kids, active && tabbar(active));
 }
 
+// 返回按钮回到上一页；直接打开这一页、没有上一页时，回到 href 指定的上级页面
 function backBar(href, title) {
+  const back = e => {
+    if (!canGoBack()) return;
+    e.preventDefault();
+    history.back();
+  };
   return h('div', { class: 'topbar' },
-    h('a', { href, class: 'icon-btn', 'aria-label': '返回' }, icon.back()),
+    h('a', { href, class: 'icon-btn', 'aria-label': '返回', onClick: back }, icon.back()),
     h('div', { class: 'topbar-title' }, title || ''),
     h('div', { class: 'count' }));
 }
@@ -174,11 +181,10 @@ export function sentenceView(ctx, id) {
     h('div', { class: 'block' }, h('div', { class: 'label' }, '逐词'), wordList(s)),
     s.grammar.length > 0 && h('div', { class: 'grammar-rows' }, s.grammar.map(gid => {
       const g = grammarById.get(gid);
-      return g && h('a', { href: '#grammar-' + gid, class: 'row-link' },
+      return g && h('button', { type: 'button', class: 'row-link', onClick: () => ctx.sheet(grammarSheet(gid, true)) },
         h('span', { class: 'row-main' }, h('span', { class: 'tag' }, '语法'), h('span', { lang: 'ja', class: 'ja' }, rubyNodes(g.title))), icon.right());
     })),
-    s.alt && s.alt.length > 0 && h('div', { class: 'block' }, h('div', { class: 'label' }, '另一种说法'),
-      s.alt.map(a => h('p', { class: 'ja ja-mid', lang: 'ja' }, rubyNodes(a)))),
+    altBlock(s),
     s.note && h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)),
     flagButton(s));
 }

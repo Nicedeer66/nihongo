@@ -101,6 +101,33 @@ export function flagButton(s, onChange) {
   }, on ? '已标记这句有问题（再点一下取消）' : '这句好像有问题？标记一下');
 }
 
+// 语法说明，从屏幕底部弹出，看完关掉还在原来的页面
+export function grammarSheet(id, withLink) {
+  const g = grammarById.get(id);
+  return h('div', null,
+    h('h2', { class: 'h2 ja', lang: 'ja' }, rubyNodes(g.title)),
+    h('p', { class: 'explain' }, prose(g.explain)),
+    withLink && h('a', { href: '#grammar-' + id, class: 'link sheet-link' }, '看更多例句'));
+}
+
+// 备选说法：每条带一句说明和播放按钮。collapsible 时做成可以折叠的一栏（手机默认收起）。
+export function altBlock(s, { collapsible = false, open = false, onToggle } = {}) {
+  if (!s.alt || !s.alt.length) return null;
+  const rate = getState().settings.rate;
+  const items = h('div', { class: 'alt-list' }, s.alt.map((a, i) => {
+    const clip = { id: `${s.id}-a${i + 1}`, ja: a.ja };
+    return h('div', { class: 'alt-item' },
+      h('div', { class: 'alt-line' },
+        h('p', { class: 'ja ja-mid', lang: 'ja' }, rubyNodes(a.ja)),
+        audioAvailable(clip) && h('button', { type: 'button', class: 'play small', 'aria-label': '播放这种说法', onClick: () => play(clip, { rate }) }, icon.play(18))),
+      a.note && h('p', { class: 'alt-note' }, prose(a.note)));
+  }));
+  const title = s.alt.length > 1 ? `另外 ${s.alt.length} 种说法` : '另一种说法';
+  if (!collapsible) return h('div', { class: 'block' }, h('div', { class: 'label' }, title), items);
+  return h('details', { class: 'alt', open, onToggle: e => onToggle && onToggle(e.currentTarget.open) },
+    h('summary', null, h('span', null, title), icon.down()), items);
+}
+
 function grammarRows(s, openGrammar) {
   if (!s.grammar.length) return null;
   return h('div', { class: 'grammar-rows' }, s.grammar.map(id => {
@@ -226,6 +253,7 @@ export function practiceView(ctx) {
     body.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '逐词'), wordList(s, paint)));
     const g = grammarRows(s, id => ctx.sheet(grammarSheet(id)));
     if (g) body.push(g);
+    body.push(altBlock(s));
     if (s.note) body.push(h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)));
     body.push(flagButton(s, paint));
     const label = session.nextStartsRecall ? '学完了，开始回翻' : '下一句';
@@ -347,12 +375,9 @@ export function practiceView(ctx) {
         ]));
     }
 
-    if (s.alt && s.alt.length) {
-      // 电脑上地方够，直接展开；手机上默认折叠
-      right.push(h('details', { class: 'alt', open: window.matchMedia('(min-width: 960px)').matches },
-        h('summary', null, h('span', null, '另一种说法'), icon.down()),
-        s.alt.map(a => h('p', { class: 'ja ja-mid', lang: 'ja' }, rubyNodes(a)))));
-    }
+    // 电脑上地方够，直接展开；手机上默认折叠，展开后重画也保持展开
+    if (ui.altOpen === undefined) ui.altOpen = window.matchMedia('(min-width: 960px)').matches;
+    right.push(altBlock(s, { collapsible: true, open: ui.altOpen, onToggle: v => { ui.altOpen = v; } }));
     if (s.note) right.push(h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)));
     right.push(flagButton(s, paint));
 
@@ -460,13 +485,6 @@ export function practiceView(ctx) {
 
   function footer(...kids) {
     return h('div', { class: 'footer' }, kids);
-  }
-
-  function grammarSheet(id) {
-    const g = grammarById.get(id);
-    return h('div', null,
-      h('h2', { class: 'h2 ja', lang: 'ja' }, rubyNodes(g.title)),
-      h('p', { class: 'explain' }, prose(g.explain)));
   }
 
   function paint() {

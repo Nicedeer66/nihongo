@@ -1,7 +1,7 @@
 // 朗读。优先播放提前生成好的音频文件；没有文件时退回设备自带的日语语音。
 // 两样都没有时 audioAvailable() 返回 false，页面改成直接显示文字。
 import content from './generated/content.json';
-import { plain } from '../shared/ruby.mjs';
+import { speechText } from '../shared/ruby.mjs';
 
 const files = new Set(content.audio || []); // 有音频文件的句子编号，构建时生成
 const AUDIO_BASE = 'audio/';
@@ -30,6 +30,7 @@ export function onAudioChange(fn) {
   listeners.add(fn);
 }
 
+// sentence 是 { id, ja }：句子本身，或者备选说法（编号形如 s01-12-a1）
 export function audioAvailable(sentence) {
   if (sentence && files.has(sentence.id)) return true;
   return !!voice;
@@ -59,7 +60,8 @@ export function play(sentence, { slow = false, rate = 1 } = {}) {
   }
   if (!voice) return false;
   try {
-    const u = new SpeechSynthesisUtterance(plain(typeof sentence === 'string' ? sentence : sentence.ja));
+    // 交给设备的是标好的读音，不让它自己猜汉字怎么念
+    const u = new SpeechSynthesisUtterance(speechText(typeof sentence === 'string' ? sentence : sentence.ja));
     u.voice = voice;
     u.lang = voice.lang;
     u.rate = (slow ? 0.6 : 0.95) * rate;

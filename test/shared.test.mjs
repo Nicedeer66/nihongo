@@ -2,7 +2,7 @@
 // 运行：npm test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { plain, kana, parse, checkMarkup, hasBareKanji, jaSegments, sameAnswer } from '../src/shared/ruby.mjs';
+import { plain, kana, parse, checkMarkup, hasBareKanji, jaSegments, sameAnswer, speechText } from '../src/shared/ruby.mjs';
 import { STEPS, schedule, emptyCard, addDays, daysBetween, isDue, isMastered, streak, nextReviewText } from '../src/shared/srs.mjs';
 import { emptyState, sanitizeState, mergeState } from '../src/shared/merge.mjs';
 import { parseGrade } from '../src/shared/grading.mjs';
@@ -48,6 +48,12 @@ test('答案比对：习惯写成拉丁字母的词，写片假名也算对', ()
   assert.equal(sameAnswer('wifiはありますか', 'Wi-Fiはありますか。'), true);
   assert.equal(sameAnswer('スイカでおねがいします', 'Suicaでお{願|ねが}いします。'), true);
   assert.equal(sameAnswer('ラインを交換してもいいですか', 'LINEを{交換|こうかん}してもいいですか。'), true);
+});
+
+test('朗读文字：汉字换成标好的读音，拉丁字母的词换成片假名', () => {
+  assert.equal(speechText('{今日|きょう}は{開|あ}いていますか。'), 'きょうはあいていますか。');
+  assert.equal(speechText('Suicaを{一枚|いちまい}ください。'), 'スイカをいちまいください。');
+  assert.equal(speechText('Wi-Fiのパスワード'), 'ワイファイのパスワード');
 });
 
 test('复习安排：新学的句子明天再考，之后间隔拉长', () => {

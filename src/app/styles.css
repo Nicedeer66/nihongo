@@ -272,10 +272,19 @@ a.sentence-main { text-decoration: none; }
 .chip { height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--text); font-size: 14px; cursor: pointer; }
 .chip.on { border-color: var(--accent-text); color: var(--accent-text); font-weight: 700; }
 .alt { margin-top: 16px; border: 1px solid var(--line); border-radius: 14px; padding: 0 16px; }
+/* 选中框画在整个圆角框上，而且只在用键盘操作时出现 */
+.alt summary:focus { outline: none; }
+.alt:has(summary:focus-visible) { outline: 2px solid var(--accent-text); outline-offset: 2px; }
+.alt-list { display: flex; flex-direction: column; gap: 12px; padding-bottom: 14px; }
+.block .alt-list { padding-bottom: 0; }
+.alt-item { display: flex; flex-direction: column; gap: 2px; }
+.alt-line { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.alt-note { font-size: 13px; line-height: 1.9; color: var(--text2); }
+.play.small { width: 44px; height: 44px; }
+.sheet-link { display: inline-block; margin-top: 12px; }
 .alt summary { height: 48px; display: flex; align-items: center; justify-content: space-between; font-size: 14px; list-style: none; cursor: pointer; }
 .alt summary::-webkit-details-marker { display: none; }
 .alt[open] summary svg { transform: rotate(180deg); }
-.alt p { padding-bottom: 10px; }
 .footer {
   position: sticky; bottom: 0; margin-top: auto; padding: 16px 0 calc(16px + env(safe-area-inset-bottom));
   background: var(--bg); display: flex; flex-direction: column; gap: 10px;

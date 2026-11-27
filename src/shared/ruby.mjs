@@ -89,3 +89,13 @@ function loan(text) {
   for (const [k, v] of LOAN) t = t.split(k).join(v);
   return t;
 }
+
+// 朗读用的文字：汉字换成标好的读音，拉丁字母的词换成片假名。
+// 语音合成按这段文字念，读音就和页面上的注音一致，不会自己猜错（比如把「開いて」念成「ひらいて」）。
+const SPOKEN = [['Wi-Fi', 'ワイファイ'], ['Suica', 'スイカ'], ['ICOCA', 'イコカ'], ['PASMO', 'パスモ'], ['ATM', 'エーティーエム'],
+  ['JR', 'ジェイアール'], ['LINE', 'ライン'], ['QR', 'キューアール'], ['IC', 'アイシー']];
+export function speechText(text) {
+  let t = kana(text);
+  for (const [latin, katakana] of SPOKEN) t = t.split(latin).join(katakana);
+  return t;
+}

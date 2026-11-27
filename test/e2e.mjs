@@ -98,6 +98,10 @@ async function staticFlow(browser) {
 
   await page.click('.task-card >> text=开始');
   await page.waitForSelector('.stepper');
+  if (content.audio.length) {
+    assert.equal((await page.locator('.step.now').innerText()).trim(), '听', '有音频时先从“听”开始');
+    await page.click('.footer >> text=显示原文');
+  }
   await page.click('.word');
   await page.waitForSelector('.word-pop');
   await shot(page, 'learn-read');
@@ -185,10 +189,31 @@ async function staticFlow(browser) {
   await page.waitForSelector('.flag.on');
   await shot(page, 'sentence');
   assert.equal(Object.keys((await state(page)).flags).length, 1, '标记了一句有问题');
+  // 语法从底部弹出，关掉后还在原来的句子上
+  const sentenceHash = await page.evaluate(() => location.hash);
   await page.locator('.grammar-rows .row-link').first().click();
+  await page.waitForSelector('.sheet .explain');
+  await shot(page, 'grammar-sheet');
+  await page.click('.sheet-close');
+  assert.equal(await page.evaluate(() => location.hash), sentenceHash, '关掉语法说明后还在原来的句子');
+  // 从弹出框进语法详情页，返回回到句子；再返回回到场景页
+  await page.locator('.grammar-rows .row-link').first().click();
+  await page.click('.sheet-link');
   await page.waitForSelector('.explain.big');
   await shot(page, 'grammar');
-  step('场景、句子、语法说明页能打开');
+  await page.click('.topbar .icon-btn');
+  await page.waitForFunction(h => location.hash === h, sentenceHash);
+  await page.click('.topbar .icon-btn');
+  await page.waitForFunction(() => location.hash.startsWith('#scene-'));
+  step('场景、句子、语法说明页能打开，语法从底部弹出，返回回到来的地方');
+
+  // 备选说法带说明，有音频时带播放按钮
+  await page.goto(pathToFileURL(join(dist, 'static.html')).href + '#sentence-s01-12');
+  await page.waitForSelector('.alt-item');
+  assert.ok((await page.locator('.alt-note').count()) >= 1, '备选说法有说明');
+  if (content.audio.includes('s01-12-a1')) assert.equal(await page.locator('.alt-item .play').count(), (await page.locator('.alt-item').count()));
+  await shot(page, 'sentence-alt');
+  step('备选说法带说明和播放按钮');
 
   await page.goto(pathToFileURL(join(dist, 'static.html')).href + '#me');
   await page.waitForSelector('.tiles');
@@ -196,6 +221,11 @@ async function staticFlow(browser) {
   await page.click('text=有问题的句子');
   await page.waitForSelector('.vocab-row');
   await shot(page, 'flags');
+  // 从列表点进句子，返回回到列表，而不是跳到场景页
+  await page.locator('.vocab-row .sentence-main').first().click();
+  await page.waitForSelector('.words');
+  await page.click('.topbar .icon-btn');
+  await page.waitForFunction(() => location.hash === '#flags');
   await page.goto(pathToFileURL(join(dist, 'static.html')).href + '#me');
   await page.click('text=生词本');
   await page.waitForSelector('.vocab-row');

@@ -21,7 +21,7 @@ export async function gradeAnswer(sentence, answer) {
   const a = String(answer).trim();
   if (sameAnswer(a, sentence.ja)) return { verdict: 'ok', by: 'local', errors: [], corrected: '', comment: '' };
   for (const alt of sentence.alt || []) {
-    if (sameAnswer(a, alt)) return { verdict: 'ok', by: 'local', matchedAlt: alt, errors: [], corrected: '', comment: '' };
+    if (sameAnswer(a, alt.ja)) return { verdict: 'ok', by: 'local', matchedAlt: alt.ja, errors: [], corrected: '', comment: '' };
   }
   if (!aiAvailable()) return null;
   try {

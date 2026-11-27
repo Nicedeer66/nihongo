@@ -49,7 +49,8 @@ def content_chars() -> set[str]:
             for s in group["sentences"]:
                 chars.update(s["ja"])
                 for alt in s.get("alt", []):
-                    chars.update(alt)
+                    chars.update(alt["ja"])
+                    prose(alt.get("note", ""))
                 for word, meaning in s["words"]:
                     chars.update(word)
                     prose(meaning)

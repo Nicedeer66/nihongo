@@ -6,6 +6,7 @@ import { setGrader } from './grade.mjs';
 import { initPlatform, MODE } from './platform.mjs';
 import { onAudioChange, stop } from './audio.mjs';
 import { practiceView } from './practice.mjs';
+import { noteHash } from './nav.mjs';
 import { todayView, libraryView, sceneView, sentenceView, meView, vocabView, grammarView, settingsView, loginView, flagsView } from './views.mjs';
 
 const app = document.getElementById('app');
@@ -101,6 +102,7 @@ document.addEventListener('keydown', e => {
 });
 
 window.addEventListener('hashchange', () => {
+  noteHash(location.hash);
   stop();
   render();
   window.scrollTo(0, 0);
@@ -121,6 +123,7 @@ document.addEventListener('visibilitychange', () => {
   else pull();
 });
 
+noteHash(location.hash);
 render();
 
 initPlatform().then(p => {
