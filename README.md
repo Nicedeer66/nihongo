@@ -141,6 +141,8 @@ npm run validate
 
 它会检查格式、注音和重复句。句子里新出现了汉字的话，再运行一次 `python3 tools/fonts.py` 更新字体（需要 `pip install fonttools brotli`）。
 
+改过句子以后还要更新音频：运行 `node tools/tts.mjs`，它只会重做改过的句子。音频是按平常带汉字的写法生成的，汉字怎么读由模型判断；再运行 `python3 tools/reading-risk.py` 看看改过的句子有没有落在“可能念错”的清单里，有的话听一下。
+
 ## 给开发者
 
 | 命令 | 作用 |
@@ -150,6 +152,8 @@ npm run validate
 | `npm run test:e2e` | 在浏览器里把完整流程走一遍，需要 playwright |
 | `npm start` | 在本机启动服务器，需要先写好 `.env` |
 | `node tools/ai-check.mjs` | 用 24 道准备好的答案测 AI 批改准不准，换模型或改批改规则后跑一遍 |
+| `node tools/tts.mjs` | 用 DeepSeek 生成朗读音频，只重做改过的句子。需要 ffmpeg 和 DeepSeek 密钥 |
+| `python3 tools/reading-risk.py --mp3 待听.mp3` | 列出模型可能念错的句子，并把它们的音频拼成一个文件，听一遍就能查完 |
 
 | 目录 | 内容 |
 | --- | --- |

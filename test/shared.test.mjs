@@ -2,7 +2,7 @@
 // 运行：npm test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { plain, kana, parse, checkMarkup, hasBareKanji, jaSegments, sameAnswer, speechText } from '../src/shared/ruby.mjs';
+import { plain, kana, parse, checkMarkup, hasBareKanji, jaSegments, sameAnswer, speechText, ttsText } from '../src/shared/ruby.mjs';
 import { STEPS, schedule, emptyCard, addDays, daysBetween, isDue, isMastered, streak, nextReviewText } from '../src/shared/srs.mjs';
 import { emptyState, sanitizeState, mergeState } from '../src/shared/merge.mjs';
 import { parseGrade } from '../src/shared/grading.mjs';
@@ -54,6 +54,12 @@ test('朗读文字：汉字换成标好的读音，拉丁字母的词换成片�
   assert.equal(speechText('{今日|きょう}は{開|あ}いていますか。'), 'きょうはあいていますか。');
   assert.equal(speechText('Suicaを{一枚|いちまい}ください。'), 'スイカをいちまいください。');
   assert.equal(speechText('Wi-Fiのパスワード'), 'ワイファイのパスワード');
+});
+
+test('语音合成文字：保持汉字，只有数字换成读法，拉丁字母的词换成片假名', () => {
+  assert.equal(ttsText('{入国|にゅうこく}の{目的|もくてき}は{何|なん}ですか。'), '入国の目的は何ですか。');
+  assert.equal(ttsText('{305|さんまるご}{号室|ごうしつ}です。'), 'さんまるご号室です。');
+  assert.equal(ttsText('Suicaを{一枚|いちまい}ください。'), 'スイカを一枚ください。');
 });
 
 test('复习安排：新学的句子明天再考，之后间隔拉长', () => {

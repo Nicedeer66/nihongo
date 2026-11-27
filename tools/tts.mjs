@@ -1,5 +1,6 @@
 // 生成句子的朗读音频，存到 audio/ 目录：每句一个 sNN-MM.mp3，备选说法是 sNN-MM-a1.mp3、-a2.mp3。
-// 用 DeepSeek 的语音合成，女声 stella。交给它的是 speechText()：汉字换成标好的读音，读音不会念错。
+// 用 DeepSeek 的语音合成，女声 stella。交给它的是 ttsText()：平常带汉字的写法，只有数字和拉丁字母的词
+// 换成读音。整句换成假名反而容易念错。tools/reading-risk.py 会列出需要人工听一下的句子。
 // audio/manifest.json 记着每段音频是按哪段文字生成的；句子改了，再运行一次只会重做改过的，
 // 已经删掉的句子对应的音频也会一并删掉。
 //
@@ -13,7 +14,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadEnv } from '../server/server.mjs';
-import { speechText } from '../src/shared/ruby.mjs';
+import { ttsText } from '../src/shared/ruby.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const audioDir = join(root, 'audio');
@@ -36,8 +37,8 @@ for (const file of readdirSync(join(root, 'content/scenes')).filter(f => f.endsW
   const scene = JSON.parse(readFileSync(join(root, 'content/scenes', file), 'utf8'));
   for (const group of scene.groups) {
     for (const s of group.sentences) {
-      items.set(s.id, speechText(s.ja));
-      (s.alt || []).forEach((a, i) => items.set(`${s.id}-a${i + 1}`, speechText(a.ja)));
+      items.set(s.id, ttsText(s.ja));
+      (s.alt || []).forEach((a, i) => items.set(`${s.id}-a${i + 1}`, ttsText(a.ja)));
     }
   }
 }
