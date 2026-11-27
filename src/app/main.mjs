@@ -1,0 +1,134 @@
+// 入口：页面切换、主题、启动时连接服务器。
+import { h, icon } from './dom.mjs';
+import { getState, subscribe, setRemote, pull, pushNow, importJson, exportJson, update, sync } from './store.mjs';
+import { getSession } from './session.mjs';
+import { setGrader } from './grade.mjs';
+import { initPlatform, MODE } from './platform.mjs';
+import { onAudioChange, stop } from './audio.mjs';
+import { practiceView } from './practice.mjs';
+import { todayView, libraryView, sceneView, sentenceView, meView, vocabView, grammarView, settingsView, loginView } from './views.mjs';
+
+const app = document.getElementById('app');
+const VIEWS = {
+  today: todayView,
+  library: libraryView,
+  scene: sceneView,
+  sentence: sentenceView,
+  me: meView,
+  vocab: vocabView,
+  grammar: grammarView,
+  prefs: settingsView,
+  practice: practiceView,
+};
+
+let needLogin = false;
+let keyHandler = null;
+let sheetEl = null;
+let toastTimer = 0;
+
+// 地址写成 #名字 或 #名字-参数，例如 #today、#scene-s06、#grammar-te-kudasai
+function route() {
+  const hash = location.hash.replace(/^#\/?/, '');
+  const cut = hash.indexOf('-');
+  const name = cut < 0 ? hash : hash.slice(0, cut);
+  return { name: VIEWS[name] ? name : 'today', arg: cut < 0 ? undefined : hash.slice(cut + 1) };
+}
+
+function closeSheet() {
+  if (sheetEl) {
+    sheetEl.remove();
+    sheetEl = null;
+  }
+}
+
+const ctx = {
+  // 去某个页面；已经在那个页面时 force 为 true 会重画
+  go(hash, force) {
+    if (location.hash === hash) {
+      if (force) render();
+    } else {
+      location.hash = hash;
+    }
+  },
+  // 从底部弹出的说明框
+  sheet(node) {
+    closeSheet();
+    const close = h('button', { type: 'button', class: 'icon-btn sheet-close', 'aria-label': '关闭', onClick: closeSheet }, icon.close());
+    sheetEl = h('div', { class: 'sheet-wrap', onClick: e => { if (e.target === sheetEl) closeSheet(); } },
+      h('div', { class: 'sheet', role: 'dialog', 'aria-modal': 'true' }, close, node));
+    document.body.append(sheetEl);
+    close.focus();
+  },
+  toast(text) {
+    document.querySelectorAll('.toast').forEach(el => el.remove());
+    const el = h('div', { class: 'toast', role: 'status' }, text);
+    document.body.append(el);
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.remove(), 2600);
+  },
+  onKey(fn) {
+    keyHandler = fn;
+  },
+};
+
+function applyTheme() {
+  const theme = getState().settings.theme === 'light' ? 'light' : 'dark';
+  document.documentElement.dataset.nhTheme = theme;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute('content', theme === 'light' ? '#F5F4F0' : '#15171C');
+}
+
+function render() {
+  keyHandler = null;
+  closeSheet();
+  applyTheme();
+  if (needLogin) {
+    app.replaceChildren(loginView(ctx, async () => {
+      needLogin = false;
+      render();
+      await pull();
+    }));
+    return;
+  }
+  const { name, arg } = route();
+  app.replaceChildren(VIEWS[name](ctx, arg));
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && sheetEl) return closeSheet();
+  if (keyHandler) keyHandler(e);
+});
+
+window.addEventListener('hashchange', () => {
+  stop();
+  render();
+  window.scrollTo(0, 0);
+});
+
+// 记录变了就重画。练习页自己管自己的画面，不在这里重画，免得打断正在做的题。
+subscribe(() => {
+  applyTheme();
+  if (route().name !== 'practice') render();
+});
+onAudioChange(() => {
+  if (route().name !== 'practice') render();
+});
+
+document.addEventListener('visibilitychange', () => {
+  if (needLogin) return;
+  if (document.hidden) pushNow();
+  else pull();
+});
+
+render();
+
+initPlatform().then(p => {
+  if (p.grader) setGrader(p.grader);
+  if (p.remote) setRemote(p.remote);
+  needLogin = !!p.needLogin;
+  if (needLogin) render();
+  else if (p.remote) pull();
+});
+
+// 调试和自动测试用的入口，和游戏里的 window.__zhunuan 是同一个用途
+window.__nihongo = { MODE, getState, update, importJson, exportJson, setGrader, render, session: getSession, sync };

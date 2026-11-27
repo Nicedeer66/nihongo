@@ -1,0 +1,489 @@
+// 练习页：学新句（听、读、懂）→ 回翻 → 批改结果 → 小结。
+import { h, add, ja, prose, icon, button, rubyNodes } from './dom.mjs';
+import { sentenceById, sceneById, grammarById, groupOf } from './data.mjs';
+import { getState, update, card, today } from './store.mjs';
+import { plain, parse, normalize } from '../shared/ruby.mjs';
+import { schedule, nextReviewText } from '../shared/srs.mjs';
+import { ERROR_TYPES, typeName } from '../shared/grading.mjs';
+import { play, stop, audioAvailable } from './audio.mjs';
+import { gradeAnswer } from './grade.mjs';
+import { getSession, endSession, startDaily, nextNewGroup } from './session.mjs';
+
+const MODE_LABEL = { review: '复习', recall: '回翻', test: '直接考', retry: '再试一次', learn: '学新句' };
+
+// 把句子画成可以点词的样子：words 里列出的词各自是一个按钮，点了显示解释
+// marks 是要用强调色标出的片段（去掉注音后的原文），用来在参考句里标出改正的地方。
+export function sentenceNode(s, { cls, onWord, activeWord, marks } = {}) {
+  const el = h('p', { lang: 'ja', class: 'ja ' + (cls || '') });
+  const text = plain(s.ja);
+  const fixes = [];
+  for (const m of marks || []) {
+    const at = m ? text.indexOf(m) : -1;
+    if (at >= 0) fixes.push({ start: at, end: at + m.length });
+  }
+  const spans = [];
+  let from = 0;
+  (s.words || []).forEach(([wj], i) => {
+    const w = plain(wj);
+    const at = text.indexOf(w, from);
+    if (at < 0) return;
+    spans.push({ start: at, end: at + w.length, i });
+    from = at + w.length;
+  });
+  let off = 0;
+  let holder = null;
+  let holderWord = -1;
+  for (const piece of parse(s.ja)) {
+    const atoms = piece.r ? [piece] : [...piece.t].map(ch => ({ t: ch }));
+    for (const atom of atoms) {
+      const span = spans.find(x => off >= x.start && off < x.end);
+      const wi = span ? span.i : -1;
+      if (wi !== holderWord || !holder) {
+        holderWord = wi;
+        // 一个词放在一个不换行的盒子里，句子换行时就不会把词拆开
+        holder = wi < 0 ? h('span')
+          : onWord ? h('button', { type: 'button', class: 'w word' + (wi === activeWord ? ' on' : ''), onClick: () => onWord(wi) })
+            : h('span', { class: 'w' });
+        el.append(holder);
+      }
+      const node = atom.r ? h('ruby', null, atom.t, h('rt', null, atom.r)) : atom.t;
+      const fixed = fixes.some(x => off < x.end && off + atom.t.length > x.start);
+      holder.append(fixed ? h('span', { class: 'fix' }, node) : node);
+      off += atom.t.length;
+    }
+  }
+  return el;
+}
+
+function playButtons(s, big) {
+  if (!audioAvailable(s)) return null;
+  const rate = getState().settings.rate;
+  return h('div', { class: 'play-col' },
+    h('button', { type: 'button', class: 'play' + (big ? ' big' : ''), 'aria-label': '播放这句话', onClick: () => play(s, { rate }) }, icon.play(big ? 30 : 24)),
+    button('btn-quiet small', '慢速', () => play(s, { slow: true, rate })),
+  );
+}
+
+// 逐词解释。每个词右边的星号把它加入或移出生词本；onChange 用来在改动后重画。
+export function wordList(s, onChange) {
+  const vocab = getState().vocab;
+  return h('div', { class: 'words' }, s.words.map(([wj, wz]) => {
+    const key = plain(wj);
+    const saved = !!vocab[key] && !vocab[key].del;
+    return h('div', { class: 'word-row' },
+      h('div', { class: 'word-text' }, h('div', { class: 'word-ja' }, ja(wj)), h('div', { class: 'word-zh' }, prose(wz))),
+      h('button', {
+        type: 'button', class: 'star' + (saved ? ' on' : ''), 'aria-label': saved ? '从生词本移除' : '加入生词本', 'aria-pressed': saved ? 'true' : 'false',
+        onClick: () => {
+          update(state => {
+            if (saved) state.vocab[key] = { ...state.vocab[key], del: true, u: Date.now() };
+            else state.vocab[key] = { ja: wj, zh: wz, sid: s.id, t: Date.now(), u: Date.now() };
+          });
+          if (onChange) onChange();
+        },
+      }, saved ? icon.starFill() : icon.star()),
+    );
+  }));
+}
+
+function grammarRows(s, openGrammar) {
+  if (!s.grammar.length) return null;
+  return h('div', { class: 'grammar-rows' }, s.grammar.map(id => {
+    const g = grammarById.get(id);
+    if (!g) return null;
+    return h('button', { type: 'button', class: 'row-link', onClick: () => openGrammar(id) },
+      h('span', { class: 'row-main' }, h('span', { class: 'tag' }, '语法'), h('span', { lang: 'ja', class: 'ja' }, rubyNodes(g.title))),
+      icon.right());
+  }));
+}
+
+// 把学习者的答案里出错的片段标出来
+function markAnswer(answer, errors) {
+  const el = h('p', { lang: 'ja', class: 'ja ja-mid answer' });
+  const marks = [];
+  for (const e of errors || []) {
+    if (!e.from) continue;
+    let at = answer.indexOf(e.from);
+    while (at >= 0 && marks.some(m => at < m.end && at + e.from.length > m.start)) at = answer.indexOf(e.from, at + 1);
+    if (at >= 0) marks.push({ start: at, end: at + e.from.length });
+  }
+  marks.sort((a, b) => a.start - b.start);
+  let pos = 0;
+  for (const m of marks) {
+    if (m.start > pos) el.append(answer.slice(pos, m.start));
+    el.append(h('span', { class: 'err' }, answer.slice(m.start, m.end)));
+    pos = m.end;
+  }
+  if (pos < answer.length) el.append(answer.slice(pos));
+  return el;
+}
+
+export function practiceView(ctx) {
+  const session = getSession();
+  const root = h('div', { class: 'practice' });
+  if (!session) {
+    queueMicrotask(() => ctx.go('#today'));
+    return root;
+  }
+  let ui = {};
+  let itemKey = '';
+
+  function leave() {
+    stop();
+    endSession();
+    ctx.go(session.kind === 'test' ? '#library' : '#today');
+  }
+
+  function next() {
+    stop();
+    session.advance();
+    ui = {};
+    paint();
+    window.scrollTo(0, 0);
+  }
+
+  function topbar() {
+    const total = session.queue.length;
+    const n = Math.min(session.i + 1, total);
+    const bar = total <= 10
+      ? h('div', { class: 'dots', role: 'img', 'aria-label': `第 ${n} 项，共 ${total} 项` },
+        session.queue.map((_, i) => h('span', { class: 'dot' + (i < session.i ? ' done' : i === session.i ? ' now' : '') })))
+      : h('div', { class: 'bar', role: 'img', 'aria-label': `第 ${n} 项，共 ${total} 项` },
+        h('span', { style: { width: `${(session.i / total) * 100}%` } }));
+    return h('div', { class: 'topbar' },
+      h('button', { type: 'button', class: 'icon-btn', 'aria-label': '退出练习', onClick: leave }, icon.close()),
+      bar,
+      h('div', { class: 'count' }, `${n} / ${total}`));
+  }
+
+  function meta(s, extra) {
+    const scene = sceneById.get(s.scene);
+    return h('div', { class: 'meta' }, `${scene.title} · ${groupOf(s).title}`, extra ? `　${extra}` : '');
+  }
+
+  function typeTag(s) {
+    return h('span', { class: 'type-tag' + (s.type === 'hear' ? ' hear' : '') }, s.type === 'say' ? '要会说' : '只要听懂');
+  }
+
+  // —— 学新句 ——
+  function learn(item, s) {
+    if (ui.step == null) {
+      ui.step = audioAvailable(s) ? 0 : 1;
+      ui.word = -1;
+      if (ui.step === 0) play(s, { rate: getState().settings.rate });
+    }
+    const steps = ['听', '读', '懂'];
+    const stepper = h('div', { class: 'stepper' }, steps.map((name, i) => h('button', {
+      type: 'button', class: 'step' + (i === ui.step ? ' now' : i < ui.step ? ' done' : ''),
+      disabled: i === 0 && !audioAvailable(s),
+      onClick: () => { ui.step = i; paint(); },
+    }, name)));
+    const head = h('div', { class: 'learn-head' }, stepper, h('div', { class: 'learn-tags' }, typeTag(s)));
+    const body = [topbar(), meta(s), head];
+    const first = groupOf(s).sentences[0].id === s.id;
+    if (first && groupOf(s).intro) body.push(h('p', { class: 'intro' }, groupOf(s).intro));
+    if (s.type === 'hear') body.push(h('div', { class: 'who' }, `${s.who}说：`));
+
+    if (ui.step === 0) {
+      body.push(h('div', { class: 'panel listen-panel' },
+        h('p', { class: 'hint' }, '先听一遍，猜猜是什么意思'),
+        playButtons(s, true)));
+      body.push(footer(button('btn-primary', '显示原文', () => { ui.step = 1; paint(); })));
+      return body;
+    }
+
+    const onWord = wi => { ui.word = ui.word === wi ? -1 : wi; paint(); };
+    body.push(h('div', { class: 'panel sentence-panel' },
+      sentenceNode(s, { cls: 'ja-hero', onWord, activeWord: ui.word }),
+      playButtons(s)));
+    if (ui.word >= 0 && s.words[ui.word]) {
+      body.push(h('div', { class: 'word-pop' }, ja(s.words[ui.word][0], 'word-ja'), prose(s.words[ui.word][1], 'word-zh')));
+    } else if (ui.step === 1) {
+      body.push(h('p', { class: 'hint left' }, '点句子里的词可以看意思'));
+    }
+
+    if (ui.step === 1) {
+      body.push(footer(button('btn-primary', '显示意思', () => { ui.step = 2; ui.word = -1; paint(); })));
+      return body;
+    }
+
+    body.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '意思'), h('p', { class: 'zh-mid' }, s.zh)));
+    body.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '逐词'), wordList(s, paint)));
+    const g = grammarRows(s, id => ctx.sheet(grammarSheet(id)));
+    if (g) body.push(g);
+    if (s.note) body.push(h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)));
+    const label = session.nextStartsRecall ? '学完了，开始回翻' : '下一句';
+    body.push(footer(button('btn-primary', label, next)));
+    return body;
+  }
+
+  // —— 回翻：输入 ——
+  function input(item, s) {
+    const submit = async () => {
+      const text = ui.text ? ui.text.trim() : '';
+      if (!text || ui.busy) return;
+      ui.busy = true;
+      paint();
+      const grade = await gradeAnswer(s, text);
+      if (getSession() !== session || session.current !== item) return;
+      ui = { phase: 'result', answer: text, grade, verdict: grade ? grade.verdict : '', types: [] };
+      paint();
+      window.scrollTo(0, 0);
+      if (audioAvailable(s)) play(s, { rate: getState().settings.rate });
+    };
+    const giveUp = () => {
+      ui = { phase: 'result', answer: '', grade: { verdict: 'skip', by: 'local', errors: [], corrected: '', comment: '' }, verdict: 'skip', types: [] };
+      paint();
+      if (audioAvailable(s)) play(s, { rate: getState().settings.rate });
+    };
+    const area = h('textarea', {
+      id: 'answer', lang: 'ja', class: 'answer-input', rows: '3', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false',
+      placeholder: '在这里写日语', disabled: ui.busy,
+      onInput: e => { ui.text = e.target.value; submitBtn.disabled = !ui.text.trim(); },
+      onKeydown: e => {
+        if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && e.keyCode !== 229) {
+          e.preventDefault();
+          submit();
+        }
+      },
+    });
+    area.value = ui.text || '';
+    const submitBtn = button('btn-primary grow', ui.busy ? '批改中…' : '提交', submit, { disabled: ui.busy || !(ui.text && ui.text.trim()) });
+    setTimeout(() => { if (!ui.busy && document.body.contains(area)) area.focus({ preventScroll: true }); }, 30);
+    return [
+      topbar(),
+      meta(s, MODE_LABEL[item.mode]),
+      h('div', { class: 'block' }, h('div', { class: 'label' }, '把这句话说成日语'), h('p', { class: 'zh-big' }, s.zh)),
+      h('div', { class: 'block' },
+        h('label', { for: 'answer', class: 'label' }, '你的回答'),
+        area,
+        h('div', { class: 'label' }, '汉字写不出来可以用假名')),
+      h('div', { class: 'actions' },
+        button('btn-quiet', '不会，看答案', giveUp, { disabled: ui.busy }),
+        submitBtn),
+    ];
+  }
+
+  // —— 回翻：批改结果 ——
+  function result(item, s) {
+    const g = ui.grade;
+    const self = !g;                       // AI 不可用：对照原句自己打分
+    const verdict = ui.verdict;            // 可能被“批改有误”改过
+    const errors = g && verdict !== 'ok' ? g.errors : [];
+    const head = {
+      ok: ['写对了', 'good'],
+      meh: ['意思对，但不太自然', 'warn'],
+      bad: [errors.length ? `${errors.length} 处要改` : '有地方要改', 'warn'],
+      skip: ['没写出来', 'warn'],
+      '': ['对照一下，自己判断', ''],
+    }[verdict];
+    const body = [topbar(), meta(s, MODE_LABEL[item.mode])];
+    body.push(h('div', { class: 'block' }, h('p', { class: 'zh-mid' }, s.zh)));
+
+    const left = [];
+    if (ui.answer) {
+      left.push(h('div', { class: 'panel' },
+        h('div', { class: 'panel-head' }, h('span', { class: 'label' }, '你写的'), h('span', { class: 'verdict ' + head[1] }, head[0])),
+        markAnswer(ui.answer, errors)));
+    } else {
+      left.push(h('div', { class: 'panel' }, h('div', { class: 'panel-head' },
+        h('span', { class: 'label' }, '这次没写出来'), h('span', { class: 'verdict warn' }, '先记住这句'))));
+    }
+
+    const sameAsRef = ui.answer && normalize(ui.answer) === normalize(plain(s.ja));
+    const heroLabel = verdict === 'ok' && !sameAsRef && ui.answer ? '你的说法也对。参考说法' : '这样说';
+    const right = [];
+    right.push(h('div', { class: 'panel hero' },
+      h('div', { class: 'hero-text' }, h('div', { class: 'label' }, heroLabel),
+        sentenceNode(s, { cls: 'ja-hero', marks: errors.map(e => plain(e.to)) })),
+      audioAvailable(s) && h('button', { type: 'button', class: 'play', 'aria-label': '播放这句话', onClick: () => play(s, { rate: getState().settings.rate }) }, icon.play(24))));
+
+    if (g && g.by === 'ai' && g.corrected && verdict !== 'ok') {
+      const c = normalize(plain(g.corrected));
+      if (c !== normalize(plain(s.ja)) && c !== normalize(ui.answer)) {
+        right.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '按你的写法改'), h('p', { class: 'ja ja-mid', lang: 'ja' }, rubyNodes(g.corrected))));
+      }
+    }
+
+    if (errors.length) {
+      right.push(h('div', { class: 'errors' }, errors.map((e, i) => h('div', { class: 'error' },
+        h('div', { class: 'num' }, String(i + 1)),
+        h('div', { class: 'error-body' },
+          h('div', { class: 'error-head' },
+            h('span', { class: 'error-type' }, typeName(e.type)),
+            (e.from || e.to) && h('span', { lang: 'ja', class: 'ja error-change' },
+              e.from && h('span', { class: 'err-text' }, e.from), e.from && e.to && ' → ', e.to && h('span', { class: 'fix' }, rubyNodes(e.to)))),
+          h('p', { class: 'explain' }, prose(e.explain)))))));
+    }
+    if (g && g.comment && verdict !== 'ok') right.push(h('p', { class: 'note' }, prose(g.comment)));
+
+    if (self) {
+      right.push(h('div', { class: 'block self' },
+        h('div', { class: 'label' }, '和上面的参考说法对照一下，自己判断'),
+        h('div', { class: 'choices' }, [['ok', '写对了'], ['meh', '差不多'], ['bad', '写错了']].map(([v, name]) =>
+          h('button', { type: 'button', class: 'choice' + (verdict === v ? ' on' : ''), 'aria-pressed': verdict === v ? 'true' : 'false', onClick: () => { ui.verdict = v; if (v === 'ok') ui.types = []; paint(); } }, name))),
+        (verdict === 'meh' || verdict === 'bad') && [
+          h('div', { class: 'label' }, '错在哪一类？可以不选'),
+          h('div', { class: 'chips' }, ERROR_TYPES.map(t => h('button', {
+            type: 'button', class: 'chip' + (ui.types.includes(t.id) ? ' on' : ''), 'aria-pressed': ui.types.includes(t.id) ? 'true' : 'false',
+            onClick: () => { ui.types = ui.types.includes(t.id) ? ui.types.filter(x => x !== t.id) : [...ui.types, t.id]; paint(); },
+          }, t.name))),
+        ]));
+    }
+
+    if (s.alt && s.alt.length) {
+      // 电脑上地方够，直接展开；手机上默认折叠
+      right.push(h('details', { class: 'alt', open: window.matchMedia('(min-width: 960px)').matches },
+        h('summary', null, h('span', null, '另一种说法'), icon.down()),
+        s.alt.map(a => h('p', { class: 'ja ja-mid', lang: 'ja' }, rubyNodes(a)))));
+    }
+    if (s.note) right.push(h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)));
+
+    if (ui.override) {
+      right.push(h('div', { class: 'block self' },
+        h('div', { class: 'label' }, '你觉得这次应该算'),
+        h('div', { class: 'choices' }, [['ok', '写对了'], ['meh', '不太自然'], ['bad', '写错了']].map(([v, name]) =>
+          h('button', { type: 'button', class: 'choice' + (verdict === v ? ' on' : ''), 'aria-pressed': verdict === v ? 'true' : 'false', onClick: () => { ui.verdict = v; ui.override = false; paint(); } }, name)))));
+    }
+
+    body.push(h('div', { class: 'result-grid' }, h('div', { class: 'result-col' }, left), h('div', { class: 'result-col' }, right)));
+
+    const preview = verdict ? schedule(card(s.id), verdict, today(), item.mode) : null;
+    const when = item.mode === 'retry' ? '再试一次不改变复习安排'
+      : item.mode === 'test' && preview && !preview.learned ? '这句留到以后正式学'
+        : preview ? nextReviewText(preview, today()) : '';
+    const finish = () => {
+      if (!ui.verdict) return;
+      const types = g && g.by === 'ai' && ui.verdict !== 'ok' ? g.errors.map(e => e.type) : ui.types;
+      const vocab = g && g.by === 'ai' && ui.verdict !== 'ok'
+        ? g.errors.filter(e => e.type === 'word' && e.to).map(e => ({ ja: e.to, zh: e.explain }))
+        : [];
+      session.record(ui.verdict, ui.verdict === 'ok' ? [] : types, vocab);
+      next();
+    };
+    ui.finish = finish;
+    body.push(footer(
+      when && h('div', { class: 'when' }, when),
+      h('div', { class: 'actions' },
+        g && g.by === 'ai' && button('btn-quiet', '批改有误', () => { ui.override = !ui.override; paint(); }),
+        button('btn-primary grow', session.i + 1 >= session.queue.length && !willRetry(item, verdict) ? '完成' : '下一句', finish, { disabled: !verdict }))));
+    return body;
+  }
+
+  function willRetry(item, verdict) {
+    return (verdict === 'bad' || verdict === 'skip') && item.mode !== 'retry' && item.mode !== 'test' && !session.retried.has(item.sid);
+  }
+
+  // —— 只要听懂的句子：听了以后自己判断懂没懂 ——
+  function listen(item, s) {
+    const has = audioAvailable(s);
+    if (!ui.started) {
+      ui.started = true;
+      if (has) play(s, { rate: getState().settings.rate });
+    }
+    const body = [topbar(), meta(s, MODE_LABEL[item.mode]), h('div', { class: 'who' }, `${s.who}对你说：`)];
+    if (!ui.revealed) {
+      if (has) {
+        body.push(h('div', { class: 'panel listen-panel' }, h('p', { class: 'hint' }, '听一听，这句话是什么意思？'), playButtons(s, true)));
+      } else {
+        body.push(h('div', { class: 'panel sentence-panel' }, sentenceNode(s, { cls: 'ja-hero' })));
+        body.push(h('p', { class: 'hint left' }, '这台设备没有日语语音，先看文字想一想意思'));
+      }
+      body.push(footer(button('btn-primary', '显示意思', () => { ui.revealed = true; paint(); })));
+      return body;
+    }
+    body.push(h('div', { class: 'panel sentence-panel' }, sentenceNode(s, { cls: 'ja-hero' }), playButtons(s)));
+    body.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '意思'), h('p', { class: 'zh-mid' }, s.zh)));
+    body.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '逐词'), wordList(s, paint)));
+    if (s.note) body.push(h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)));
+    const answer = v => { session.record(v); next(); };
+    body.push(footer(h('div', { class: 'actions' },
+      button('btn-outline grow', '没听懂', () => answer('bad')),
+      button('btn-primary grow', '听懂了', () => answer('ok')))));
+    return body;
+  }
+
+  // —— 小结 ——
+  function summary() {
+    const first = new Map();
+    for (const r of session.results) if (!first.has(r.sid)) first.set(r.sid, r);
+    const list = [...first.values()];
+    const ok = list.filter(r => r.verdict === 'ok').length;
+    const meh = list.filter(r => r.verdict === 'meh').length;
+    const bad = list.filter(r => r.verdict === 'bad' || r.verdict === 'skip');
+    const more = session.kind !== 'test' ? nextNewGroup() : null;
+    const body = [
+      h('div', { class: 'topbar' }, h('button', { type: 'button', class: 'icon-btn', 'aria-label': '关闭', onClick: leave }, icon.close()), h('div'), h('div', { class: 'count' })),
+      h('h1', { class: 'h1' }, session.kind === 'test' ? '考完了' : '这一组练完了'),
+      h('div', { class: 'tiles' },
+        tile(ok, '写对或听懂'),
+        tile(meh, '不太自然'),
+        tile(bad.length, '要再练')),
+    ];
+    if (session.kind === 'test') {
+      body.push(h('p', { class: 'note' }, '答对的句子已经算学过，一周后再考。没答对的留在场景里，以后正式学。'));
+    }
+    if (bad.length) {
+      body.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '这几句要再练'),
+        h('div', { class: 'list' }, bad.map(r => {
+          const s = sentenceById.get(r.sid);
+          return h('div', { class: 'list-item' }, h('p', { class: 'ja ja-mid', lang: 'ja' }, rubyNodes(s.ja)), h('p', { class: 'sub' }, s.zh));
+        }))));
+    }
+    body.push(footer(h('div', { class: 'actions col' },
+      more && button('btn-primary', '再来一组新句', () => { endSession(); startDaily({ newOnly: true }); ctx.go('#practice', true); }),
+      button(more ? 'btn-outline' : 'btn-primary', session.kind === 'test' ? '回到句库' : '回到今日', leave))));
+    return body;
+  }
+
+  function tile(n, label) {
+    return h('div', { class: 'tile' }, h('div', { class: 'tile-n' }, String(n)), h('div', { class: 'label' }, label));
+  }
+
+  function footer(...kids) {
+    return h('div', { class: 'footer' }, kids);
+  }
+
+  function grammarSheet(id) {
+    const g = grammarById.get(id);
+    return h('div', null,
+      h('h2', { class: 'h2 ja', lang: 'ja' }, rubyNodes(g.title)),
+      h('p', { class: 'explain' }, prose(g.explain)));
+  }
+
+  function paint() {
+    const item = session.current;
+    let body;
+    if (!item) body = summary();
+    else {
+      const s = sentenceById.get(item.sid);
+      const key = `${session.i}:${item.sid}`;
+      if (key !== itemKey) { itemKey = key; ui = {}; }
+      if (item.mode === 'learn') body = learn(item, s);
+      else if (s.type === 'hear') body = listen(item, s);
+      else if (ui.phase === 'result') body = result(item, s);
+      else body = input(item, s);
+    }
+    root.className = 'practice' + (item && ui.phase === 'result' ? ' wide' : '');
+    root.replaceChildren();
+    add(root, body);
+  }
+
+  // 电脑上的快捷键：回车下一句，空格播放
+  ctx.onKey(e => {
+    const item = session.current;
+    if (!item || e.isComposing) return;
+    const typing = e.target && /^(TEXTAREA|INPUT)$/.test(e.target.tagName);
+    const s = sentenceById.get(item.sid);
+    if (e.key === ' ' && !typing && e.target.tagName !== 'BUTTON') {
+      e.preventDefault();
+      play(s, { rate: getState().settings.rate });
+    } else if (e.key === 'Enter' && !typing && e.target.tagName !== 'BUTTON' && ui.phase === 'result' && ui.finish) {
+      e.preventDefault();
+      ui.finish();
+    }
+  });
+
+  paint();
+  return root;
+}

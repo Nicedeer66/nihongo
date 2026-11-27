@@ -1,0 +1,91 @@
+// 注音标记 {漢字|よみ} 的解析。网页、服务器和校验脚本共用这一份。
+
+const RUBY = /\{([^{}|]+)\|([^{}|]+)\}/g;
+// 汉字、々〆ヶ、半角和全角数字
+const KANJI = /[㐀-䶿一-鿿豈-﫿々〆0-9０-９]/;
+const KANJI_ALL = /^[㐀-䶿一-鿿豈-﫿々〆ヶ0-9０-９]+$/;
+const KANA_ALL = /^[぀-ゟ゠-ヿー]+$/;
+
+// 去掉注音，只留正文：{払|はら}えます → 払えます
+export function plain(text) {
+  return String(text).replace(RUBY, '$1');
+}
+
+// 全部换成读音：{払|はら}えます → はらえます
+export function kana(text) {
+  return String(text).replace(RUBY, '$2');
+}
+
+// 拆成片段：[{t:'クレジットカードで'}, {t:'払', r:'はら'}, {t:'えますか。'}]
+export function parse(text) {
+  const out = [];
+  let last = 0;
+  const s = String(text);
+  for (const m of s.matchAll(RUBY)) {
+    if (m.index > last) out.push({ t: s.slice(last, m.index) });
+    out.push({ t: m[1], r: m[2] });
+    last = m.index + m[0].length;
+  }
+  if (last < s.length) out.push({ t: s.slice(last) });
+  return out;
+}
+
+// 标记是否成对、读音是否是假名。没问题返回空字符串。
+export function checkMarkup(text) {
+  const s = String(text);
+  const rest = s.replace(RUBY, '');
+  if (/[{}|]/.test(rest)) return '的注音标记不成对';
+  for (const m of s.matchAll(RUBY)) {
+    if (!KANJI_ALL.test(m[1])) return `的注音标记里「${m[1]}」不全是汉字或数字`;
+    if (!KANA_ALL.test(m[2])) return `的读音「${m[2]}」不是假名`;
+  }
+  return '';
+}
+
+// 括号外是否还有汉字或数字
+export function hasBareKanji(text) {
+  return KANJI.test(String(text).replace(RUBY, ''));
+}
+
+// 把中文说明按「」拆开，「」里的算日语：
+// '也常说「カードで」（请刷卡）' → [{text:'也常说'}, {text:'カードで', ja:true}, {text:'（请刷卡）'}]
+export function jaSegments(text) {
+  const out = [];
+  const s = String(text);
+  const re = /「([^「」]*)」/g;
+  let last = 0;
+  for (const m of s.matchAll(re)) {
+    if (m.index > last) out.push({ text: s.slice(last, m.index) });
+    out.push({ text: m[1], ja: true });
+    last = m.index + m[0].length;
+  }
+  if (last < s.length) out.push({ text: s.slice(last) });
+  return out;
+}
+
+// 比较答案用：去掉空白和标点，片假名转平假名，全角字母数字转半角。
+export function normalize(text) {
+  return String(text)
+    .normalize('NFKC')
+    .replace(/[\s　。、，．,.!！?？「」『』（）()・~〜…\-]/g, '')
+    .replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60))
+    .toLowerCase();
+}
+
+// 学习者的答案是否和这句话一致。汉字写成假名也算对。
+// 做法：把参考句里每个带注音的词，在答案里出现的地方换成读音，再整句比较读音。
+export function sameAnswer(answer, reference) {
+  let a = String(answer);
+  const pairs = parse(reference).filter(x => x.r).sort((x, y) => y.t.length - x.t.length);
+  for (const p of pairs) a = a.split(p.t).join(p.r);
+  return loan(normalize(a)) === loan(normalize(kana(reference)));
+}
+
+// 日语里习惯写成拉丁字母的词，学习者写成片假名也算同一个词
+const LOAN = [['わいふぁい', 'wifi'], ['すいか', 'suica'], ['ぱすも', 'pasmo'], ['いこか', 'icoca'], ['えーてぃーえむ', 'atm'],
+  ['じぇいあーる', 'jr'], ['じぇーあーる', 'jr'], ['らいん', 'line'], ['あいしー', 'ic'], ['きゅーあーる', 'qr']];
+function loan(text) {
+  let t = text;
+  for (const [k, v] of LOAN) t = t.split(k).join(v);
+  return t;
+}

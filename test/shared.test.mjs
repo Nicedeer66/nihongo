@@ -1,0 +1,164 @@
+// 共用逻辑的测试：注音标记、答案比对、复习安排、记录合并、批改结果整理。
+// 运行：npm test
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { plain, kana, parse, checkMarkup, hasBareKanji, jaSegments, sameAnswer } from '../src/shared/ruby.mjs';
+import { STEPS, schedule, emptyCard, addDays, daysBetween, isDue, isMastered, streak, nextReviewText } from '../src/shared/srs.mjs';
+import { emptyState, sanitizeState, mergeState } from '../src/shared/merge.mjs';
+import { parseGrade } from '../src/shared/grading.mjs';
+
+const REF = 'クレジットカードで{払|はら}えますか。';
+
+test('注音标记：拆正文、读音和片段', () => {
+  assert.equal(plain(REF), 'クレジットカードで払えますか。');
+  assert.equal(kana(REF), 'クレジットカードではらえますか。');
+  assert.deepEqual(parse('{二人|ふたり}です。'), [{ t: '二人', r: 'ふたり' }, { t: 'です。' }]);
+});
+
+test('注音标记：检查格式', () => {
+  assert.equal(checkMarkup(REF), '');
+  assert.notEqual(checkMarkup('{払|はら'), '');
+  assert.notEqual(checkMarkup('{払|harae}'), '');
+  assert.notEqual(checkMarkup('{はら|はら}'), '');
+  assert.equal(hasBareKanji('払えます'), true);
+  assert.equal(hasBareKanji('{払|はら}えます'), false);
+  assert.equal(hasBareKanji('3つ'), true);
+  assert.equal(hasBareKanji('{1500|せんごひゃく}{円|えん}'), false);
+});
+
+test('中文说明里的「」算日语', () => {
+  assert.deepEqual(jaSegments('也常说「カードで」（请刷卡）'), [
+    { text: '也常说' }, { text: 'カードで', ja: true }, { text: '（请刷卡）' },
+  ]);
+});
+
+test('答案比对：汉字、假名、标点、空格都不影响', () => {
+  assert.equal(sameAnswer('クレジットカードで払えますか。', REF), true);
+  assert.equal(sameAnswer('クレジットカードではらえますか', REF), true);
+  assert.equal(sameAnswer(' くれじっとかーどで 払えますか？', REF), true);
+  assert.equal(sameAnswer('クレジットカードを払いますか', REF), false);
+  assert.equal(sameAnswer('クレジットカドで払えますか', REF), false, '长音不能省');
+  assert.equal(sameAnswer('ふたりです', '{二人|ふたり}です。'), true);
+  assert.equal(sameAnswer('二人です', '{二人|ふたり}です。'), true);
+  assert.equal(sameAnswer('ににんです', '{二人|ふたり}です。'), false);
+});
+
+test('答案比对：习惯写成拉丁字母的词，写片假名也算对', () => {
+  assert.equal(sameAnswer('ワイファイはありますか', 'Wi-Fiはありますか。'), true);
+  assert.equal(sameAnswer('wifiはありますか', 'Wi-Fiはありますか。'), true);
+  assert.equal(sameAnswer('スイカでおねがいします', 'Suicaでお{願|ねが}いします。'), true);
+  assert.equal(sameAnswer('ラインを交換してもいいですか', 'LINEを{交換|こうかん}してもいいですか。'), true);
+});
+
+test('复习安排：新学的句子明天再考，之后间隔拉长', () => {
+  const day = '2026-11-26';
+  let c = schedule(undefined, 'bad', day, 'recall');
+  assert.equal(c.learned, true);
+  assert.equal(c.due, '2026-11-27');
+  const gaps = [];
+  let today = c.due;
+  for (let i = 0; i < 4; i++) {
+    c = schedule(c, 'ok', today, 'review');
+    gaps.push(daysBetween(today, c.due));
+    today = c.due;
+  }
+  assert.deepEqual(gaps, [3, 7, 15, 30]);
+  assert.equal(isMastered(c), true);
+});
+
+test('复习安排：答错回到 1 天，不自然保持间隔，重试不改安排', () => {
+  const day = '2026-11-26';
+  const base = { ...emptyCard(), learned: true, step: 3, due: day };
+  const bad = schedule(base, 'bad', day, 'review');
+  assert.equal(bad.step, 0);
+  assert.equal(bad.due, addDays(day, 1));
+  assert.equal(bad.lapses, 1);
+  const meh = schedule(base, 'meh', day, 'review');
+  assert.equal(meh.step, 3);
+  assert.equal(meh.due, addDays(day, STEPS[3]));
+  const retry = schedule(bad, 'ok', day, 'retry');
+  assert.deepEqual(retry, bad);
+});
+
+test('复习安排：直接考，对了跳到 7 天，错了留到以后学', () => {
+  const day = '2026-11-26';
+  const ok = schedule(undefined, 'ok', day, 'test');
+  assert.equal(ok.learned, true);
+  assert.equal(ok.due, addDays(day, 7));
+  const bad = schedule(undefined, 'bad', day, 'test');
+  assert.equal(bad.learned, false);
+  assert.equal(bad.want, true);
+  assert.equal(isDue(bad, day), false);
+});
+
+test('日期：跨月、跨年、提示文字', () => {
+  assert.equal(addDays('2026-12-30', 3), '2027-01-02');
+  assert.equal(daysBetween('2026-02-27', '2026-03-01'), 2);
+  assert.equal(nextReviewText({ learned: true, due: '2026-11-27' }, '2026-11-26'), '这句明天再考一次');
+  assert.equal(nextReviewText({ learned: true, due: '2026-12-03' }, '2026-11-26'), '这句 7 天后再考');
+});
+
+test('连续天数：今天还没学时从昨天往前数', () => {
+  const days = { '2026-11-24': { n: 3, new: 0 }, '2026-11-25': { n: 5, new: 5 } };
+  assert.equal(streak(days, '2026-11-26'), 2);
+  days['2026-11-26'] = { n: 1, new: 0 };
+  assert.equal(streak(days, '2026-11-26'), 3);
+  assert.equal(streak({}, '2026-11-26'), 0);
+});
+
+test('记录整理：坏数据被丢掉，不会让程序出错', () => {
+  const s = sanitizeState({
+    cards: { 's01-01': { learned: 1, step: 2.5, due: 'tomorrow', u: 5 }, 'bad id': { learned: true }, 's01-02': 'x' },
+    days: { '2026-11-26': { n: '3' }, nope: { n: 1 } },
+    events: [{ t: 1, sid: 's01-01', verdict: 'ok' }, { t: 'x' }, { t: 2, sid: 's01-01', verdict: 'weird' }],
+    vocab: { 払えます: { ja: '{払|はら}えます', zh: '能付' }, bad: 5 },
+    settings: { newPerDay: 7, theme: 'pink', focus: 's06' },
+  });
+  assert.deepEqual(Object.keys(s.cards), ['s01-01']);
+  assert.equal(s.cards['s01-01'].step, -1);
+  assert.equal(s.cards['s01-01'].due, '');
+  assert.deepEqual(Object.keys(s.days), ['2026-11-26']);
+  assert.equal(s.events.length, 1);
+  assert.deepEqual(Object.keys(s.vocab), ['払えます']);
+  assert.equal(s.settings.newPerDay, 5);
+  assert.equal(s.settings.theme, 'dark');
+  assert.equal(s.settings.focus, 's06');
+  assert.deepEqual(sanitizeState(null), emptyState());
+});
+
+test('记录合并：每句取较新的那份，作答记录不重复', () => {
+  const a = emptyState(), b = emptyState();
+  a.cards['s01-01'] = { ...emptyCard(), learned: true, step: 1, u: 10 };
+  b.cards['s01-01'] = { ...emptyCard(), learned: true, step: 2, u: 20 };
+  a.cards['s01-02'] = { ...emptyCard(), learned: true, step: 0, u: 5 };
+  a.days['2026-11-26'] = { n: 4, new: 2 };
+  b.days['2026-11-26'] = { n: 6, new: 1 };
+  a.events = [{ t: 1, sid: 's01-01', verdict: 'ok', types: [] }];
+  b.events = [{ t: 1, sid: 's01-01', verdict: 'ok', types: [] }, { t: 2, sid: 's01-02', verdict: 'bad', types: ['particle'] }];
+  a.settings.u = 3;
+  a.settings.newPerDay = 10;
+  const m = mergeState(a, b);
+  assert.equal(m.cards['s01-01'].step, 2);
+  assert.equal(m.cards['s01-02'].step, 0);
+  assert.deepEqual(m.days['2026-11-26'], { n: 6, new: 2 });
+  assert.equal(m.events.length, 2);
+  assert.equal(m.settings.newPerDay, 10);
+  assert.deepEqual(mergeState(b, a), m, '合并结果和顺序无关');
+});
+
+test('批改结果整理：接受合法结果，拒绝不合格式的', () => {
+  const g = parseGrade('好的：{"verdict":"wrong","corrected":"クレジットカードで{払|はら}えますか。","errors":[{"type":"particle","from":"を","to":"で","explain":"表示手段用「で」。"},{"type":"nonsense","from":"x","to":"y","explain":"说明"}],"comment":""}');
+  assert.equal(g.verdict, 'bad');
+  assert.equal(g.errors.length, 2);
+  assert.equal(g.errors[1].type, 'word');
+  assert.equal(parseGrade('不是 JSON'), null);
+  assert.equal(parseGrade('{"verdict":"maybe"}'), null);
+  assert.equal(parseGrade({ verdict: 'correct', corrected: 'はい', errors: [] }).verdict, 'ok');
+});
+
+test('批改结果整理：读音标注格式不对时去掉花括号', () => {
+  const g = parseGrade({ verdict: 'unnatural', corrected: '{払|harae}ます', errors: [], comment: 'x'.repeat(200) });
+  assert.equal(g.verdict, 'meh');
+  assert.equal(g.corrected, '払ます');
+  assert.equal(g.comment.length, 80);
+});

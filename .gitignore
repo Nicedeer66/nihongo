@@ -1,0 +1,6 @@
+node_modules/
+dist/
+fonts/src/
+server/data/
+src/app/generated/
+.env

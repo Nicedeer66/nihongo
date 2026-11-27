@@ -1,0 +1,17 @@
+{
+  "name": "nihongo-huifan",
+  "version": "0.1.0",
+  "private": true,
+  "description": "日语回翻学习网站",
+  "type": "module",
+  "scripts": {
+    "validate": "node tools/validate.mjs",
+    "build": "node tools/build.mjs",
+    "test": "node --test test/shared.test.mjs test/server.test.mjs",
+    "test:e2e": "node tools/build.mjs && node test/e2e.mjs",
+    "start": "node server/server.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
