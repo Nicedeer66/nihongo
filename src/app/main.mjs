@@ -6,7 +6,7 @@ import { setGrader } from './grade.mjs';
 import { initPlatform, MODE } from './platform.mjs';
 import { onAudioChange, stop } from './audio.mjs';
 import { practiceView } from './practice.mjs';
-import { todayView, libraryView, sceneView, sentenceView, meView, vocabView, grammarView, settingsView, loginView } from './views.mjs';
+import { todayView, libraryView, sceneView, sentenceView, meView, vocabView, grammarView, settingsView, loginView, flagsView } from './views.mjs';
 
 const app = document.getElementById('app');
 const VIEWS = {
@@ -16,6 +16,7 @@ const VIEWS = {
   sentence: sentenceView,
   me: meView,
   vocab: vocabView,
+  flags: flagsView,
   grammar: grammarView,
   prefs: settingsView,
   practice: practiceView,

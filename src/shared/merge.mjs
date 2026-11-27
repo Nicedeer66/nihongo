@@ -10,6 +10,7 @@ export function emptyState() {
     days: {},      // 日期 → { n: 当天练的句数, new: 当天新学的句数 }
     events: [],    // 每次作答的记录 { t, sid, verdict, types }，用来统计弱项
     vocab: {},     // 生词本：词 → { ja, zh, sid, t, u, del }
+    flags: {},     // 标记有问题的句子：句子编号 → { t, u, del }
     settings: { newPerDay: 5, reviewCap: 20, theme: 'dark', rate: 1, u: 0 },
     u: 0,
   };
@@ -75,6 +76,16 @@ export function sanitizeState(raw) {
       };
     }
   }
+  if (isObj(raw.flags)) {
+    for (const [sid, f] of Object.entries(raw.flags)) {
+      if (!/^s\d{2}-\d{2}$/.test(sid) || !isObj(f)) continue;
+      out.flags[sid] = {
+        t: Number.isFinite(f.t) ? f.t : 0,
+        u: Number.isFinite(f.u) ? f.u : 0,
+        ...(f.del ? { del: true } : {}),
+      };
+    }
+  }
   if (isObj(raw.settings)) {
     const s = raw.settings;
     if ([5, 10, 15].includes(s.newPerDay)) out.settings.newPerDay = s.newPerDay;
@@ -111,6 +122,10 @@ export function mergeState(a, b) {
   for (const k of new Set([...Object.keys(a.vocab), ...Object.keys(b.vocab)])) {
     const x = a.vocab[k], y = b.vocab[k];
     out.vocab[k] = !y ? x : !x ? y : (y.u > x.u ? y : x);
+  }
+  for (const k of new Set([...Object.keys(a.flags), ...Object.keys(b.flags)])) {
+    const x = a.flags[k], y = b.flags[k];
+    out.flags[k] = !y ? x : !x ? y : (y.u > x.u ? y : x);
   }
   out.settings = b.settings.u > a.settings.u ? b.settings : a.settings;
   out.u = Math.max(a.u, b.u);

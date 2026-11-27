@@ -181,7 +181,10 @@ async function staticFlow(browser) {
   await shot(page, 'scene');
   await page.locator('.sentence-row').first().click();
   await page.waitForSelector('.words');
+  await page.click('.flag');
+  await page.waitForSelector('.flag.on');
   await shot(page, 'sentence');
+  assert.equal(Object.keys((await state(page)).flags).length, 1, '标记了一句有问题');
   await page.locator('.grammar-rows .row-link').first().click();
   await page.waitForSelector('.explain.big');
   await shot(page, 'grammar');
@@ -190,6 +193,10 @@ async function staticFlow(browser) {
   await page.goto(pathToFileURL(join(dist, 'static.html')).href + '#me');
   await page.waitForSelector('.tiles');
   await shot(page, 'me');
+  await page.click('text=有问题的句子');
+  await page.waitForSelector('.vocab-row');
+  await shot(page, 'flags');
+  await page.goto(pathToFileURL(join(dist, 'static.html')).href + '#me');
   await page.click('text=生词本');
   await page.waitForSelector('.vocab-row');
   await page.goto(pathToFileURL(join(dist, 'static.html')).href + '#grammar');

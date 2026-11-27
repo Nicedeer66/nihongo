@@ -6,7 +6,7 @@ import { dueList, nextNewGroup, todayCount, sceneProgress, startDaily, startTest
 import { streak, isMastered } from '../shared/srs.mjs';
 import { typeName } from '../shared/grading.mjs';
 import { plain } from '../shared/ruby.mjs';
-import { sentenceNode, wordList } from './practice.mjs';
+import { sentenceNode, wordList, flagButton } from './practice.mjs';
 import { play, audioAvailable } from './audio.mjs';
 import { MODE, login, logout, saveFile } from './platform.mjs';
 
@@ -179,7 +179,8 @@ export function sentenceView(ctx, id) {
     })),
     s.alt && s.alt.length > 0 && h('div', { class: 'block' }, h('div', { class: 'label' }, '另一种说法'),
       s.alt.map(a => h('p', { class: 'ja ja-mid', lang: 'ja' }, rubyNodes(a)))),
-    s.note && h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)));
+    s.note && h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)),
+    flagButton(s));
 }
 
 // —— 我的进度 ——
@@ -190,6 +191,7 @@ export function meView() {
   const max = weak.length ? weak[0][1] : 0;
   const vocabCount = Object.values(st.vocab).filter(v => !v.del).length;
   const grammarCount = encounteredGrammar().length;
+  const flagCount = Object.values(st.flags).filter(f => !f.del).length;
   return page('me',
     h('div', { class: 'head-row' }, h('h1', { class: 'h1' }, '我的进度')),
     h('div', { class: 'tiles' },
@@ -208,6 +210,7 @@ export function meView() {
     h('div', { class: 'card links' },
       h('a', { href: '#vocab', class: 'row-link' }, h('span', { class: 'row-title' }, '生词本'), h('span', { class: 'row-side' }, `${vocabCount} 个词`, icon.right())),
       h('a', { href: '#grammar', class: 'row-link' }, h('span', { class: 'row-title' }, '语法本'), h('span', { class: 'row-side' }, `${grammarCount} 个语法点`, icon.right())),
+      h('a', { href: '#flags', class: 'row-link' }, h('span', { class: 'row-title' }, '有问题的句子'), h('span', { class: 'row-side' }, `${flagCount} 句`, icon.right())),
       h('a', { href: '#prefs', class: 'row-link' }, h('span', { class: 'row-title' }, '设置和备份'), h('span', { class: 'row-side' }, icon.right()))),
     h('p', { class: 'sub pad' }, `句库共 ${o.total} 句，已经学过 ${o.learned} 句。`),
     syncLine());
@@ -229,6 +232,27 @@ export function vocabView() {
           s && h('a', { href: '#sentence-' + s.id, class: 'link small' }, h('span', { lang: 'ja', class: 'ja' }, plain(s.ja)))),
         h('button', { type: 'button', class: 'icon-btn', 'aria-label': '从生词本移除',
           onClick: () => update(state => { state.vocab[key] = { ...state.vocab[key], del: true, u: Date.now() }; }) }, icon.close(16)));
+    })));
+}
+
+// —— 标记有问题的句子 ——
+export function flagsView() {
+  const st = getState();
+  const list = Object.entries(st.flags).filter(([sid, f]) => !f.del && sentenceById.has(sid)).sort((a, b) => b[1].t - a[1].t);
+  return page(null,
+    backBar('#me', '有问题的句子'),
+    h('p', { class: 'sub pad' }, list.length
+      ? '这些是你标记过的句子。想修改时，把句子前面的编号发给 Claude 就行。'
+      : '练习时觉得哪句日语、读音或解释不对，点“这句好像有问题？标记一下”，它就会列在这里。'),
+    h('div', { class: 'list' }, list.map(([sid]) => {
+      const s = sentenceById.get(sid);
+      return h('div', { class: 'vocab-row' },
+        h('a', { href: '#sentence-' + sid, class: 'sentence-main' },
+          h('p', { class: 'label' }, sid),
+          h('p', { class: 'ja ja-small', lang: 'ja' }, rubyNodes(s.ja)),
+          h('p', { class: 'sub' }, s.zh)),
+        h('button', { type: 'button', class: 'icon-btn', 'aria-label': '取消标记',
+          onClick: () => update(state => { state.flags[sid] = { ...state.flags[sid], del: true, u: Date.now() }; }) }, icon.close(16)));
     })));
 }
 

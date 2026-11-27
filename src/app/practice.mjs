@@ -86,6 +86,21 @@ export function wordList(s, onChange) {
   }));
 }
 
+// “这句有问题”：标记 AI 写的句子里可能有的错误，在“我的”页面集中查看
+export function flagButton(s, onChange) {
+  const f = getState().flags[s.id];
+  const on = !!f && !f.del;
+  return h('button', {
+    type: 'button', class: 'flag' + (on ? ' on' : ''), 'aria-pressed': on ? 'true' : 'false',
+    onClick: () => {
+      update(state => {
+        state.flags[s.id] = on ? { ...state.flags[s.id], del: true, u: Date.now() } : { t: Date.now(), u: Date.now() };
+      });
+      if (onChange) onChange();
+    },
+  }, on ? '已标记这句有问题（再点一下取消）' : '这句好像有问题？标记一下');
+}
+
 function grammarRows(s, openGrammar) {
   if (!s.grammar.length) return null;
   return h('div', { class: 'grammar-rows' }, s.grammar.map(id => {
@@ -212,6 +227,7 @@ export function practiceView(ctx) {
     const g = grammarRows(s, id => ctx.sheet(grammarSheet(id)));
     if (g) body.push(g);
     if (s.note) body.push(h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)));
+    body.push(flagButton(s, paint));
     const label = session.nextStartsRecall ? '学完了，开始回翻' : '下一句';
     body.push(footer(button('btn-primary', label, next)));
     return body;
@@ -338,6 +354,7 @@ export function practiceView(ctx) {
         s.alt.map(a => h('p', { class: 'ja ja-mid', lang: 'ja' }, rubyNodes(a)))));
     }
     if (s.note) right.push(h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)));
+    right.push(flagButton(s, paint));
 
     if (ui.override) {
       right.push(h('div', { class: 'block self' },
@@ -396,6 +413,7 @@ export function practiceView(ctx) {
     body.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '意思'), h('p', { class: 'zh-mid' }, s.zh)));
     body.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '逐词'), wordList(s, paint)));
     if (s.note) body.push(h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)));
+    body.push(flagButton(s, paint));
     const answer = v => { session.record(v); next(); };
     body.push(footer(h('div', { class: 'actions' },
       button('btn-outline grow', '没听懂', () => answer('bad')),

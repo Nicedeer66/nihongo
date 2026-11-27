@@ -113,7 +113,9 @@ test('记录整理：坏数据被丢掉，不会让程序出错', () => {
     events: [{ t: 1, sid: 's01-01', verdict: 'ok' }, { t: 'x' }, { t: 2, sid: 's01-01', verdict: 'weird' }],
     vocab: { 払えます: { ja: '{払|はら}えます', zh: '能付' }, bad: 5 },
     settings: { newPerDay: 7, theme: 'pink', focus: 's06' },
+    flags: { 's06-24': { t: 1, u: 2 }, nope: { t: 1 } },
   });
+  assert.deepEqual(s.flags, { 's06-24': { t: 1, u: 2 } });
   assert.deepEqual(Object.keys(s.cards), ['s01-01']);
   assert.equal(s.cards['s01-01'].step, -1);
   assert.equal(s.cards['s01-01'].due, '');
