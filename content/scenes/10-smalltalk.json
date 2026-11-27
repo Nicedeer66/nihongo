@@ -557,6 +557,7 @@
             ]
           ],
           "grammar": [
+            "adj-te",
             "adj-na",
             "mo"
           ],
@@ -932,8 +933,8 @@
             ]
           ],
           "grammar": [
+            "tara",
             "te-kudasai",
-            "ni",
             "ne-yo"
           ]
         },

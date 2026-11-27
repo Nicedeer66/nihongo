@@ -419,6 +419,7 @@
             ]
           ],
           "grammar": [
+            "no-pron",
             "adj-i",
             "arimasuka"
           ],

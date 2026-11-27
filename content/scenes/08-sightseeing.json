@@ -514,6 +514,7 @@
             ]
           ],
           "grammar": [
+            "rentai",
             "arimasuka",
             "wo"
           ],
@@ -798,7 +799,7 @@
           "grammar": [
             "tai",
             "n-desu",
-            "wo"
+            "ga-maeoki"
           ],
           "alt": [
             "おみくじを{引|ひ}きたいです。"

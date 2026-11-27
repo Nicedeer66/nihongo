@@ -211,6 +211,7 @@
             ]
           ],
           "grammar": [
+            "ka-or",
             "arimasuka",
             "no"
           ],
@@ -578,8 +579,8 @@
             ]
           ],
           "grammar": [
+            "rentai",
             "te-imasu",
-            "ga",
             "masen"
           ],
           "alt": [
