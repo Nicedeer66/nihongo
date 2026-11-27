@@ -36,8 +36,8 @@ export function readConfig(env = process.env) {
     distDir: env.DIST_DIR || join(ROOT, 'dist'),
     aiKey: env.AI_API_KEY || env.DEEPSEEK_API_KEY || '',
     aiBase: (env.AI_BASE_URL || 'https://api.deepseek.com').replace(/\/+$/, ''),
-    aiModel: env.AI_MODEL || 'deepseek-v4-flash',
-    aiExtra: env.AI_EXTRA_JSON || '',          // 附加到请求里的参数，JSON 格式，比如关闭思考模式的开关
+    aiModel: env.AI_MODEL || 'deepseek-flash',
+    aiExtra: env.AI_EXTRA_JSON || '',          // 附加到请求里的参数，JSON 格式，比如 {"thinking":{"type":"disabled"}} 关掉深度思考
     gradeDailyLimit: Number(env.GRADE_DAILY_LIMIT || 400),
     sessionDays: 180,
   };
@@ -100,6 +100,43 @@ function safeEqual(a, b) {
 function clientIp(req) {
   const fwd = req.headers['x-forwarded-for'];
   return (typeof fwd === 'string' && fwd.split(',')[0].trim()) || req.socket.remoteAddress || '';
+}
+
+// —— AI 批改 ——
+// 返回 { grade, usage }。grade 为 null 表示 AI 的回答格式不对。服务器和 tools/ai-check.mjs 共用。
+export async function gradeWithAi(config, sentence, answer) {
+  let extra = {};
+  try {
+    extra = config.aiExtra ? JSON.parse(config.aiExtra) : {};
+  } catch {
+    extra = {};
+  }
+  const request = jsonMode => fetch(`${config.aiBase}/chat/completions`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', authorization: `Bearer ${config.aiKey}` },
+    signal: AbortSignal.timeout(60000),
+    body: JSON.stringify({
+      model: config.aiModel,
+      messages: [
+        { role: 'system', content: SYSTEM_PROMPT },
+        { role: 'user', content: userPrompt(sentence.zh, sentence.ja, answer) },
+      ],
+      temperature: 0.2,
+      max_tokens: 2000,
+      stream: false,
+      ...(jsonMode ? { response_format: { type: 'json_object' } } : {}),
+      ...extra,
+    }),
+  });
+  let res = await request(true);
+  if (res.status === 400 || res.status === 422) res = await request(false); // 有的模型不支持 JSON 模式，去掉再试一次
+  if (!res.ok) {
+    const detail = (await res.text().catch(() => '')).slice(0, 300);
+    throw new Error(`AI 接口返回 ${res.status}：${detail}`);
+  }
+  const data = await res.json();
+  const text = data && data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content;
+  return { grade: parseGrade(String(text || '')), usage: data.usage || null };
 }
 
 // —— 服务器 ——
@@ -180,41 +217,6 @@ export function createApp(config) {
       gradeCount.n = 0;
     }
     return gradeCount.n < config.gradeDailyLimit;
-  }
-
-  async function askAi(sentence, answer) {
-    let extra = {};
-    try {
-      extra = config.aiExtra ? JSON.parse(config.aiExtra) : {};
-    } catch {
-      extra = {};
-    }
-    const request = jsonMode => fetch(`${config.aiBase}/chat/completions`, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', authorization: `Bearer ${config.aiKey}` },
-      signal: AbortSignal.timeout(30000),
-      body: JSON.stringify({
-        model: config.aiModel,
-        messages: [
-          { role: 'system', content: SYSTEM_PROMPT },
-          { role: 'user', content: userPrompt(sentence.zh, sentence.ja, answer) },
-        ],
-        temperature: 0.2,
-        max_tokens: 800,
-        stream: false,
-        ...(jsonMode ? { response_format: { type: 'json_object' } } : {}),
-        ...extra,
-      }),
-    });
-    let res = await request(true);
-    if (res.status === 400 || res.status === 422) res = await request(false); // 有的模型不支持 JSON 模式，去掉再试一次
-    if (!res.ok) {
-      const detail = (await res.text().catch(() => '')).slice(0, 300);
-      throw new Error(`AI 接口返回 ${res.status}：${detail}`);
-    }
-    const data = await res.json();
-    const text = data && data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content;
-    return parseGrade(String(text || ''));
   }
 
   async function serveStatic(req, res, pathname) {
@@ -304,7 +306,7 @@ export function createApp(config) {
       if (!gradeAllowed()) return send(res, 429, { error: 'daily limit reached' });
       gradeCount.n += 1;
       try {
-        const grade = await askAi(sentence, answer);
+        const { grade } = await gradeWithAi(config, sentence, answer);
         if (!grade) return send(res, 502, { error: 'bad ai response' });
         return send(res, 200, { grade });
       } catch (e) {

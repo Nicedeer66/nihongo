@@ -65,7 +65,7 @@ cd /opt/zhunuan/nihongo && sudo npm ci && sudo npm run build
 sudo cp .env.example .env && sudo nano .env
 ```
 
-至少要填 `APP_PASSPHRASE`（登录口令）。`AI_API_KEY` 填 DeepSeek 的密钥；`AI_MODEL` 按 DeepSeek 控制台里显示的模型名填写。
+至少要填 `APP_PASSPHRASE`（登录口令）。`AI_API_KEY` 填 DeepSeek 的密钥；`AI_MODEL` 保持 `deepseek-flash` 就行。
 
 **5. 让网站一直运行。**
 
@@ -149,6 +149,7 @@ npm run validate
 | `npm test` | 共用逻辑和服务器的测试 |
 | `npm run test:e2e` | 在浏览器里把完整流程走一遍，需要 playwright |
 | `npm start` | 在本机启动服务器，需要先写好 `.env` |
+| `node tools/ai-check.mjs` | 用 24 道准备好的答案测 AI 批改准不准，换模型或改批改规则后跑一遍 |
 
 | 目录 | 内容 |
 | --- | --- |
