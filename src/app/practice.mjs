@@ -11,6 +11,8 @@ import { getSession, endSession, startDaily, nextNewGroup } from './session.mjs'
 
 const MODE_LABEL = { review: '复习', recall: '回翻', test: '直接考', retry: '再试一次', learn: '学新句' };
 
+const CLOSING = /^[。、，．？！」』）…]$/;
+
 // 把句子画成可以点词的样子：words 里列出的词各自是一个按钮，点了显示解释
 // marks 是要用强调色标出的片段（去掉注音后的原文），用来在参考句里标出改正的地方。
 export function sentenceNode(s, { cls, onWord, activeWord, marks } = {}) {
@@ -38,6 +40,17 @@ export function sentenceNode(s, { cls, onWord, activeWord, marks } = {}) {
     for (const atom of atoms) {
       const span = spans.find(x => off >= x.start && off < x.end);
       const wi = span ? span.i : -1;
+      // 句号、逗号不单独留在行首：和前面的词放进同一个不换行的盒子
+      const last = el.lastChild;
+      if (wi < 0 && !atom.r && CLOSING.test(atom.t) && last && last.classList && last.classList.contains('w')) {
+        const group = h('span', { class: 'w' });
+        el.replaceChild(group, last);
+        group.append(last, atom.t);
+        holder = null;
+        holderWord = -2;
+        off += atom.t.length;
+        continue;
+      }
       if (wi !== holderWord || !holder) {
         holderWord = wi;
         // 一个词放在一个不换行的盒子里，句子换行时就不会把词拆开

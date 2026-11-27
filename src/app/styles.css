@@ -93,6 +93,7 @@ a { color: inherit; }
 .ja-hero { font-size: 26px; font-weight: 700; line-height: 1.9; overflow-wrap: anywhere; line-break: strict; }
 .ja-mid { font-size: 19px; font-weight: 500; line-height: 1.9; overflow-wrap: anywhere; }
 .ja-small { font-size: 16px; font-weight: 500; line-height: 1.9; overflow-wrap: anywhere; }
+ruby { ruby-align: center; }
 rt { font-size: max(9px, 0.42em); font-weight: 500; color: var(--text2); user-select: none; -webkit-user-select: none; }
 .zh-mid { font-size: 18px; font-weight: 700; line-height: 1.4; }
 .zh-big { font-size: 24px; font-weight: 700; line-height: 1.4; }
