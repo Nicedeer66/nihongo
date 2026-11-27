@@ -1,0 +1,22 @@
+# 让网站在服务器上一直运行，开机自动启动，出错自动重启。
+# 放到 /etc/systemd/system/nihongo.service，步骤见 README.md 的“部署到服务器”。
+[Unit]
+Description=日语回翻学习网站
+After=network.target
+
+[Service]
+Type=simple
+User=nihongo
+WorkingDirectory=/opt/zhunuan/nihongo
+ExecStart=/usr/bin/node server/server.mjs
+Restart=always
+RestartSec=3
+# 学习记录存在 server/data 里，只允许写这个目录
+ProtectSystem=strict
+ReadWritePaths=/opt/zhunuan/nihongo/server/data
+ProtectHome=true
+PrivateTmp=true
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

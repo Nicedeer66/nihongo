@@ -69,14 +69,23 @@ async function artifactPlatform() {
   const out = {};
   const uid = user ? await user.id() : null;
   if (db && uid) {
-    // 每个人的记录放在自己名下的私有位置。作答记录单独一份，避免单个文档过大。
+    // 每个人的记录放在自己名下的私有位置，别人看不到。作答记录单独一份，避免单个文档过大。
+    // 记录整份存成一段 JSON 文字：生词本用日语词当键名，直接存成字段可能不被接受。
     const mainDoc = db.doc(`data/users/${uid}/main`);
     const eventsDoc = db.doc(`data/users/${uid}/events`);
+    const parse = snap => {
+      try {
+        return snap.exists ? JSON.parse(snap.data().json) : null;
+      } catch {
+        return null;
+      }
+    };
     const read = async () => {
       const [m, e] = await Promise.all([mainDoc.get(), eventsDoc.get()]);
-      if (!m.exists) return null;
-      const events = e.exists && Array.isArray(e.data().list) ? e.data().list : [];
-      return { ...m.data(), events };
+      const main = parse(m);
+      if (!main) return null;
+      const events = parse(e);
+      return { ...main, events: Array.isArray(events) ? events : [] };
     };
     out.remote = {
       pull: read,
@@ -85,8 +94,8 @@ async function artifactPlatform() {
         const theirs = await read();
         const merged = theirs ? mergeState(sanitizeState(state), sanitizeState(theirs)) : sanitizeState(state);
         const { events, ...main } = merged;
-        await mainDoc.set(JSON.parse(JSON.stringify(main)));
-        await eventsDoc.set({ list: JSON.parse(JSON.stringify(events)) });
+        await mainDoc.set({ v: 1, json: JSON.stringify(main) });
+        await eventsDoc.set({ v: 1, json: JSON.stringify(events) });
         return merged;
       },
     };

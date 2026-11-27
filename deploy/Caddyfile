@@ -1,0 +1,8 @@
+# 服务器上已经用 Caddy 跑网站时用这个：把下面几行加到现有的 Caddyfile 末尾，
+# 把 jp.example.com 换成你的子域名。Caddy 会自动申请 HTTPS 证书。
+jp.example.com {
+    encode gzip
+    reverse_proxy 127.0.0.1:8787 {
+        header_up X-Forwarded-For {remote_host}
+    }
+}
