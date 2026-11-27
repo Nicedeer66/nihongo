@@ -84,6 +84,8 @@ writeFileSync(join(root, 'dist/index.html'), fullPage(server));
 writeFileSync(join(root, 'dist/static.html'), fullPage(local));
 writeFileSync(join(root, 'dist/artifact.html'), fragment(artifact, baseCss, ARTIFACT_HEAD));
 writeFileSync(join(root, 'dist/content.json'), JSON.stringify(content));
+// 发布到 Cloudflare 时不上传的文件（在线试用页和本地版用不着放在网站上）
+writeFileSync(join(root, 'dist/.assetsignore'), 'artifact.html\nstatic.html\n');
 if (hasFonts) {
   mkdirSync(join(root, 'dist/fonts'), { recursive: true });
   for (const f of FONT_FILES) copyFileSync(join(root, 'fonts', f), join(root, 'dist/fonts', f));

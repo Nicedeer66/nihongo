@@ -8,6 +8,9 @@
 - `npm run build`：生成 `dist/index.html`（正式版）、`dist/static.html`（本地版）、`dist/artifact.html`（在线试用页片段）。
 - `npm test`：共用逻辑和服务器的测试。
 - `npm run test:e2e`：构建后在浏览器里走一遍完整流程。改过页面或学习流程必须跑。
+- `node test/worker-smoke.mjs`：本机模拟 Cloudflare 版本。改过 `worker/` 或共用逻辑要跑。
+- `npm run deploy`：发布到线上 https://nihongo.liangdeer.com （Cloudflare Workers）。网页文件存在 KV 里，由 `tools/deploy.mjs` 上传，不用 Workers 的静态文件上传。
+- 服务器有两份实现：`worker/index.mjs`（线上）和 `server/server.mjs`（自建服务器备用），改接口时两边一起改。
 
 ## 约定
 

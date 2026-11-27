@@ -29,9 +29,37 @@
 
 三个版本的页面和句子完全一样，区别只在记录存在哪里、由谁批改。
 
-## 部署到服务器
+## 线上网站：Cloudflare Workers
 
-下面的步骤在你的 DigitalOcean 服务器上做，不会影响上面已有的网站和 VPN。`jp.example.com` 处换成你给这个网站定的子域名。
+网站部署在 Cloudflare Workers 上，网址 https://nihongo.liangdeer.com 。不需要自己的服务器。
+
+- 代码在 `worker/index.mjs`，设置在 `wrangler.toml`。
+- 学习记录、网页文件、音频都存在名为 STORE 的 KV 存储里。
+- 三个机密在 Cloudflare 后台设置，见下面“机密”。
+
+**更新网站**：改完代码或句子后运行下面的命令。它会重新构建，只上传有变化的文件，再发布新版本。需要环境变量 `CLOUDFLARE_API_TOKEN`（令牌模板 Edit Cloudflare Workers，再加 Zone DNS Edit）和 `CLOUDFLARE_ACCOUNT_ID`。
+
+```bash
+npm run deploy
+```
+
+**机密**：在 Cloudflare 后台依次进入 Workers & Pages → nihongo → Settings → Variables and Secrets，类型选 Secret。
+
+| 名字 | 内容 |
+| --- | --- |
+| `APP_PASSPHRASE` | 登录口令 |
+| `AI_API_KEY` | DeepSeek 密钥 |
+| `SESSION_SECRET` | 签名用的随机字符串，已经设好，不用动 |
+
+**本机测试 Cloudflare 版本**：
+
+```bash
+npm run build && node test/worker-smoke.mjs
+```
+
+## 部署到自己的服务器（备用）
+
+不用 Cloudflare 时，也可以放在自己的服务器上。下面的步骤在 DigitalOcean 服务器上做，不会影响上面已有的网站和 VPN。`jp.example.com` 处换成你给这个网站定的子域名。
 
 **1. 添加子域名。** 在管理域名的地方加一条 A 记录：名称填子域名的前缀（比如 `jp`），值填服务器的 IP。
 
@@ -151,6 +179,8 @@ npm run validate
 | `npm test` | 共用逻辑和服务器的测试 |
 | `npm run test:e2e` | 在浏览器里把完整流程走一遍，需要 playwright |
 | `npm start` | 在本机启动服务器，需要先写好 `.env` |
+| `npm run deploy` | 发布到 Cloudflare |
+| `node test/worker-smoke.mjs` | 在本机模拟 Cloudflare 运行，检查登录、同步、批改 |
 | `node tools/ai-check.mjs` | 用 24 道准备好的答案测 AI 批改准不准，换模型或改批改规则后跑一遍 |
 | `node tools/tts.mjs` | 用 DeepSeek 生成朗读音频，只重做改过的句子。需要 ffmpeg 和 DeepSeek 密钥 |
 | `python3 tools/reading-risk.py --mp3 待听.mp3` | 列出模型可能念错的句子，并把它们的音频拼成一个文件，听一遍就能查完 |
@@ -160,7 +190,8 @@ npm run validate
 | `content/` | 句子、语法点和编写规范 |
 | `src/shared/` | 网页和服务器共用的逻辑：注音、复习安排、记录合并、批改提示词 |
 | `src/app/` | 网页 |
-| `server/` | 服务器，只用 Node 自带的模块 |
+| `server/` | 自己服务器用的版本，只用 Node 自带的模块 |
+| `worker/` | Cloudflare Workers 用的版本（线上网站） |
 | `fonts/` | 裁剪过的 Zen Maru Gothic 日文字体，许可见 `fonts/OFL.txt` |
 | `tools/` | 构建、字体裁剪、句子校验 |
 | `deploy/` | 服务器上用的配置样例 |

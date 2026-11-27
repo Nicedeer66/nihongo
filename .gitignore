@@ -4,3 +4,5 @@ fonts/src/
 server/data/
 src/app/generated/
 .env
+.wrangler/
+.dev.vars

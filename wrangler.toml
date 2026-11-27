@@ -1,0 +1,21 @@
+# Cloudflare Workers 的部署设置。发布：npm run deploy
+name = "nihongo"
+main = "worker/index.mjs"
+compatibility_date = "2025-11-01"
+
+# 学习记录、登录失败次数、每天批改次数，以及网页、字体、音频（由 tools/deploy.mjs 上传）都存在这里
+[[kv_namespaces]]
+binding = "STORE"
+id = "2bfd36bc6cdf47cd9e642e4a93629980"
+
+[vars]
+AI_BASE_URL = "https://api.deepseek.com"
+AI_MODEL = "deepseek-flash"
+GRADE_DAILY_LIMIT = "400"
+
+[[routes]]
+pattern = "nihongo.liangdeer.com"
+custom_domain = true
+
+[observability]
+enabled = true
