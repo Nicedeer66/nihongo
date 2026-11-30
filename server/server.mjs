@@ -1,7 +1,7 @@
 // 网站的服务器：发网页、口令登录、保存和同步学习记录、调用 AI 批改。
 // 不依赖第三方库，装了 Node 22 以上就能跑：
 //   npm run build && npm start
-// 配置写在 nihongo/.env 里，见 .env.example。AI 的密钥只存在服务器上，不会发给网页。
+// 配置写在仓库根目录的 .env 里，见 .env.example。AI 的密钥只存在服务器上，不会发给网页。
 import http from 'node:http';
 import crypto from 'node:crypto';
 import { readFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
@@ -295,7 +295,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   loadEnv();
   const config = readConfig();
   if (!config.passphrase) {
-    console.error('没有设置登录口令。请在 nihongo/.env 里写一行 APP_PASSPHRASE=你的口令，然后重新启动。');
+    console.error('没有设置登录口令。请在 .env 里写一行 APP_PASSPHRASE=你的口令，然后重新启动。');
     process.exit(1);
   }
   if (!existsSync(join(config.distDir, 'index.html'))) {

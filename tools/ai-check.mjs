@@ -16,7 +16,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 loadEnv();
 const config = readConfig();
 if (!config.aiKey) {
-  console.error('没有 AI 密钥。请在 nihongo/.env 里填 AI_API_KEY。');
+  console.error('没有 AI 密钥。请在 .env 里填 AI_API_KEY。');
   process.exit(1);
 }
 const byId = new Map();

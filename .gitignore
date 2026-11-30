@@ -6,3 +6,4 @@ src/app/generated/
 .env
 .wrangler/
 .dev.vars
+__pycache__/

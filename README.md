@@ -73,18 +73,14 @@ curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
 sudo apt-get install -y nodejs git
 ```
 
-**3. 下载代码并生成网页。** 仓库如果是私有的，下载时要用 GitHub 账号登录（用户名加一个访问令牌）。
+**3. 下载代码并生成网页。**
 
 ```bash
-sudo git clone https://github.com/nicedeer66/zhunuan.git /opt/zhunuan
+sudo git clone https://github.com/Nicedeer66/nihongo.git /opt/nihongo
 ```
 
 ```bash
-cd /opt/zhunuan && sudo git checkout claude/japanese-learning-site-plan-h39n6k
-```
-
-```bash
-cd /opt/zhunuan/nihongo && sudo npm ci && sudo npm run build
+cd /opt/nihongo && sudo npm ci && sudo npm run build
 ```
 
 **4. 填写配置。** 复制配置模板，然后编辑它：
@@ -102,7 +98,7 @@ sudo useradd --system --no-create-home nihongo
 ```
 
 ```bash
-sudo mkdir -p server/data && sudo chown -R nihongo /opt/zhunuan/nihongo/server/data && sudo chown nihongo .env && sudo chmod 600 .env
+sudo mkdir -p server/data && sudo chown -R nihongo /opt/nihongo/server/data && sudo chown nihongo .env && sudo chmod 600 .env
 ```
 
 ```bash
@@ -144,12 +140,12 @@ sudo systemctl reload caddy
 ### 以后更新
 
 ```bash
-cd /opt/zhunuan && sudo git pull && cd nihongo && sudo npm ci && sudo npm run build && sudo systemctl restart nihongo
+cd /opt/nihongo && sudo git pull && sudo npm ci && sudo npm run build && sudo systemctl restart nihongo
 ```
 
 ### 备份
 
-学习记录在服务器的 `/opt/zhunuan/nihongo/server/data/users/owner.json`。另外，网站“设置和备份”页面里随时可以导出一份。
+学习记录在服务器的 `/opt/nihongo/server/data/users/owner.json`。另外，网站“设置和备份”页面里随时可以导出一份。
 
 ### 查看出错原因
 

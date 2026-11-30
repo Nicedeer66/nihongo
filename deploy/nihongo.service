@@ -7,13 +7,13 @@ After=network.target
 [Service]
 Type=simple
 User=nihongo
-WorkingDirectory=/opt/zhunuan/nihongo
+WorkingDirectory=/opt/nihongo
 ExecStart=/usr/bin/node server/server.mjs
 Restart=always
 RestartSec=3
 # 学习记录存在 server/data 里，只允许写这个目录
 ProtectSystem=strict
-ReadWritePaths=/opt/zhunuan/nihongo/server/data
+ReadWritePaths=/opt/nihongo/server/data
 ProtectHome=true
 PrivateTmp=true
 NoNewPrivileges=true

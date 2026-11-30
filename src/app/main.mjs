@@ -137,5 +137,5 @@ initPlatform().then(p => {
   else if (p.remote) pull();
 });
 
-// 调试和自动测试用的入口，和游戏里的 window.__zhunuan 是同一个用途
+// 调试和自动测试用的入口，浏览器测试依赖它
 window.__nihongo = { MODE, getState, update, importJson, exportJson, setGrader, render, session: getSession, sync };
