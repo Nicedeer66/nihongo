@@ -4,6 +4,7 @@
 // 用法：
 //   npm run deploy               构建并发布到线上（需要 CLOUDFLARE_API_TOKEN 和 CLOUDFLARE_ACCOUNT_ID）
 //   node tools/deploy.mjs --local  只把文件写进 wrangler dev 的本地 KV，供本机测试
+//   加 --course en                 发布英语课（wrangler.toml 里的 [env.en]：english.liangdeer.com）
 import { readFileSync, readdirSync, statSync, writeFileSync, rmSync, mkdtempSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -12,8 +13,13 @@ import { dirname, join, relative, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const dist = join(root, 'dist');
 const local = process.argv.includes('--local');
+const ci = process.argv.indexOf('--course');
+const COURSE = ci > 0 ? process.argv[ci + 1] : 'ja';
+if (!['ja', 'en'].includes(COURSE)) throw new Error('--course 只能是 ja 或 en');
+const EN = COURSE === 'en';
+const dist = join(root, EN ? 'dist-en' : 'dist');
+const envArgs = EN ? ['--env', 'en'] : [];
 const wrangler = join(root, 'node_modules', 'wrangler', 'bin', 'wrangler.js');
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.json': 'application/json; charset=utf-8', '.woff2': 'font/woff2',
@@ -22,13 +28,15 @@ const TYPES = {
 const SKIP = new Set(['artifact.html', 'static.html', '.assetsignore']);
 const MANIFEST_KEY = 'asset-manifest';
 
-const nsId = readFileSync(join(root, 'wrangler.toml'), 'utf8').match(/binding = "STORE"\s*\nid = "([0-9a-f]+)"/)[1];
+// 每门课各用一个 KV：日语课的写在 wrangler.toml 开头，英语课的写在 [env.en] 下面
+const toml = readFileSync(join(root, 'wrangler.toml'), 'utf8').split('[env.en]');
+const nsId = (EN ? toml[1] : toml[0]).match(/binding = "STORE"\s*\nid = "([0-9a-f]+)"/)[1];
 
 function run(args, opts = {}) {
   return execFileSync(process.execPath, [wrangler, ...args], { cwd: root, stdio: opts.capture ? 'pipe' : 'inherit', env: { ...process.env, WRANGLER_SEND_METRICS: 'false' } });
 }
 
-execFileSync(process.execPath, [join(root, 'tools', 'build.mjs')], { cwd: root, stdio: 'inherit' });
+execFileSync(process.execPath, [join(root, 'tools', 'build.mjs')], { cwd: root, stdio: 'inherit', env: { ...process.env, COURSE } });
 
 // 要上传的文件：路径 → { hash, type, file }
 const files = {};
@@ -83,7 +91,7 @@ for (let i = 0; i < changed.length;) {
   if (local) {
     const dir = mkdtempSync(join(tmpdir(), 'nihongo-kv-'));
     writeFileSync(join(dir, 'bulk.json'), JSON.stringify(batch));
-    run(['kv', 'bulk', 'put', join(dir, 'bulk.json'), '--binding', 'STORE', '--local'], { capture: true });
+    run(['kv', 'bulk', 'put', join(dir, 'bulk.json'), '--binding', 'STORE', '--local', ...envArgs], { capture: true });
     rmSync(dir, { recursive: true, force: true });
   } else {
     await remoteBulk('PUT', batch);
@@ -95,11 +103,11 @@ const manifestEntry = [{ key: MANIFEST_KEY, value: JSON.stringify(manifest) }];
 if (local) {
   const dir = mkdtempSync(join(tmpdir(), 'nihongo-kv-'));
   writeFileSync(join(dir, 'bulk.json'), JSON.stringify(manifestEntry));
-  run(['kv', 'bulk', 'put', join(dir, 'bulk.json'), '--binding', 'STORE', '--local'], { capture: true });
+  run(['kv', 'bulk', 'put', join(dir, 'bulk.json'), '--binding', 'STORE', '--local', ...envArgs], { capture: true });
   rmSync(dir, { recursive: true, force: true });
   console.log('已写入本地 KV');
 } else {
   await remoteBulk('PUT', manifestEntry);
   if (removed.length) await remoteBulk('DELETE', removed.map(p => `file:${p}`));
-  run(['deploy']);
+  run(['deploy', ...envArgs]);
 }

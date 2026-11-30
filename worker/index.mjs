@@ -7,9 +7,9 @@
 //   APP_PASSPHRASE   登录口令
 //   AI_API_KEY       DeepSeek 密钥
 //   SESSION_SECRET   给登录凭证签名用的随机字符串（部署时自动生成）
-// 普通设置写在 wrangler.toml 的 [vars] 里。
+// 普通设置写在 wrangler.toml 的 [vars] 里。COURSE 决定是哪门课（ja 日语，en 英语）。
 import { emptyState, sanitizeState, mergeState } from '../src/shared/merge.mjs';
-import { sameAnswer } from '../src/shared/ruby.mjs';
+import { getCourse } from '../src/shared/course.mjs';
 import { gradeWithAi } from '../src/shared/ai.mjs';
 import content from '../src/app/generated/content.json';
 
@@ -137,6 +137,7 @@ async function handleApi(request, env) {
     const sentence = sentences.get(String(body.sid || ''));
     const answer = String(body.answer || '').trim().slice(0, 200);
     if (!sentence || !answer) return json(400, { error: 'bad request' });
+    const { sameAnswer } = getCourse(env.COURSE);
     if (sameAnswer(answer, sentence.ja) || (sentence.alt || []).some(alt => sameAnswer(answer, alt.ja))) {
       return json(200, { grade: { verdict: 'ok', corrected: '', errors: [], comment: '' } });
     }
@@ -152,6 +153,7 @@ async function handleApi(request, env) {
         aiKey: env.AI_API_KEY,
         aiModel: env.AI_MODEL || 'deepseek-flash',
         aiExtra: env.AI_EXTRA_JSON || '',
+        course: env.COURSE,
       }, sentence, answer);
       if (!grade) return json(502, { error: 'bad ai response' });
       return json(200, { grade });

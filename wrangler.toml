@@ -19,3 +19,25 @@ custom_domain = true
 
 [observability]
 enabled = true
+
+# —— 英语课：另一个 Worker，网址 english.liangdeer.com，记录存在自己的 KV 里 ——
+# 发布：npm run deploy:en。机密（APP_PASSPHRASE、AI_API_KEY、SESSION_SECRET）要在这个 Worker 上单独设置。
+[env.en]
+name = "english"
+
+[[env.en.kv_namespaces]]
+binding = "STORE"
+id = "60917157dfec44c58a1bfbc08be0ae70"
+
+[env.en.vars]
+COURSE = "en"
+AI_BASE_URL = "https://api.deepseek.com"
+AI_MODEL = "deepseek-flash"
+GRADE_DAILY_LIMIT = "400"
+
+[[env.en.routes]]
+pattern = "english.liangdeer.com"
+custom_domain = true
+
+[env.en.observability]
+enabled = true

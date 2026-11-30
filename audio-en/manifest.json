@@ -1,0 +1,170 @@
+{
+ "s01-01": {
+  "hash": "95513a394fa50562",
+  "text": "Hi, I'd like to check in for my flight to San Francisco."
+ },
+ "s01-01-a1": {
+  "hash": "223cf9d366976a06",
+  "text": "Hi, I'm checking in for my flight to San Francisco."
+ },
+ "s01-02": {
+  "hash": "3407e4ff252caa19",
+  "text": "Can I see your passport? Are you checking any bags today?"
+ },
+ "s01-03": {
+  "hash": "e14dc6c085c1113e",
+  "text": "Just one bag. This backpack is my carry-on."
+ },
+ "s01-04": {
+  "hash": "09d2d67d77809d7c",
+  "text": "Go ahead and put it on the scale for me."
+ },
+ "s01-05": {
+  "hash": "5aee3a4234e35322",
+  "text": "Could I get an aisle seat, if there are any left?"
+ },
+ "s01-06": {
+  "hash": "49bc4114e0bb402e",
+  "text": "Everything out of your pockets, please. Phones, keys, wallets, all in the bin."
+ },
+ "s01-07": {
+  "hash": "173e1bb8639824f1",
+  "text": "Do I need to take my laptop out?"
+ },
+ "s01-07-a1": {
+  "hash": "624fb0b40a8b4221",
+  "text": "Does my laptop need to come out?"
+ },
+ "s01-08": {
+  "hash": "6d30d38aba98f830",
+  "text": "Excuse me, is this the right gate for the flight to San Francisco?"
+ },
+ "s01-09": {
+  "hash": "bb3ff16d63932dd4",
+  "text": "Sorry, I didn't catch that. Which group are they boarding now?"
+ },
+ "s01-09-a1": {
+  "hash": "72c1ac8a3599f29c",
+  "text": "Sorry, what did they just say?"
+ },
+ "s01-10": {
+  "hash": "4de80507891e6876",
+  "text": "They just called group three. What group are you in?"
+ },
+ "s01-11": {
+  "hash": "fbc12c52ea055308",
+  "text": "Excuse me, I think you might be in my seat."
+ },
+ "s01-11-a1": {
+  "hash": "43808b9f69dfc95b",
+  "text": "Sorry, I think that's my seat."
+ },
+ "s01-12": {
+  "hash": "7600840c3c9e921a",
+  "text": "Would you like the chicken or the pasta?"
+ },
+ "s01-13": {
+  "hash": "6b0e46939d4cb50f",
+  "text": "I'll have the chicken, please."
+ },
+ "s01-13-a1": {
+  "hash": "e61a3deafd82008b",
+  "text": "Chicken, please."
+ },
+ "s01-14": {
+  "hash": "a80473285416db8e",
+  "text": "Could I get another blanket? It's kind of cold."
+ },
+ "s01-15": {
+  "hash": "a0e507cdf5f5ce0d",
+  "text": "We're about to land, so I need you to put your seat back up."
+ },
+ "s01-16": {
+  "hash": "6124e01b8556231f",
+  "text": "What brings you to the U.S.?"
+ },
+ "s01-17": {
+  "hash": "cff93caa33bbc89d",
+  "text": "I'm here on vacation for about two weeks."
+ },
+ "s01-17-a1": {
+  "hash": "ddfb793790c2b4dc",
+  "text": "Vacation. I'll be here for two weeks."
+ },
+ "s01-18": {
+  "hash": "73fec2d88fa17238",
+  "text": "Where are you staying while you're here?"
+ },
+ "s01-19": {
+  "hash": "a82a5be8b319112d",
+  "text": "At a hotel downtown. I have the address right here."
+ },
+ "s01-19-a1": {
+  "hash": "f62d86a4375c036a",
+  "text": "I'm staying at a hotel downtown. Here's the address."
+ },
+ "s01-20": {
+  "hash": "e554e5e06f63c8e5",
+  "text": "I brought some snacks with me. Do I need to declare them?"
+ },
+ "s01-21": {
+  "hash": "478143dba6fbe9ba",
+  "text": "My first flight was delayed, and I missed my connection."
+ },
+ "s01-21-a1": {
+  "hash": "f1c7a7835bcfa69f",
+  "text": "I missed my connecting flight because my first one was late."
+ },
+ "s01-22": {
+  "hash": "c46dc2e8d5ae57b5",
+  "text": "Okay, I went ahead and rebooked you on the 6:15 to Denver."
+ },
+ "s01-23": {
+  "hash": "30a0df03e362ce4a",
+  "text": "Do I need to pick up my bag and recheck it?"
+ },
+ "s01-23-a1": {
+  "hash": "b7e3ac6745b97af3",
+  "text": "Is my bag checked through to Denver?"
+ },
+ "s01-24": {
+  "hash": "9f2561ac8a11a594",
+  "text": "Yeah, you'll need to grab it at baggage claim and drop it off again after customs."
+ },
+ "s01-25": {
+  "hash": "afea2ca1a70edb42",
+  "text": "How do I get to Terminal 2 from here?"
+ },
+ "s01-25-a1": {
+  "hash": "f490c47dfb51ddfc",
+  "text": "What's the fastest way to get to Terminal 2?"
+ },
+ "s01-26": {
+  "hash": "70d45ac7dd2eea50",
+  "text": "Excuse me, do you know which carousel the San Francisco flight is on?"
+ },
+ "s01-27": {
+  "hash": "b99f3e549f51e282",
+  "text": "My bag never showed up. Where do I report it?"
+ },
+ "s01-27-a1": {
+  "hash": "9f0f1510a897e669",
+  "text": "My bag didn't come out. Who do I talk to about that?"
+ },
+ "s01-28": {
+  "hash": "2bbec843df74702c",
+  "text": "Okay, can you describe the bag for me? Color, size, anything that stands out?"
+ },
+ "s01-29": {
+  "hash": "70b45f1224d5b391",
+  "text": "It's a medium-sized black suitcase with a red tag on the handle."
+ },
+ "s01-30": {
+  "hash": "314f2e6b95c370b5",
+  "text": "Thanks. Also, where's the pickup area for Uber and Lyft?"
+ },
+ "s01-30-a1": {
+  "hash": "21ca889dca039548",
+  "text": "Where do I go to catch an Uber?"
+ }
+}

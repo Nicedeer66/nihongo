@@ -1,4 +1,5 @@
 // 把 content/ 和 src/ 打包成可以直接打开的网页。
+// 默认打包日语课，输出到 dist/；COURSE=en 打包英语课（content-en/、audio-en/），输出到 dist-en/。
 //   dist/index.html      正式部署用：登录、同步、AI 批改走自己的服务器
 //   dist/static.html     纯本地：不同步，回翻后自己对照打分，双击就能打开
 //   dist/artifact.html   在线试用页用的片段（不带 <html>/<body> 外壳）
@@ -7,16 +8,34 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, copyFi
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
+import { getCourse } from '../src/shared/course.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = p => readFileSync(join(root, p), 'utf8');
+const course = getCourse(process.env.COURSE || 'ja');
+const EN = course.id === 'en';
+const CONTENT = EN ? 'content-en' : 'content';
+const OUT = EN ? 'dist-en' : 'dist';
 
 // —— 合并句子内容 ——
-const grammar = JSON.parse(read('content/grammar.json'));
+const grammar = JSON.parse(read(CONTENT + '/grammar.json'));
 const known = new Set(grammar.map(g => g.id));
 const scenes = [];
-for (const file of readdirSync(join(root, 'content/scenes')).filter(f => f.endsWith('.json')).sort()) {
-  const scene = JSON.parse(read('content/scenes/' + file));
+for (const file of readdirSync(join(root, CONTENT, 'scenes')).filter(f => f.endsWith('.json')).sort()) {
+  const scene = JSON.parse(read(CONTENT + '/scenes/' + file));
+  // 英语句子写在 en 字段里，程序内部统一用 ja 字段存要学的那句外语
+  if (EN) {
+    for (const group of scene.groups) {
+      for (const st of group.sentences) {
+        st.ja = st.en;
+        delete st.en;
+        for (const a of st.alt || []) {
+          a.ja = a.en;
+          delete a.en;
+        }
+      }
+    }
+  }
   for (const g of scene.newGrammar || []) {
     if (!known.has(g.id)) {
       known.add(g.id);
@@ -26,7 +45,7 @@ for (const file of readdirSync(join(root, 'content/scenes')).filter(f => f.endsW
   delete scene.newGrammar;
   scenes.push(scene);
 }
-const audioDir = join(root, 'audio');
+const audioDir = join(root, EN ? 'audio-en' : 'audio');
 const audio = existsSync(audioDir)
   ? readdirSync(audioDir).filter(f => f.endsWith('.mp3')).map(f => f.replace(/\.mp3$/, ''))
   : [];
@@ -38,7 +57,7 @@ writeFileSync(join(root, 'src/app/generated/content.json'), JSON.stringify(conte
 // tools/fonts.py 生成的日文字体。正式部署和本地版用自带的字体文件（大陆访问不了谷歌字体）；
 // 在线试用页不能带文件，改用谷歌字体里的同一款字体。没有字体文件时页面退回设备自带的字体。
 const FONT_FILES = [500, 700].flatMap(w => [`nh-maru-${w}-core.woff2`, `nh-maru-${w}-ext.woff2`]);
-const hasFonts = existsSync(join(root, 'fonts/ranges.json')) && FONT_FILES.every(f => existsSync(join(root, 'fonts', f)));
+const hasFonts = !EN && existsSync(join(root, 'fonts/ranges.json')) && FONT_FILES.every(f => existsSync(join(root, 'fonts', f)));
 let fontCss = '';
 if (hasFonts) {
   const core = JSON.parse(read('fonts/ranges.json')).core;
@@ -51,7 +70,15 @@ if (hasFonts) {
 const ARTIFACT_HEAD = '<meta name="claude:viewport-fit-sides" content="cover">\n' +
   '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap">\n';
 
-const baseCss = read('src/app/styles.css');
+// 英语课没有注音，用设备自带的西文字体，行距也收紧一些
+const EN_CSS = `
+:root { --font-ja: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.ja-hero { line-height: 1.45; overflow-wrap: break-word; }
+.ja-mid, .ja-small { line-height: 1.55; overflow-wrap: break-word; }
+.h1.ja { line-height: 1.4; }
+.answer-input { font-size: 18px; }
+`;
+const baseCss = read('src/app/styles.css') + (EN ? EN_CSS : '');
 
 async function bundle(mode) {
   const result = await build({
@@ -61,7 +88,7 @@ async function bundle(mode) {
     target: ['es2020'],
     minify: true,
     write: false,
-    define: { __MODE__: JSON.stringify(mode) },
+    define: { __MODE__: JSON.stringify(mode), __COURSE__: JSON.stringify(course.id) },
     legalComments: 'none',
   });
   const js = result.outputFiles[0].text;
@@ -69,7 +96,7 @@ async function bundle(mode) {
   return js.replace(/<\/script/gi, '<\\/script');
 }
 
-const TITLE = '日语回翻';
+const TITLE = course.title;
 const fragment = (js, css, head = '') =>
   `<title>${TITLE}</title>\n${head}<style>\n${css}</style>\n<div id="app"></div>\n<script>\n${js}</script>\n`;
 const fullPage = js =>
@@ -78,23 +105,23 @@ const fullPage = js =>
   '<meta name="theme-color" content="#15171C">\n' +
   '</head>\n<body>\n' + fragment(js, fontCss + baseCss) + '</body>\n</html>\n';
 
-mkdirSync(join(root, 'dist'), { recursive: true });
+mkdirSync(join(root, OUT), { recursive: true });
 const [server, local, artifact] = await Promise.all([bundle('server'), bundle('static'), bundle('artifact')]);
-writeFileSync(join(root, 'dist/index.html'), fullPage(server));
-writeFileSync(join(root, 'dist/static.html'), fullPage(local));
-writeFileSync(join(root, 'dist/artifact.html'), fragment(artifact, baseCss, ARTIFACT_HEAD));
-writeFileSync(join(root, 'dist/content.json'), JSON.stringify(content));
+writeFileSync(join(root, OUT + '/index.html'), fullPage(server));
+writeFileSync(join(root, OUT + '/static.html'), fullPage(local));
+writeFileSync(join(root, OUT + '/artifact.html'), fragment(artifact, baseCss, ARTIFACT_HEAD));
+writeFileSync(join(root, OUT + '/content.json'), JSON.stringify(content));
 // 发布到 Cloudflare 时不上传的文件（在线试用页和本地版用不着放在网站上）
-writeFileSync(join(root, 'dist/.assetsignore'), 'artifact.html\nstatic.html\n');
+writeFileSync(join(root, OUT + '/.assetsignore'), 'artifact.html\nstatic.html\n');
 if (hasFonts) {
-  mkdirSync(join(root, 'dist/fonts'), { recursive: true });
-  for (const f of FONT_FILES) copyFileSync(join(root, 'fonts', f), join(root, 'dist/fonts', f));
+  mkdirSync(join(root, OUT + '/fonts'), { recursive: true });
+  for (const f of FONT_FILES) copyFileSync(join(root, 'fonts', f), join(root, OUT + '/fonts', f));
 }
 if (audio.length) {
-  mkdirSync(join(root, 'dist/audio'), { recursive: true });
-  for (const id of audio) copyFileSync(join(audioDir, id + '.mp3'), join(root, 'dist/audio', id + '.mp3'));
+  mkdirSync(join(root, OUT + '/audio'), { recursive: true });
+  for (const id of audio) copyFileSync(join(audioDir, id + '.mp3'), join(root, OUT + '/audio', id + '.mp3'));
 }
 
 const count = scenes.reduce((n, s) => n + s.groups.reduce((m, g) => m + g.sentences.length, 0), 0);
-console.log(`已生成 dist/：${scenes.length} 个场景 ${count} 句，${grammar.length} 个语法点，` +
+console.log(`已生成 ${OUT}/：${scenes.length} 个场景 ${count} 句，${grammar.length} 个语法点，` +
   `${audio.length} 个音频，自带字体${hasFonts ? '有' : '无'}，index.html ${(fullPage(server).length / 1024).toFixed(0)} KB`);

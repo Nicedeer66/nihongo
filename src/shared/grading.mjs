@@ -11,10 +11,9 @@ export const ERROR_TYPES = [
   { id: 'missing', name: '漏译' },
   { id: 'spelling', name: '拼写' },
 ];
-const TYPE_IDS = new Set(ERROR_TYPES.map(t => t.id));
 
-export function typeName(id) {
-  const t = ERROR_TYPES.find(x => x.id === id);
+export function typeName(id, types = ERROR_TYPES) {
+  const t = types.find(x => x.id === id);
   return t ? t.name : id;
 }
 
@@ -67,7 +66,9 @@ function cleanJa(text, max) {
 }
 
 // 把模型返回的内容整理成固定结构。格式不对返回 null，页面会改成自己打分。
-export function parseGrade(text) {
+// types 是这门课的错误类别（默认日语）。
+export function parseGrade(text, types = ERROR_TYPES) {
+  const typeIds = new Set(types.map(t => t.id));
   let data = text;
   if (typeof text === 'string') {
     const start = text.indexOf('{');
@@ -90,7 +91,7 @@ export function parseGrade(text) {
       const explain = typeof e.explain === 'string' ? e.explain.trim().slice(0, 120) : '';
       if (!explain) continue;
       errors.push({
-        type: TYPE_IDS.has(e.type) ? e.type : 'word',
+        type: typeIds.has(e.type) ? e.type : 'word',
         from: typeof e.from === 'string' ? e.from.trim().slice(0, 60) : '',
         to: cleanJa(e.to, 80),
         explain,

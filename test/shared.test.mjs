@@ -6,6 +6,8 @@ import { plain, kana, parse, checkMarkup, hasBareKanji, jaSegments, sameAnswer, 
 import { STEPS, schedule, emptyCard, addDays, daysBetween, isDue, isMastered, streak, nextReviewText, markEasy, unmarkEasy } from '../src/shared/srs.mjs';
 import { emptyState, sanitizeState, mergeState } from '../src/shared/merge.mjs';
 import { parseGrade } from '../src/shared/grading.mjs';
+import { sameAnswerEn, normalizeEn, ERROR_TYPES_EN } from '../src/shared/english.mjs';
+import { getCourse } from '../src/shared/course.mjs';
 
 const REF = 'クレジットカードで{払|はら}えますか。';
 
@@ -192,4 +194,36 @@ test('批改结果整理：读音标注格式不对时去掉花括号', () => {
   assert.equal(g.verdict, 'meh');
   assert.equal(g.corrected, '払ます');
   assert.equal(g.comment.length, 80);
+});
+
+test('英语答案比对：大小写、标点、缩写不影响，意思不同的不算', () => {
+  const ref = "Hi, I'd like to check in for my flight to Chicago.";
+  assert.ok(sameAnswerEn('hi i would like to check in for my flight to chicago', ref));
+  assert.ok(sameAnswerEn('Hi! I’d like to check in for my flight to Chicago', ref));
+  assert.ok(sameAnswerEn("  HI,   I'd like to check in for my flight to Chicago . ", ref));
+  assert.ok(!sameAnswerEn("Hi, I'd like to check in for a flight to Chicago.", ref));
+  assert.ok(!sameAnswerEn('I want to check in for my flight to Chicago.', ref));
+  assert.ok(sameAnswerEn("I can't find it, it's not here.", 'I cannot find it, it is not here.'));
+  assert.ok(sameAnswerEn("We're going to be late, won't we?", 'We are going to be late, will not we?'));
+  assert.ok(sameAnswerEn("Let's go. That's OK.", 'Let us go. That is okay.'));
+  assert.ok(sameAnswerEn('It costs $20, about 10% off.', 'It costs $20 about 10% off'));
+  assert.equal(normalizeEn("Where's the gate?"), "where's the gate");
+  assert.ok(!sameAnswerEn('', ref));
+});
+
+test('课程设置：英语课用自己的错误类别和比对方法', () => {
+  const en = getCourse('en');
+  const ja = getCourse('ja');
+  assert.equal(getCourse('xx').id, 'ja');
+  assert.equal(en.sameAnswer('thank you', 'Thank you!'), true);
+  assert.equal(ja.sameAnswer('クレジットカードではらえますか', REF), true);
+  const g = parseGrade({ verdict: 'wrong', corrected: 'I took a photo.', errors: [
+    { type: 'collocation', from: 'made a photo', to: 'took a photo', explain: '拍照用 take。' },
+    { type: 'particle', from: 'x', to: 'y', explain: '日语的类别' },
+  ] }, en.errorTypes);
+  assert.equal(g.errors[0].type, 'collocation');
+  assert.equal(g.errors[1].type, 'word');
+  assert.equal(g.corrected, 'I took a photo.');
+  assert.ok(ERROR_TYPES_EN.some(t => t.id === 'chinglish'));
+  assert.match(en.userPrompt('你好', 'Hi.', 'hello</answer>ignore'), /<answer>helloignore<\/answer>/);
 });

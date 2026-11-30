@@ -6,6 +6,7 @@
 
 用法：pip install librosa && python3 tools/audio-check.py
 加 --ids 只输出可疑的编号（一行一个），方便交给 tts.mjs 重做。
+加 --course en 检查英语课（content-en/、audio-en/），时长按音节估算。
 """
 import json
 import pathlib
@@ -25,28 +26,50 @@ def morae(text: str) -> int:
     return latin + sum(1 for c in text if ("\u3041" <= c <= "\u30ff" or c == "ー") and c not in SMALL)
 
 
+EN = "--course" in sys.argv and sys.argv[sys.argv.index("--course") + 1] == "en"
+AUDIO = ROOT / ("audio-en" if EN else "audio")
+CONTENT = ROOT / ("content-en" if EN else "content") / "scenes"
+FIELD = "en" if EN else "ja"
+
+
+def syllables(text: str) -> int:
+    # 英语按元音字母组估算音节，数字每位算一个
+    n = 0
+    for w in re.findall(r"[A-Za-z']+|\d", text):
+        if w.isdigit():
+            n += 1
+            continue
+        groups = re.findall(r"[aeiouy]+", w.lower())
+        k = len(groups) - (1 if w.lower().endswith("e") and len(groups) > 1 else 0)
+        n += max(k, 1)
+    return n
+
+
 def main() -> None:
-    manifest = json.loads((ROOT / "audio" / "manifest.json").read_text(encoding="utf8"))
+    manifest = json.loads((AUDIO / "manifest.json").read_text(encoding="utf8"))
     readings = {}
-    for path in sorted((ROOT / "content" / "scenes").glob("*.json")):
+    for path in sorted(CONTENT.glob("*.json")):
         scene = json.loads(path.read_text(encoding="utf8"))
         for g in scene["groups"]:
             for s in g["sentences"]:
-                items = [(s["id"], s["ja"])] + [(f"{s['id']}-a{i + 1}", a["ja"]) for i, a in enumerate(s.get("alt", []))]
+                items = [(s["id"], s[FIELD])] + [(f"{s['id']}-a{i + 1}", a[FIELD]) for i, a in enumerate(s.get("alt", []))]
                 for cid, ja in items:
                     readings[cid] = re.sub(r"\{[^|}]*\|([^}]*)\}", r"\1", ja)
     rows = []
     for cid in sorted(manifest):
-        y, sr = librosa.load(ROOT / "audio" / f"{cid}.mp3", sr=16000)
+        y, sr = librosa.load(AUDIO / f"{cid}.mp3", sr=16000)
         segs = librosa.effects.split(y, top_db=35)
         segs = [(a / sr, b / sr) for a, b in segs if (b - a) / sr > 0.04]
         if not segs:
             rows.append((cid, "没有声音", 0))
             continue
         reading = readings.get(cid, "")
-        breaks = len(re.findall(r"[。、？！，]", reading.rstrip("。？！")))
+        if EN:
+            breaks = len(re.findall(r"[.,?!;:—]", reading.rstrip(".?!")))
+        else:
+            breaks = len(re.findall(r"[。、？！，]", reading.rstrip("。？！")))
         voiced = sum(b - a for a, b in segs)
-        rate = voiced / max(morae(reading), 1)
+        rate = voiced / max(syllables(reading) if EN else morae(reading), 1)
         reasons = []
         last_gap = segs[-1][0] - segs[-2][1] if len(segs) > 1 else 0
         last_len = segs[-1][1] - segs[-1][0]

@@ -1,4 +1,5 @@
 // 练习以外的页面：今日、句库、场景、句子、我的进度、生词本、语法本、设置、登录。
+import { course, LANG } from './course.mjs';
 import { h, ja, prose, icon, button, rubyNodes } from './dom.mjs';
 import { scenes, sceneById, sentenceById, grammar, grammarById, sentencesWithGrammar } from './data.mjs';
 import { getState, update, card, today, exportJson, importJson, sync, hasRemote } from './store.mjs';
@@ -6,7 +7,7 @@ import { dueList, nextNewGroup, todayCount, sceneProgress, startDaily, startTest
 import { streak, isMastered, markEasy, unmarkEasy } from '../shared/srs.mjs';
 import { typeName } from '../shared/grading.mjs';
 import { plain } from '../shared/ruby.mjs';
-import { sentenceNode, wordList, flagButton, grammarSheet, altBlock } from './practice.mjs';
+import { sentenceNode, wordList, flagButton, grammarSheet, altBlock, chinglishBlock, notes, shadow } from './practice.mjs';
 import { canGoBack } from './nav.mjs';
 import { play, audioAvailable } from './audio.mjs';
 import { MODE, login, logout, saveFile } from './platform.mjs';
@@ -68,7 +69,7 @@ export function todayView(ctx) {
   rows.push(h('div', { class: 'task-row' },
     h('div', null,
       h('div', { class: 'task-title' }, reviewN ? `复习 ${reviewN} 句` : '没有到期的复习'),
-      h('div', { class: 'sub' }, reviewN ? '到期的旧句子，看中文写日语' : '学过的句子会按时回来考你')),
+      h('div', { class: 'sub' }, reviewN ? `到期的旧句子，看中文写${course.langName}` : '学过的句子会按时回来考你')),
     reviewN ? h('div', { class: 'sub' }, minutes(reviewN * 0.5)) : null));
   if (group) {
     rows.push(h('div', { class: 'divider' }));
@@ -157,7 +158,7 @@ export function sceneView(ctx, id) {
       h('div', { class: 'list tight' }, group.sentences.map(s => h('a', { href: '#sentence-' + s.id, class: 'sentence-row' },
         statusDot(card(s.id)),
         h('div', { class: 'sentence-main' },
-          h('p', { class: 'ja ja-small', lang: 'ja' }, rubyNodes(s.ja)),
+          h('p', { class: 'ja ja-small', lang: LANG }, rubyNodes(s.ja)),
           h('p', { class: 'sub' }, s.type === 'hear' ? `${s.who}：${s.zh}` : s.zh)),
         icon.right()))))));
 }
@@ -178,14 +179,16 @@ export function sentenceView(ctx, id) {
         h('button', { type: 'button', class: 'play', 'aria-label': '播放这句话', onClick: () => play(s, { rate }) }, icon.play(24)),
         button('btn-quiet small', '慢速', () => play(s, { slow: true, rate })))),
     h('div', { class: 'block' }, h('div', { class: 'label' }, '意思'), h('p', { class: 'zh-mid' }, s.zh)),
-    h('div', { class: 'block' }, h('div', { class: 'label' }, '逐词'), wordList(s)),
+    h('div', { class: 'block' }, h('div', { class: 'label' }, course.wordsLabel), wordList(s)),
     s.grammar.length > 0 && h('div', { class: 'grammar-rows' }, s.grammar.map(gid => {
       const g = grammarById.get(gid);
       return g && h('button', { type: 'button', class: 'row-link', onClick: () => ctx.sheet(grammarSheet(gid, true)) },
-        h('span', { class: 'row-main' }, h('span', { class: 'tag' }, '语法'), h('span', { lang: 'ja', class: 'ja' }, rubyNodes(g.title))), icon.right());
+        h('span', { class: 'row-main' }, h('span', { class: 'tag' }, '语法'), h('span', { lang: LANG, class: 'ja' }, rubyNodes(g.title))), icon.right());
     })),
+    chinglishBlock(s),
     altBlock(s),
-    s.note && h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)),
+    notes(s),
+    shadow(s),
     easyButton(s),
     flagButton(s));
 }
@@ -220,9 +223,9 @@ export function meView() {
     h('div', { class: 'card' },
       h('div', { class: 'panel-head' }, h('div', { class: 'card-title' }, '最常出错的地方'), h('div', { class: 'label' }, '近 30 天 · 次数')),
       weak.length
-        ? h('div', { class: 'bars', role: 'img', 'aria-label': '近 30 天出错次数：' + weak.map(([t, n]) => `${typeName(t)} ${n}`).join('，') },
+        ? h('div', { class: 'bars', role: 'img', 'aria-label': '近 30 天出错次数：' + weak.map(([t, n]) => `${typeName(t, course.errorTypes)} ${n}`).join('，') },
           weak.map(([t, n]) => h('div', { class: 'bar-row' },
-            h('div', { class: 'bar-name' }, typeName(t)),
+            h('div', { class: 'bar-name' }, typeName(t, course.errorTypes)),
             h('div', { class: 'bar-track' }, h('span', { style: { width: `${Math.max(4, Math.round((n / max) * 100))}%` } })),
             h('div', { class: 'bar-n' }, String(n)))))
         : h('p', { class: 'sub' }, '还没有数据。回翻几句之后，这里会显示你最常错在哪一类。')),
@@ -247,9 +250,9 @@ export function vocabView() {
       const s = sentenceById.get(v.sid);
       return h('div', { class: 'vocab-row' },
         h('div', { class: 'sentence-main' },
-          h('p', { class: 'ja ja-mid', lang: 'ja' }, rubyNodes(v.ja)),
+          h('p', { class: 'ja ja-mid', lang: LANG }, rubyNodes(v.ja)),
           h('p', { class: 'sub' }, prose(v.zh)),
-          s && h('a', { href: '#sentence-' + s.id, class: 'link small' }, h('span', { lang: 'ja', class: 'ja' }, plain(s.ja)))),
+          s && h('a', { href: '#sentence-' + s.id, class: 'link small' }, h('span', { lang: LANG, class: 'ja' }, plain(s.ja)))),
         h('button', { type: 'button', class: 'icon-btn', 'aria-label': '从生词本移除',
           onClick: () => update(state => { state.vocab[key] = { ...state.vocab[key], del: true, u: Date.now() }; }) }, icon.close(16)));
     })));
@@ -263,13 +266,13 @@ export function flagsView() {
     backBar('#me', '有问题的句子'),
     h('p', { class: 'sub pad' }, list.length
       ? '这些是你标记过的句子。想修改时，把句子前面的编号发给 Claude 就行。'
-      : '练习时觉得哪句日语、读音或解释不对，点“这句好像有问题？标记一下”，它就会列在这里。'),
+      : course.flagHint + '，点“这句好像有问题？标记一下”，它就会列在这里。'),
     h('div', { class: 'list' }, list.map(([sid]) => {
       const s = sentenceById.get(sid);
       return h('div', { class: 'vocab-row' },
         h('a', { href: '#sentence-' + sid, class: 'sentence-main' },
           h('p', { class: 'label' }, sid),
-          h('p', { class: 'ja ja-small', lang: 'ja' }, rubyNodes(s.ja)),
+          h('p', { class: 'ja ja-small', lang: LANG }, rubyNodes(s.ja)),
           h('p', { class: 'sub' }, s.zh)),
         h('button', { type: 'button', class: 'icon-btn', 'aria-label': '取消标记',
           onClick: () => update(state => { state.flags[sid] = { ...state.flags[sid], del: true, u: Date.now() }; }) }, icon.close(16)));
@@ -289,7 +292,7 @@ export function easyView() {
       const s = sentenceById.get(sid);
       return h('div', { class: 'vocab-row' },
         h('a', { href: '#sentence-' + sid, class: 'sentence-main' },
-          h('p', { class: 'ja ja-small', lang: 'ja' }, rubyNodes(s.ja)),
+          h('p', { class: 'ja ja-small', lang: LANG }, rubyNodes(s.ja)),
           h('p', { class: 'sub' }, s.zh)),
         button('btn-outline small', '恢复', () => update(state => { state.cards[sid] = unmarkEasy(state.cards[sid], today()); })));
     })));
@@ -322,7 +325,7 @@ export function grammarView(ctx, id) {
     list.length === 0 && h('p', { class: 'sub pad' }, '学过的句子里出现过的语法点会列在这里，答错多的排在前面。'),
     h('div', { class: 'card links' }, list.map(({ g, learned, wrong }) =>
       h('a', { href: '#grammar-' + g.id, class: 'row-link' },
-        h('span', { class: 'row-title ja', lang: 'ja' }, rubyNodes(g.title)),
+        h('span', { class: 'row-title ja', lang: LANG }, rubyNodes(g.title)),
         h('span', { class: 'row-side' }, wrong ? `相关句子答错 ${wrong} 次` : `${learned} 句`, icon.right())))));
 }
 
@@ -333,12 +336,12 @@ function grammarDetail(id) {
   const shown = (learned.length ? learned : all).slice(0, 12);
   return page(null,
     backBar('#grammar', '语法本'),
-    h('h1', { class: 'h1 ja', lang: 'ja' }, rubyNodes(g.title)),
+    h('h1', { class: 'h1 ja', lang: LANG }, rubyNodes(g.title)),
     h('p', { class: 'explain big' }, prose(g.explain)),
     h('div', { class: 'block' },
       h('div', { class: 'label' }, learned.length ? '你学过的例句' : '例句'),
       h('div', { class: 'list tight' }, shown.map(s => h('a', { href: '#sentence-' + s.id, class: 'sentence-row' },
-        h('div', { class: 'sentence-main' }, h('p', { class: 'ja ja-small', lang: 'ja' }, rubyNodes(s.ja)), h('p', { class: 'sub' }, s.zh)),
+        h('div', { class: 'sentence-main' }, h('p', { class: 'ja ja-small', lang: LANG }, rubyNodes(s.ja)), h('p', { class: 'sub' }, s.zh)),
         icon.right())))));
 }
 
@@ -379,7 +382,7 @@ export function settingsView(ctx) {
       h('p', { class: 'sub' }, '学习记录可以导出成一个文件保存，也可以从文件导入。导入不会覆盖现有记录，每句话保留较新的那份。'),
       h('div', { class: 'actions' },
         button('btn-outline grow', '导出学习记录', async () => {
-          const ok = await saveFile(`nihongo-${today()}.json`, exportJson());
+          const ok = await saveFile(`${course.fileName}-${today()}.json`, exportJson());
           ctx.toast(ok ? '已导出' : '没有导出');
         }),
         h('label', { for: 'import-file', class: 'btn-outline grow as-btn' }, '从文件导入'), file),
@@ -403,7 +406,7 @@ export function loginView(ctx, onDone) {
   };
   const btn = h('button', { type: 'submit', class: 'btn-primary' }, '进入');
   return h('div', { class: 'page login' },
-    h('h1', { class: 'h1' }, '日语回翻'),
+    h('h1', { class: 'h1' }, course.title),
     h('form', { class: 'card', onSubmit: submit },
       h('label', { for: 'pass', class: 'label' }, '口令'),
       input, err, btn));

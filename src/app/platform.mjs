@@ -2,7 +2,8 @@
 //   server    正式部署。登录、同步、AI 批改都走自己的服务器（server/server.mjs）
 //   artifact  在线试用页。同步和 AI 批改用 claude.ai 给页面提供的能力
 //   static    纯本地。不同步，回翻后自己对照打分
-import { SYSTEM_PROMPT, userPrompt, parseGrade } from '../shared/grading.mjs';
+import { parseGrade } from '../shared/grading.mjs';
+import { course } from './course.mjs';
 import { sanitizeState, mergeState } from '../shared/merge.mjs';
 
 export const MODE = __MODE__;
@@ -70,7 +71,7 @@ async function artifactPlatform() {
   const uid = user ? await user.id() : null;
   if (db && uid) {
     // 每个人的记录放在自己名下的私有位置，别人看不到。作答记录单独一份，避免单个文档过大。
-    // 记录整份存成一段 JSON 文字：生词本用日语词当键名，直接存成字段可能不被接受。
+    // 记录整份存成一段 JSON 文字：生词本用外语词当键名，直接存成字段可能不被接受。
     const mainDoc = db.doc(`data/users/${uid}/main`);
     const eventsDoc = db.doc(`data/users/${uid}/events`);
     const parse = snap => {
@@ -102,8 +103,8 @@ async function artifactPlatform() {
   }
   if (sample) {
     out.grader = async (sentence, answer) => {
-      const data = await sample.json(`${SYSTEM_PROMPT}\n\n${userPrompt(sentence.zh, sentence.ja, answer)}`, { modelTier: 'quick' });
-      return parseGrade(data);
+      const data = await sample.json(`${course.systemPrompt}\n\n${course.userPrompt(sentence.zh, sentence.ja, answer)}`, { modelTier: 'quick' });
+      return parseGrade(data, course.errorTypes);
     };
   }
   return out;

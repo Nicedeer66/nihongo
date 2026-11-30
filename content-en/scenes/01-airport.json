@@ -1,0 +1,500 @@
+{
+  "id": "s01",
+  "title": "机场、入境、转机",
+  "stage": 1,
+  "groups": [
+    {
+      "title": "值机托运",
+      "intro": "你在航空公司柜台办理值机。",
+      "sentences": [
+        {
+          "id": "s01-01",
+          "type": "say",
+          "en": "Hi, I'd like to check in for my flight to San Francisco.",
+          "zh": "你好，我要办理去旧金山航班的值机。",
+          "words": [
+            ["I'd like to", "我想……，比 I want to 客气，对服务人员常用"],
+            ["check in for", "办理（航班、酒店）的值机或入住"]
+          ],
+          "grammar": ["would-like"],
+          "chinglish": [
+            { "bad": "I want to go through the check-in procedures.", "why": "直译“办理值机手续”，太书面；check in 本身就是“办理值机”。" }
+          ],
+          "alt": [
+            { "en": "Hi, I'm checking in for my flight to San Francisco.", "note": "用进行时说“我来办值机”，更随意，柜台很常听到。" }
+          ],
+          "note": "把城市换成自己的目的地就行。"
+        },
+        {
+          "id": "s01-02",
+          "type": "hear",
+          "who": "柜台人员",
+          "en": "Can I see your passport? Are you checking any bags today?",
+          "zh": "请出示一下护照。今天有行李要托运吗？",
+          "words": [
+            ["checking any bags", "托运行李。check 在这里是“托运”"]
+          ],
+          "grammar": ["present-continuous-plan"],
+          "note": "回答 Just one. 或 No, just a carry-on. 都行。"
+        },
+        {
+          "id": "s01-03",
+          "type": "say",
+          "en": "Just one bag. This backpack is my carry-on.",
+          "zh": "就托运一件。这个背包我随身带。",
+          "words": [
+            ["one bag", "一件行李。按件说 bag，不说 luggage"],
+            ["carry-on", "随身带上飞机的行李，作名词用"]
+          ],
+          "grammar": ["countable"],
+          "chinglish": [
+            { "bad": "I have one luggage to check.", "why": "luggage 不可数，不能说 one luggage；按件说 one bag。" },
+            { "bad": "This bag I will take it on the plane by myself.", "why": "照中文语序直译，宾语重复；随身行李直接叫 carry-on。" }
+          ]
+        },
+        {
+          "id": "s01-04",
+          "type": "hear",
+          "who": "柜台人员",
+          "en": "Go ahead and put it on the scale for me.",
+          "zh": "请把行李放到秤上。",
+          "words": [
+            ["Go ahead and", "服务业常用开头：请你（去做）……，语气轻松"],
+            ["on the scale", "放到秤上称重"]
+          ],
+          "grammar": [],
+          "note": "行李超重的话，柜台可能会让你挪一些东西到随身行李里。"
+        },
+        {
+          "id": "s01-05",
+          "type": "say",
+          "en": "Could I get an aisle seat, if there are any left?",
+          "zh": "能给我一个靠过道的座位吗？要是还有的话。",
+          "words": [
+            ["aisle seat", "靠过道的座位；靠窗是 window seat"],
+            ["if there are any left", "要是还有剩的；left 是“剩下”"]
+          ],
+          "grammar": ["would-like", "conditional"],
+          "chinglish": [
+            { "bad": "I want a seat near the corridor.", "why": "飞机过道叫 aisle，corridor 是楼里的走廊；want 对柜台也偏直接。" }
+          ],
+          "sound": "aisle 的 s 不发音，读音和 I'll 一样"
+        }
+      ]
+    },
+    {
+      "title": "安检登机",
+      "intro": "你过安检，然后到登机口等着登机。",
+      "sentences": [
+        {
+          "id": "s01-06",
+          "type": "hear",
+          "who": "安检人员",
+          "en": "Everything out of your pockets, please. Phones, keys, wallets, all in the bin.",
+          "zh": "请把口袋里的东西都拿出来。手机、钥匙、钱包，都放进筐里。",
+          "words": [
+            ["out of your pockets", "从口袋里拿出来"],
+            ["in the bin", "放进安检用的塑料筐；bin 指筐、箱"]
+          ],
+          "grammar": [],
+          "note": "具体要拿出哪些东西，各机场不一样，听现场工作人员的。"
+        },
+        {
+          "id": "s01-07",
+          "type": "say",
+          "en": "Do I need to take my laptop out?",
+          "zh": "我需要把笔记本电脑拿出来吗？",
+          "words": [
+            ["take my laptop out", "把电脑拿出来；宾语可以放在 take 和 out 中间"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "Do I need to take out my notebook?", "why": "notebook 在美国一般指纸质笔记本，笔记本电脑说 laptop。" }
+          ],
+          "alt": [
+            { "en": "Does my laptop need to come out?", "note": "以电脑作主语，come out 表示“被拿出来”，更口语。" }
+          ]
+        },
+        {
+          "id": "s01-08",
+          "type": "say",
+          "en": "Excuse me, is this the right gate for the flight to San Francisco?",
+          "zh": "不好意思，去旧金山的航班是这个登机口没错吧？",
+          "words": [
+            ["the right gate", "对的登机口；right 表示“没找错”"],
+            ["for the flight to", "去……的航班；介词用 for"]
+          ],
+          "grammar": ["articles"],
+          "chinglish": [
+            { "bad": "Is this the boarding gate of the flight to San Francisco?", "why": "口语说 gate 就够了；“某航班的登机口”用 for，不用 of。" }
+          ]
+        },
+        {
+          "id": "s01-09",
+          "type": "say",
+          "en": "Sorry, I didn't catch that. Which group are they boarding now?",
+          "zh": "不好意思，我没听清。现在让第几组登机？",
+          "words": [
+            ["didn't catch that", "没听清；catch 表示听到、听清"],
+            ["are they boarding", "他们（航空公司）在让……登机；board 可接人作宾语"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "Sorry, I didn't listen clearly.", "why": "直译“没听清”。听不清是 hear 的问题，listen 是主动去听。" }
+          ],
+          "alt": [
+            { "en": "Sorry, what did they just say?", "note": "直接问“刚才说了什么”，更随意。" }
+          ],
+          "note": "可以问旁边的乘客，也可以问登机口的工作人员。"
+        },
+        {
+          "id": "s01-10",
+          "type": "hear",
+          "who": "旁边的乘客",
+          "en": "They just called group three. What group are you in?",
+          "zh": "刚叫到第三组。你是第几组？",
+          "words": [
+            ["just called", "刚刚叫到；call 指广播点名"],
+            ["What group are you in", "你在第几组？介词用 in"]
+          ],
+          "grammar": ["past-simple"],
+          "note": "组号印在登机牌上。回答 I'm in group four. 或只说 Four."
+        }
+      ]
+    },
+    {
+      "title": "飞机上",
+      "intro": "你登上飞机，找座位、用餐，准备降落。",
+      "sentences": [
+        {
+          "id": "s01-11",
+          "type": "say",
+          "en": "Excuse me, I think you might be in my seat.",
+          "zh": "不好意思，您好像坐了我的座位。",
+          "words": [
+            ["I think you might be", "我觉得您可能……，委婉地指出问题"],
+            ["in my seat", "坐在我的座位上；介词用 in"]
+          ],
+          "grammar": ["softener", "modal-might"],
+          "chinglish": [
+            { "bad": "Excuse me, you sit in my seat.", "why": "一般现在时不对，语气也像指责；加 I think 更礼貌。" },
+            { "bad": "Sorry, you are sitting on my seat.", "why": "坐在座位上用 in；on 像是坐在某个东西上面。" }
+          ],
+          "alt": [
+            { "en": "Sorry, I think that's my seat.", "note": "直接说“那是我的座位”，同样客气，很常用。" }
+          ],
+          "note": "说的时候可以顺便亮一下登机牌，对方会自己核对。"
+        },
+        {
+          "id": "s01-12",
+          "type": "hear",
+          "who": "空乘",
+          "en": "Would you like the chicken or the pasta?",
+          "zh": "您要鸡肉还是意面？",
+          "words": [
+            ["the chicken or the pasta", "鸡肉还是意面。菜单上固定的选项前用 the"]
+          ],
+          "grammar": ["would-like", "articles"],
+          "note": "回答时只说 Chicken, please. 也完全可以。",
+          "sound": "二选一的问句：chicken 语调上扬，pasta 下降"
+        },
+        {
+          "id": "s01-13",
+          "type": "say",
+          "en": "I'll have the chicken, please.",
+          "zh": "我要鸡肉，谢谢。",
+          "words": [
+            ["I'll have", "点餐用语：我要……"]
+          ],
+          "grammar": ["will-offer"],
+          "chinglish": [
+            { "bad": "I want to eat chicken.", "why": "点餐不说 want to eat，听着像在说愿望；用 I'll have。" },
+            { "bad": "Give me chicken.", "why": "祈使句像命令，太生硬，对空乘不礼貌。" }
+          ],
+          "alt": [
+            { "en": "Chicken, please.", "note": "只说选项加 please，飞机上最常见，一点也不失礼。" }
+          ]
+        },
+        {
+          "id": "s01-14",
+          "type": "say",
+          "en": "Could I get another blanket? It's kind of cold.",
+          "zh": "能再给我一条毯子吗？有点冷。",
+          "words": [
+            ["Could I get", "我能要……吗？要东西时比 Can you give me 自然"],
+            ["kind of cold", "有点冷；kind of 口语里表示“有点”"]
+          ],
+          "grammar": ["would-like", "softener"],
+          "chinglish": [
+            { "bad": "Please give me one more blanket.", "why": "Please give me 还是命令句，听着生硬；要东西用 Could I get。" }
+          ],
+          "sound": "kind of 口语常念成 kinda"
+        },
+        {
+          "id": "s01-15",
+          "type": "hear",
+          "who": "空乘",
+          "en": "We're about to land, so I need you to put your seat back up.",
+          "zh": "我们马上要降落了，请把座椅靠背调直。",
+          "words": [
+            ["about to land", "马上就要降落；be about to 表示即将"],
+            ["I need you to", "我需要您……，空乘的客气说法，其实是要求"],
+            ["put your seat back up", "把座椅调回竖直"]
+          ],
+          "grammar": []
+        }
+      ]
+    },
+    {
+      "title": "入境海关",
+      "intro": "落地后，你排队接受入境官员的询问。",
+      "sentences": [
+        {
+          "id": "s01-16",
+          "type": "hear",
+          "who": "入境官员",
+          "en": "What brings you to the U.S.?",
+          "zh": "你来美国做什么？",
+          "words": [
+            ["What brings you to", "什么事让你来……，就是问来的目的"]
+          ],
+          "grammar": ["fixed"],
+          "note": "也常听到 What's the purpose of your visit? 意思一样，回答简短直接就好。"
+        },
+        {
+          "id": "s01-17",
+          "type": "say",
+          "en": "I'm here on vacation for about two weeks.",
+          "zh": "我来度假，待两个星期左右。",
+          "words": [
+            ["I'm here", "我来这儿（是为了……），回答来意的开头"],
+            ["on vacation", "在度假，固定搭配；英国人说 on holiday"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "I come here for travel.", "why": "人已经在这儿，说 I'm here；for travel 也不自然，说 on vacation。" },
+            { "bad": "My purpose is traveling.", "why": "照着问题里的 purpose 答，课本腔，没人这么说。" }
+          ],
+          "alt": [
+            { "en": "Vacation. I'll be here for two weeks.", "note": "先用一个词回答，再补时间；回答官员常这样简短。" }
+          ],
+          "note": "出差说 I'm here for work，探亲说 I'm visiting family。"
+        },
+        {
+          "id": "s01-18",
+          "type": "hear",
+          "who": "入境官员",
+          "en": "Where are you staying while you're here?",
+          "zh": "你在这边住哪儿？",
+          "words": [
+            ["Where are you staying", "你住在哪儿？短期住用 stay"],
+            ["while you're here", "在这儿期间"]
+          ],
+          "grammar": ["present-continuous-plan"]
+        },
+        {
+          "id": "s01-19",
+          "type": "say",
+          "en": "At a hotel downtown. I have the address right here.",
+          "zh": "住市中心的一家酒店。地址我这儿就有。",
+          "words": [
+            ["a hotel downtown", "市中心的酒店；downtown 直接放在名词后"],
+            ["right here", "就在这儿"]
+          ],
+          "grammar": ["articles"],
+          "chinglish": [
+            { "bad": "I live in a hotel in downtown.", "why": "短住用 stay，live 是长期居住；downtown 单用时前面不加 in。" }
+          ],
+          "alt": [
+            { "en": "I'm staying at a hotel downtown. Here's the address.", "note": "用完整句回答，同样常见；Here's 是边说边递过去。" }
+          ],
+          "note": "提前把酒店名字和地址存在手机里，问到时直接给官员看。"
+        },
+        {
+          "id": "s01-20",
+          "type": "say",
+          "en": "I brought some snacks with me. Do I need to declare them?",
+          "zh": "我带了一些零食。需要申报吗？",
+          "words": [
+            ["brought some snacks with me", "随身带了些零食；with me 表示带在身上"],
+            ["declare", "（向海关）申报"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "I bring some snacks. Do I need to declare them?", "why": "带来是已经发生的事，要用 brought，或者说 I have some snacks。" }
+          ],
+          "note": "带了食物就如实说，主动问一句最省事。"
+        }
+      ]
+    },
+    {
+      "title": "转机",
+      "intro": "第一段航班晚点了，你得赶着转机。",
+      "sentences": [
+        {
+          "id": "s01-21",
+          "type": "say",
+          "en": "My first flight was delayed, and I missed my connection.",
+          "zh": "我的第一段航班晚点了，没赶上转机。",
+          "words": [
+            ["was delayed", "晚点了；航班延误用 delayed"],
+            ["missed my connection", "没赶上转机；connection 指要转乘的航班"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "My flight was late, so I didn't catch my transfer flight.", "why": "转机航班说 connecting flight，transfer flight 很少用。" }
+          ],
+          "alt": [
+            { "en": "I missed my connecting flight because my first one was late.", "note": "先说结果再说原因，也很自然；connecting flight 是完整说法。" }
+          ]
+        },
+        {
+          "id": "s01-22",
+          "type": "hear",
+          "who": "柜台人员",
+          "en": "Okay, I went ahead and rebooked you on the 6:15 to Denver.",
+          "zh": "好的，我已经直接帮您改签到六点十五飞丹佛的航班了。",
+          "words": [
+            ["went ahead and", "直接就（做了）；表示不用你开口就办好了"],
+            ["rebooked you on", "给你改签到（某航班）"],
+            ["the 6:15 to Denver", "六点十五飞丹佛的那班；航班常用“时间加目的地”称呼"]
+          ],
+          "grammar": ["past-simple"],
+          "note": "改签之后记得问清登机口，还有行李要不要重新托运。"
+        },
+        {
+          "id": "s01-23",
+          "type": "say",
+          "en": "Do I need to pick up my bag and recheck it?",
+          "zh": "我需要把行李取出来，再重新托运吗？",
+          "words": [
+            ["pick up my bag", "取行李"],
+            ["recheck it", "重新托运"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "Should I take out my luggage and consign it again?", "why": "consign 是词典里的“托运”，口语没人用；说 check 或 recheck。" }
+          ],
+          "alt": [
+            { "en": "Is my bag checked through to Denver?", "note": "反过来问行李是不是直挂到丹佛；checked through 就是直挂。" }
+          ],
+          "sound": "pick up 连读，听起来像 pi-cup"
+        },
+        {
+          "id": "s01-24",
+          "type": "hear",
+          "who": "柜台人员",
+          "en": "Yeah, you'll need to grab it at baggage claim and drop it off again after customs.",
+          "zh": "要的，你得先在行李提取处拿到行李，过了海关再交运一次。",
+          "words": [
+            ["grab it", "拿上它；grab 口语里常代替 get、take"],
+            ["baggage claim", "行李提取处"],
+            ["drop it off", "把东西放下、交出去"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "note": "从国外飞进美国，一般在第一个入境的机场就要取行李再交运，以工作人员说的为准。"
+        },
+        {
+          "id": "s01-25",
+          "type": "say",
+          "en": "How do I get to Terminal 2 from here?",
+          "zh": "从这儿怎么去二号航站楼？",
+          "words": [
+            ["How do I get to", "怎么去……；问路时比 go to 常用"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "How can I go to Terminal 2?", "why": "直译“怎么去”；问路时美国人一般说 How do I get to。" }
+          ],
+          "alt": [
+            { "en": "What's the fastest way to get to Terminal 2?", "note": "赶时间时问最快的走法。" }
+          ],
+          "note": "有的机场换航站楼要坐轻轨，还可能要再过一次安检。"
+        }
+      ]
+    },
+    {
+      "title": "取行李出机场",
+      "intro": "终于到了丹佛，你去取行李，准备离开机场。",
+      "sentences": [
+        {
+          "id": "s01-26",
+          "type": "say",
+          "en": "Excuse me, do you know which carousel the San Francisco flight is on?",
+          "zh": "不好意思，你知道旧金山来的航班在哪个转盘取行李吗？",
+          "words": [
+            ["which carousel", "哪个行李转盘；carousel 就是机场的行李转盘"]
+          ],
+          "grammar": ["indirect-question"],
+          "chinglish": [
+            { "bad": "Excuse me, do you know which carousel is the San Francisco flight on?", "why": "do you know 后面要用陈述语序：the flight is on。" },
+            { "bad": "Where is the luggage turntable of the flight from San Francisco?", "why": "行李转盘叫 carousel，turntable 是唱机转盘；“某航班的”用 for。" }
+          ],
+          "note": "到达大厅的屏幕上通常会显示每个航班对应的转盘。"
+        },
+        {
+          "id": "s01-27",
+          "type": "say",
+          "en": "My bag never showed up. Where do I report it?",
+          "zh": "我的行李一直没出来。在哪儿登记？",
+          "words": [
+            ["never showed up", "一直没出现；show up 表示（人或东西）出现、到了"],
+            ["report it", "报告、登记（丢失的东西）"]
+          ],
+          "grammar": ["phrasal-verb", "past-simple"],
+          "chinglish": [
+            { "bad": "My luggage didn't arrive. Where is the lost and found?", "why": "失物招领管丢在机场的东西；托运行李没到，要找航空公司的行李服务处。" }
+          ],
+          "alt": [
+            { "en": "My bag didn't come out. Who do I talk to about that?", "note": "问该找谁，同样自然；come out 指行李从转盘里出来。" }
+          ],
+          "note": "一般去航空公司的行李服务处登记，记得带上托运时给的行李条。"
+        },
+        {
+          "id": "s01-28",
+          "type": "hear",
+          "who": "行李服务处",
+          "en": "Okay, can you describe the bag for me? Color, size, anything that stands out?",
+          "zh": "好的，能给我描述一下那个包吗？颜色、大小，有没有什么显眼的地方？",
+          "words": [
+            ["describe the bag for me", "给我描述一下这个包；for me 让语气更客气"],
+            ["anything that stands out", "有没有显眼的地方；stand out 表示突出"]
+          ],
+          "grammar": ["phrasal-verb"]
+        },
+        {
+          "id": "s01-29",
+          "type": "say",
+          "en": "It's a medium-sized black suitcase with a red tag on the handle.",
+          "zh": "是个中号的黑色行李箱，提手上挂着一个红色的牌子。",
+          "words": [
+            ["medium-sized", "中等大小的，放在名词前"],
+            ["with a red tag", "带着红色的牌子；用 with 补充特征"],
+            ["on the handle", "在提手上"]
+          ],
+          "grammar": ["articles", "prep-time-place"],
+          "chinglish": [
+            { "bad": "It's a black color suitcase, middle size.", "why": "black color 是直译“黑色”，颜色词本身就够；中号说 medium-sized。" }
+          ]
+        },
+        {
+          "id": "s01-30",
+          "type": "say",
+          "en": "Thanks. Also, where's the pickup area for Uber and Lyft?",
+          "zh": "谢谢。另外，Uber 和 Lyft 的上车点在哪儿？",
+          "words": [
+            ["pickup area", "上车点、接人的地方；指示牌上常写 Rideshare Pickup"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Where can I get on the Uber car?", "why": "Uber 本身就指车，不用加 car；“上车点”说 pickup area。" }
+          ],
+          "alt": [
+            { "en": "Where do I go to catch an Uber?", "note": "问去哪儿坐车，更口语；Uber 读音以元音开头，前面用 an。" }
+          ],
+          "note": "在机场叫车，软件里一般会提示去哪一层、哪个门上车。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 node_modules/
 dist/
+dist-en/
 fonts/src/
 server/data/
 src/app/generated/

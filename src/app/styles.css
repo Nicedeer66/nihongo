@@ -288,6 +288,18 @@ a.sentence-main { text-decoration: none; }
 .alt-line { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .alt-note { font-size: 13px; line-height: 1.9; color: var(--text2); }
 .play.small { width: 44px; height: 44px; }
+.bad-list { display: flex; flex-direction: column; gap: 12px; }
+.bad-item { display: flex; flex-direction: column; gap: 2px; }
+.bad-text { color: var(--text2); }
+.bad-mark { color: var(--err); font-size: 0.75em; margin-right: 8px; font-family: var(--font-ui); }
+.shadow .actions { margin-top: 8px; }
+.shadow .actions + .actions { margin-top: 4px; }
+.shadow .btn-outline { display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.shadow-state { display: flex; align-items: center; gap: 8px; font-size: 15px; color: var(--text3); margin: 4px 0 0; }
+.shadow-state.rec { color: var(--text); }
+.rec-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--err); animation: rec-blink 1s ease-in-out infinite; }
+@keyframes rec-blink { 50% { opacity: 0.3; } }
+@media (prefers-reduced-motion: reduce) { .rec-dot { animation: none; } }
 .sheet-link { display: inline-block; margin-top: 12px; }
 .alt summary { height: 48px; display: flex; align-items: center; justify-content: space-between; font-size: 14px; list-style: none; cursor: pointer; }
 .alt summary::-webkit-details-marker { display: none; }

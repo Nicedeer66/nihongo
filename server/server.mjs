@@ -12,7 +12,7 @@ import { emptyState, sanitizeState, mergeState } from '../src/shared/merge.mjs';
 import { gradeWithAi } from '../src/shared/ai.mjs';
 
 export { gradeWithAi };
-import { sameAnswer } from '../src/shared/ruby.mjs';
+import { getCourse } from '../src/shared/course.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -35,7 +35,8 @@ export function readConfig(env = process.env) {
     port: Number(env.PORT || 8787),
     passphrase: env.APP_PASSPHRASE || '',
     dataDir: env.DATA_DIR || join(ROOT, 'server', 'data'),
-    distDir: env.DIST_DIR || join(ROOT, 'dist'),
+    course: env.COURSE === 'en' ? 'en' : 'ja',   // 哪门课：ja 日语（默认），en 英语
+    distDir: env.DIST_DIR || join(ROOT, env.COURSE === 'en' ? 'dist-en' : 'dist'),
     aiKey: env.AI_API_KEY || env.DEEPSEEK_API_KEY || '',
     aiBase: (env.AI_BASE_URL || 'https://api.deepseek.com').replace(/\/+$/, ''),
     aiModel: env.AI_MODEL || 'deepseek-flash',
@@ -114,7 +115,8 @@ export function createApp(config) {
   if (!existsSync(secretFile)) writeFileSync(secretFile, crypto.randomBytes(32).toString('hex'), { mode: 0o600 });
   const secret = readFileSync(secretFile, 'utf8').trim();
 
-  // 句子内容，批改时按编号查中文原句和参考日语
+  // 句子内容，批改时按编号查中文原句和参考答案
+  const { sameAnswer } = getCourse(config.course);
   const sentences = new Map();
   const contentFile = join(config.distDir, 'content.json');
   if (existsSync(contentFile)) {

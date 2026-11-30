@@ -1,6 +1,6 @@
-# 日语回翻
+# 日语回翻 / 英语回翻
 
-按回翻法练日语的网站，给所有者自己用，以后可能开放注册。界面、文档、注释都用简体中文；所有者不是程序员，沟通时要用平实的话。仓库是公开的，不要提交任何密钥、口令或 `.env`。
+按回翻法练日语和英语的网站，给所有者自己用，以后可能开放注册。界面、文档、注释都用简体中文；所有者不是程序员，沟通时要用平实的话。仓库是公开的，不要提交任何密钥、口令或 `.env`。
 
 ## 命令
 
@@ -29,3 +29,12 @@
 - 新增汉字后运行 `python3 tools/fonts.py` 更新字体子集。
 - 改了句子或备选说法后运行 `node tools/tts.mjs` 更新音频。交给语音合成的是 `ttsText()`：平常带汉字的写法。不要改回整句假名，实测会念错（「…はなんですか」念成「なに」）。`tools/reading-risk.py` 列出需要人工听的句子。生成后再跑 `python3 tools/audio-check.py`，DeepSeek 偶尔会在句尾多出一段声音，可疑的重做。
 - 句子用 `sentenceNode()` 画：每个词放进不换行的盒子，盒子之间必须有 `<wbr>`，否则 iPhone 上整句不换行、撑出屏幕。改了这里要跑 `node test/layout-check.mjs`。
+
+## 两门课
+
+- 同一套程序打包出两个网站：日语课（默认，`content/`、`audio/`、输出 `dist/`，https://nihongo.liangdeer.com ）和英语课（`COURSE=en`，`content-en/`、`audio-en/`、输出 `dist-en/`，https://english.liangdeer.com ）。
+- 两门课的差别集中在 `src/shared/course.mjs`：界面文字、判题比对、批改提示词、错误类别、朗读文字、是否有注音和跟读录音。页面里不要再直接写“日语”或 `lang: 'ja'`，用 `course` 和 `LANG`（`src/app/course.mjs`）。
+- 句子在程序内部统一用 `ja` 字段存“要学的那句外语”。英语句子文件里写的是 `en`，`tools/build.mjs` 打包时换成 `ja`。
+- 英语课命令：`npm run validate:en`、`npm run build:en`、`node tools/tts.mjs --course en`、`python3 tools/audio-check.py --course en`、`npm run deploy:en`（`wrangler.toml` 的 `[env.en]`，Worker 名 english，KV 单独一个）。
+- 英语句子规范在 `content-en/SPEC.md`。英语课特有：“别这么说”（`chinglish`）、发音提示（`sound`）、跟读录音（`src/app/shadow.mjs`，录音不上传不保存）。
+- 改了共用的页面代码，两门课都要构建一遍看看。日语课的测试（`npm run test:e2e`）必须一直通过。

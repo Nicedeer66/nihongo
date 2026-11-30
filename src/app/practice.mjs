@@ -2,21 +2,23 @@
 import { h, add, ja, prose, icon, button, rubyNodes } from './dom.mjs';
 import { sentenceById, sceneById, grammarById, groupOf } from './data.mjs';
 import { getState, update, card, today } from './store.mjs';
-import { plain, parse, normalize } from '../shared/ruby.mjs';
+import { plain, parse } from '../shared/ruby.mjs';
 import { schedule, nextReviewText } from '../shared/srs.mjs';
-import { ERROR_TYPES, typeName } from '../shared/grading.mjs';
+import { typeName } from '../shared/grading.mjs';
+import { course, LANG } from './course.mjs';
+import { shadowBlock, stopShadow } from './shadow.mjs';
 import { play, stop, audioAvailable } from './audio.mjs';
 import { gradeAnswer } from './grade.mjs';
 import { getSession, endSession, startDaily, nextNewGroup } from './session.mjs';
 
 const MODE_LABEL = { review: '复习', recall: '回翻', test: '直接考', retry: '再试一次', learn: '学新句' };
 
-const CLOSING = /^[。、，．？！」』）…]$/;
+const CLOSING = /^[。、，．？！」』）….,?!:;]$/;
 
 // 把句子画成可以点词的样子：words 里列出的词各自是一个按钮，点了显示解释
 // marks 是要用强调色标出的片段（去掉注音后的原文），用来在参考句里标出改正的地方。
 export function sentenceNode(s, { cls, onWord, activeWord, marks } = {}) {
-  const el = h('p', { lang: 'ja', class: 'ja ' + (cls || '') });
+  const el = h('p', { lang: LANG, class: 'ja ' + (cls || '') });
   const text = plain(s.ja);
   const fixes = [];
   for (const m of marks || []) {
@@ -59,7 +61,7 @@ export function sentenceNode(s, { cls, onWord, activeWord, marks } = {}) {
           : onWord ? h('button', { type: 'button', class: (keep + ' word' + (wi === activeWord ? ' on' : '')).trim(), onClick: () => onWord(wi) })
             : h('span', { class: keep });
         // 词和词之间明确标出可以换行的位置。iPhone 的浏览器不会在两个不换行的盒子之间自己换行
-        if (el.lastChild) el.append(document.createElement('wbr'));
+        if (el.lastChild && course.ruby) el.append(document.createElement('wbr'));
         el.append(holder);
       }
       const node = atom.r ? h('ruby', null, atom.t, h('rt', null, atom.r)) : atom.t;
@@ -121,7 +123,7 @@ export function flagButton(s, onChange) {
 export function grammarSheet(id, withLink) {
   const g = grammarById.get(id);
   return h('div', null,
-    h('h2', { class: 'h2 ja', lang: 'ja' }, rubyNodes(g.title)),
+    h('h2', { class: 'h2 ja', lang: LANG }, rubyNodes(g.title)),
     h('p', { class: 'explain' }, prose(g.explain)),
     withLink && h('a', { href: '#grammar-' + id, class: 'link sheet-link' }, '看更多例句'));
 }
@@ -134,7 +136,7 @@ export function altBlock(s, { collapsible = false, open = false, onToggle } = {}
     const clip = { id: `${s.id}-a${i + 1}`, ja: a.ja };
     return h('div', { class: 'alt-item' },
       h('div', { class: 'alt-line' },
-        h('p', { class: 'ja ja-mid', lang: 'ja' }, rubyNodes(a.ja)),
+        h('p', { class: 'ja ja-mid', lang: LANG }, rubyNodes(a.ja)),
         audioAvailable(clip) && h('button', { type: 'button', class: 'play small', 'aria-label': '播放这种说法', onClick: () => play(clip, { rate }) }, icon.play(18))),
       a.note && h('p', { class: 'alt-note' }, prose(a.note)));
   }));
@@ -144,20 +146,42 @@ export function altBlock(s, { collapsible = false, open = false, onToggle } = {}
     h('summary', null, h('span', null, title), icon.down()), items);
 }
 
+// “别这么说”：中国学习者常说、但不地道的版本，和为什么
+export function chinglishBlock(s) {
+  if (!s.chinglish || !s.chinglish.length) return null;
+  return h('div', { class: 'block' }, h('div', { class: 'label' }, '别这么说'),
+    h('div', { class: 'bad-list' }, s.chinglish.map(c => h('div', { class: 'bad-item' },
+      h('p', { class: 'ja ja-mid bad-text', lang: LANG }, h('span', { class: 'bad-mark', 'aria-hidden': 'true' }, '✕'), c.bad),
+      h('p', { class: 'alt-note' }, prose(c.why))))));
+}
+
+// 用法和发音提示
+export function notes(s) {
+  return [
+    s.note && h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)),
+    s.sound && h('p', { class: 'note' }, h('strong', null, '发音'), '　', prose(s.sound)),
+  ];
+}
+
+// 跟读录音，只有开了这个功能的课程（英语）才有
+export function shadow(s) {
+  return course.shadowing ? shadowBlock(s) : null;
+}
+
 function grammarRows(s, openGrammar) {
   if (!s.grammar.length) return null;
   return h('div', { class: 'grammar-rows' }, s.grammar.map(id => {
     const g = grammarById.get(id);
     if (!g) return null;
     return h('button', { type: 'button', class: 'row-link', onClick: () => openGrammar(id) },
-      h('span', { class: 'row-main' }, h('span', { class: 'tag' }, '语法'), h('span', { lang: 'ja', class: 'ja' }, rubyNodes(g.title))),
+      h('span', { class: 'row-main' }, h('span', { class: 'tag' }, '语法'), h('span', { lang: LANG, class: 'ja' }, rubyNodes(g.title))),
       icon.right());
   }));
 }
 
 // 把学习者的答案里出错的片段标出来
 function markAnswer(answer, errors) {
-  const el = h('p', { lang: 'ja', class: 'ja ja-mid answer' });
+  const el = h('p', { lang: LANG, class: 'ja ja-mid answer' });
   const marks = [];
   for (const e of errors || []) {
     if (!e.from) continue;
@@ -188,12 +212,14 @@ export function practiceView(ctx) {
 
   function leave() {
     stop();
+    stopShadow();
     endSession();
     ctx.go(session.kind === 'test' ? '#library' : '#today');
   }
 
   function next() {
     stop();
+    stopShadow();
     session.advance();
     ui = {};
     paint();
@@ -286,11 +312,13 @@ export function practiceView(ctx) {
     }
 
     body.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '意思'), h('p', { class: 'zh-mid' }, s.zh)));
-    body.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '逐词'), wordList(s, paint)));
+    body.push(h('div', { class: 'block' }, h('div', { class: 'label' }, course.wordsLabel), wordList(s, paint)));
+    body.push(chinglishBlock(s));
     const g = grammarRows(s, id => ctx.sheet(grammarSheet(id)));
     if (g) body.push(g);
     body.push(altBlock(s));
-    if (s.note) body.push(h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)));
+    body.push(notes(s));
+    body.push(shadow(s));
     body.push(flagButton(s, paint));
     const label = session.nextStartsRecall ? '学完了，开始回翻' : '下一句';
     body.push(footer(button('btn-primary', label, next)));
@@ -317,8 +345,8 @@ export function practiceView(ctx) {
       if (audioAvailable(s)) play(s, { rate: getState().settings.rate });
     };
     const area = h('textarea', {
-      id: 'answer', lang: 'ja', class: 'answer-input', rows: '3', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false',
-      placeholder: '在这里写日语', disabled: ui.busy,
+      id: 'answer', lang: LANG, class: 'answer-input', rows: '3', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false',
+      placeholder: `在这里写${course.langName}`, disabled: ui.busy,
       onInput: e => { ui.text = e.target.value; submitBtn.disabled = !ui.text.trim(); },
       onKeydown: e => {
         if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && e.keyCode !== 229) {
@@ -333,11 +361,11 @@ export function practiceView(ctx) {
     return [
       topbar(),
       meta(s, MODE_LABEL[item.mode]),
-      h('div', { class: 'block' }, h('div', { class: 'label' }, '把这句话说成日语'), h('p', { class: 'zh-big' }, s.zh)),
+      h('div', { class: 'block' }, h('div', { class: 'label' }, `把这句话说成${course.langName}`), h('p', { class: 'zh-big' }, s.zh)),
       h('div', { class: 'block' },
         h('label', { for: 'answer', class: 'label' }, '你的回答'),
         area,
-        h('div', { class: 'label' }, '汉字写不出来可以用假名')),
+        h('div', { class: 'label' }, course.inputHint)),
       h('div', { class: 'actions' },
         button('btn-quiet', '不会，看答案', giveUp, { disabled: ui.busy }),
         submitBtn),
@@ -370,7 +398,7 @@ export function practiceView(ctx) {
         h('span', { class: 'label' }, '这次没写出来'), h('span', { class: 'verdict warn' }, '先记住这句'))));
     }
 
-    const sameAsRef = ui.answer && normalize(ui.answer) === normalize(plain(s.ja));
+    const sameAsRef = ui.answer && course.norm(ui.answer) === course.norm(s.ja);
     const heroLabel = verdict === 'ok' && !sameAsRef && ui.answer ? '你的说法也对。参考说法' : '这样说';
     const right = [];
     right.push(h('div', { class: 'panel hero' },
@@ -379,9 +407,9 @@ export function practiceView(ctx) {
       audioAvailable(s) && h('button', { type: 'button', class: 'play', 'aria-label': '播放这句话', onClick: () => play(s, { rate: getState().settings.rate }) }, icon.play(24))));
 
     if (g && g.by === 'ai' && g.corrected && verdict !== 'ok') {
-      const c = normalize(plain(g.corrected));
-      if (c !== normalize(plain(s.ja)) && c !== normalize(ui.answer)) {
-        right.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '按你的写法改'), h('p', { class: 'ja ja-mid', lang: 'ja' }, rubyNodes(g.corrected))));
+      const c = course.norm(g.corrected);
+      if (c !== course.norm(s.ja) && c !== course.norm(ui.answer)) {
+        right.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '按你的写法改'), h('p', { class: 'ja ja-mid', lang: LANG }, rubyNodes(g.corrected))));
       }
     }
 
@@ -390,8 +418,8 @@ export function practiceView(ctx) {
         h('div', { class: 'num' }, String(i + 1)),
         h('div', { class: 'error-body' },
           h('div', { class: 'error-head' },
-            h('span', { class: 'error-type' }, typeName(e.type)),
-            (e.from || e.to) && h('span', { lang: 'ja', class: 'ja error-change' },
+            h('span', { class: 'error-type' }, typeName(e.type, course.errorTypes)),
+            (e.from || e.to) && h('span', { lang: LANG, class: 'ja error-change' },
               e.from && h('span', { class: 'err-text' }, e.from), e.from && e.to && ' → ', e.to && h('span', { class: 'fix' }, rubyNodes(e.to)))),
           h('p', { class: 'explain' }, prose(e.explain)))))));
     }
@@ -404,7 +432,7 @@ export function practiceView(ctx) {
           h('button', { type: 'button', class: 'choice' + (verdict === v ? ' on' : ''), 'aria-pressed': verdict === v ? 'true' : 'false', onClick: () => { ui.verdict = v; if (v === 'ok') ui.types = []; paint(); } }, name))),
         (verdict === 'meh' || verdict === 'bad') && [
           h('div', { class: 'label' }, '错在哪一类？可以不选'),
-          h('div', { class: 'chips' }, ERROR_TYPES.map(t => h('button', {
+          h('div', { class: 'chips' }, course.errorTypes.map(t => h('button', {
             type: 'button', class: 'chip' + (ui.types.includes(t.id) ? ' on' : ''), 'aria-pressed': ui.types.includes(t.id) ? 'true' : 'false',
             onClick: () => { ui.types = ui.types.includes(t.id) ? ui.types.filter(x => x !== t.id) : [...ui.types, t.id]; paint(); },
           }, t.name))),
@@ -413,8 +441,10 @@ export function practiceView(ctx) {
 
     // 电脑上地方够，直接展开；手机上默认折叠，展开后重画也保持展开
     if (ui.altOpen === undefined) ui.altOpen = window.matchMedia('(min-width: 960px)').matches;
+    right.push(chinglishBlock(s));
     right.push(altBlock(s, { collapsible: true, open: ui.altOpen, onToggle: v => { ui.altOpen = v; } }));
-    if (s.note) right.push(h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)));
+    right.push(notes(s));
+    right.push(shadow(s));
     right.push(flagButton(s, paint));
 
     if (ui.override) {
@@ -434,7 +464,7 @@ export function practiceView(ctx) {
       if (!ui.verdict) return;
       const types = g && g.by === 'ai' && ui.verdict !== 'ok' ? g.errors.map(e => e.type) : ui.types;
       const vocab = g && g.by === 'ai' && ui.verdict !== 'ok'
-        ? g.errors.filter(e => e.type === 'word' && e.to).map(e => ({ ja: e.to, zh: e.explain }))
+        ? g.errors.filter(e => course.vocabTypes.includes(e.type) && e.to).map(e => ({ ja: e.to, zh: e.explain }))
         : [];
       session.record(ui.verdict, ui.verdict === 'ok' ? [] : types, vocab);
       next();
@@ -465,15 +495,16 @@ export function practiceView(ctx) {
         body.push(h('div', { class: 'panel listen-panel' }, h('p', { class: 'hint' }, '听一听，这句话是什么意思？'), playButtons(s, true)));
       } else {
         body.push(h('div', { class: 'panel sentence-panel' }, sentenceNode(s, { cls: 'ja-hero' })));
-        body.push(h('p', { class: 'hint left' }, '这台设备没有日语语音，先看文字想一想意思'));
+        body.push(h('p', { class: 'hint left' }, `这台设备没有${course.langName}语音，先看文字想一想意思`));
       }
       body.push(footer(button('btn-primary', '显示意思', () => { ui.revealed = true; paint(); })));
       return body;
     }
     body.push(h('div', { class: 'panel sentence-panel' }, sentenceNode(s, { cls: 'ja-hero' }), playButtons(s)));
     body.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '意思'), h('p', { class: 'zh-mid' }, s.zh)));
-    body.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '逐词'), wordList(s, paint)));
-    if (s.note) body.push(h('p', { class: 'note' }, h('strong', null, '用法'), '　', prose(s.note)));
+    body.push(h('div', { class: 'block' }, h('div', { class: 'label' }, course.wordsLabel), wordList(s, paint)));
+    body.push(notes(s));
+    body.push(shadow(s));
     body.push(flagButton(s, paint));
     const answer = v => { session.record(v); next(); };
     body.push(footer(h('div', { class: 'actions' },
@@ -508,7 +539,7 @@ export function practiceView(ctx) {
       body.push(h('div', { class: 'block' }, h('div', { class: 'label' }, '这几句要再练'),
         h('div', { class: 'list' }, bad.map(r => {
           const s = sentenceById.get(r.sid);
-          return h('div', { class: 'list-item' }, h('p', { class: 'ja ja-mid', lang: 'ja' }, rubyNodes(s.ja)), h('p', { class: 'sub' }, s.zh));
+          return h('div', { class: 'list-item' }, h('p', { class: 'ja ja-mid', lang: LANG }, rubyNodes(s.ja)), h('p', { class: 'sub' }, s.zh));
         }))));
     }
     body.push(footer(h('div', { class: 'actions col' },

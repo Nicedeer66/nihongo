@@ -1,10 +1,12 @@
-import { SYSTEM_PROMPT, userPrompt, parseGrade } from './grading.mjs';
+import { parseGrade } from './grading.mjs';
+import { getCourse } from './course.mjs';
 
 // —— AI 批改 ——
 // 返回 { grade, usage }。grade 为 null 表示 AI 的回答格式不对。
 // 只用标准的 fetch，Node 服务器、Cloudflare Worker 和 tools/ai-check.mjs 共用。
-// config：{ aiBase, aiKey, aiModel, aiExtra }
+// config：{ aiBase, aiKey, aiModel, aiExtra, course }，course 是课程编号 ja 或 en，默认日语
 export async function gradeWithAi(config, sentence, answer) {
+  const course = getCourse(config.course);
   let extra = {};
   try {
     extra = config.aiExtra ? JSON.parse(config.aiExtra) : {};
@@ -18,8 +20,8 @@ export async function gradeWithAi(config, sentence, answer) {
     body: JSON.stringify({
       model: config.aiModel,
       messages: [
-        { role: 'system', content: SYSTEM_PROMPT },
-        { role: 'user', content: userPrompt(sentence.zh, sentence.ja, answer) },
+        { role: 'system', content: course.systemPrompt },
+        { role: 'user', content: course.userPrompt(sentence.zh, sentence.ja, answer) },
       ],
       temperature: 0.2,
       max_tokens: 2000,
@@ -36,5 +38,5 @@ export async function gradeWithAi(config, sentence, answer) {
   }
   const data = await res.json();
   const text = data && data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content;
-  return { grade: parseGrade(String(text || '')), usage: data.usage || null };
+  return { grade: parseGrade(String(text || ''), course.errorTypes), usage: data.usage || null };
 }

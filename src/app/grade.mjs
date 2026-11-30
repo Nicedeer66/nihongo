@@ -1,6 +1,8 @@
 // 批改一次回翻。先在本机比对（和原句或备选说法一致就直接判对，不花钱也不用联网），
 // 不一致再交给 AI。AI 不可用或出错时返回 null，页面改成对照原句自己打分。
-import { sameAnswer } from '../shared/ruby.mjs';
+import { course } from './course.mjs';
+
+const sameAnswer = course.sameAnswer;
 
 let grader = null;
 let disabled = false;

@@ -1,9 +1,10 @@
 // 学习记录的读写。记录先存在本机（localStorage），再通过 remote 同步到服务器。
 // 没有服务器时（单机试用）只存本机。
+import { course } from './course.mjs';
 import { emptyState, sanitizeState, mergeState, MAX_EVENTS } from '../shared/merge.mjs';
 import { emptyCard, dateStr } from '../shared/srs.mjs';
 
-const KEY = 'nihongo.state.v1';
+const KEY = course.storageKey;
 let state = loadLocal();
 let remote = null;
 let pushTimer = 0;
@@ -129,7 +130,7 @@ function absorb(theirs) {
 // —— 导出和导入 ——
 
 export function exportJson() {
-  return JSON.stringify({ app: 'nihongo', exportedAt: new Date().toISOString(), state }, null, 2);
+  return JSON.stringify({ app: course.fileName, exportedAt: new Date().toISOString(), state }, null, 2);
 }
 
 export function importJson(text) {

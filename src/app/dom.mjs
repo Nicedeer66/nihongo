@@ -1,6 +1,7 @@
 // 生成页面元素的小工具。所有文字都作为文本节点插入，不拼 HTML，
 // 所以 AI 返回的内容和用户输入的内容不会被当成代码执行。
 import { parse, jaSegments } from '../shared/ruby.mjs';
+import { LANG } from './course.mjs';
 
 export function h(tag, props, ...kids) {
   const el = document.createElement(tag);
@@ -30,14 +31,14 @@ export function rubyNodes(markup) {
 }
 
 export function ja(markup, cls) {
-  return h('span', { lang: 'ja', class: 'ja' + (cls ? ' ' + cls : '') }, rubyNodes(markup));
+  return h('span', { lang: LANG, class: 'ja' + (cls ? ' ' + cls : '') }, rubyNodes(markup));
 }
 
 // 中文说明，其中「」里的日语按日语显示并带注音
 export function prose(text, cls) {
   const el = h('span', { class: cls || '' });
   for (const seg of jaSegments(text || '')) {
-    if (seg.ja) add(el, ['「', h('span', { lang: 'ja', class: 'ja' }, rubyNodes(seg.text)), '」']);
+    if (seg.ja) add(el, ['「', h('span', { lang: LANG, class: 'ja' }, rubyNodes(seg.text)), '」']);
     else add(el, seg.text);
   }
   return el;

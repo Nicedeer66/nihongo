@@ -7,6 +7,7 @@
 // 用法（需要 ffmpeg，以及 .env 里的 AI_API_KEY，或者环境变量 TTS_API_KEY）：
 //   node tools/tts.mjs            生成缺少的和改过的
 //   node tools/tts.mjs s06-24     只重做这一句（包括它的备选说法）
+//   加 --course en                英语课：读 content-en/，存到 audio-en/
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, unlinkSync, rmSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -14,10 +15,15 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadEnv } from '../server/server.mjs';
-import { ttsText } from '../src/shared/ruby.mjs';
+import { getCourse } from '../src/shared/course.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const audioDir = join(root, 'audio');
+const args = process.argv.slice(2);
+const ci = args.indexOf('--course');
+const course = getCourse(ci >= 0 ? args.splice(ci, 2)[1] : 'ja');
+const EN = course.id === 'en';
+const contentDir = join(root, EN ? 'content-en' : 'content', 'scenes');
+const audioDir = join(root, EN ? 'audio-en' : 'audio');
 const manifestFile = join(audioDir, 'manifest.json');
 const VOICE = 'stella';
 const CONCURRENCY = 3;
@@ -29,16 +35,16 @@ if (!key) {
   console.error('没有密钥。请在 .env 里填 AI_API_KEY，或者设置环境变量 TTS_API_KEY。');
   process.exit(1);
 }
-const only = process.argv[2];
+const only = args[0];
 
 // 要生成的全部条目：编号 → 朗读文字
 const items = new Map();
-for (const file of readdirSync(join(root, 'content/scenes')).filter(f => f.endsWith('.json')).sort()) {
-  const scene = JSON.parse(readFileSync(join(root, 'content/scenes', file), 'utf8'));
+for (const file of readdirSync(contentDir).filter(f => f.endsWith('.json')).sort()) {
+  const scene = JSON.parse(readFileSync(join(contentDir, file), 'utf8'));
   for (const group of scene.groups) {
     for (const s of group.sentences) {
-      items.set(s.id, ttsText(s.ja));
-      (s.alt || []).forEach((a, i) => items.set(`${s.id}-a${i + 1}`, ttsText(a.ja)));
+      items.set(s.id, course.ttsText(EN ? s.en : s.ja));
+      (s.alt || []).forEach((a, i) => items.set(`${s.id}-a${i + 1}`, course.ttsText(EN ? a.en : a.ja)));
     }
   }
 }
