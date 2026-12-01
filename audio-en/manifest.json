@@ -166,5 +166,1533 @@
  "s01-30-a1": {
   "hash": "21ca889dca039548",
   "text": "Where do I go to catch an Uber?"
+ },
+ "s02-01": {
+  "hash": "4b299925c9caf519",
+  "text": "Hi, I'm checking in. The reservation is under Lin."
+ },
+ "s02-01-a1": {
+  "hash": "f80be1446ee43db4",
+  "text": "Hi, I have a reservation under Lin."
+ },
+ "s02-02": {
+  "hash": "3a01956b44f7797c",
+  "text": "Welcome! Can I see a photo ID and the card you booked with?"
+ },
+ "s02-03": {
+  "hash": "237ab38efd6cb9a3",
+  "text": "Here's my passport. I already paid for the room online, though."
+ },
+ "s02-03-a1": {
+  "hash": "6f99ff8b2aa886a7",
+  "text": "Here you go. The room's already paid for, though."
+ },
+ "s02-04": {
+  "hash": "22d6de443337157d",
+  "text": "Right, this is just a hold for incidentals. It'll be released after you check out."
+ },
+ "s02-05": {
+  "hash": "76ac6dbf1b885444",
+  "text": "Got it. I know it's early, but is the room ready by any chance?"
+ },
+ "s02-05-a1": {
+  "hash": "e54449f558686959",
+  "text": "Any chance I could check in early?"
+ },
+ "s02-06": {
+  "hash": "28b7378a36eddd59",
+  "text": "You're in luck, it's ready! You're in room fourteen twelve, and the elevators are right around the corner."
+ },
+ "s02-07": {
+  "hash": "827f4c654794f002",
+  "text": "Does the room come with breakfast?"
+ },
+ "s02-07-a1": {
+  "hash": "898932b5c335965e",
+  "text": "Is breakfast included?"
+ },
+ "s02-08": {
+  "hash": "e444a64b843c43d9",
+  "text": "It does. It's served in the lobby from 6:30 to 10."
+ },
+ "s02-09": {
+  "hash": "df152167045eb9ea",
+  "text": "How do I get on the Wi-Fi?"
+ },
+ "s02-09-a1": {
+  "hash": "16d93e2f7207ccef",
+  "text": "What's the Wi-Fi password?"
+ },
+ "s02-10": {
+  "hash": "28e22ead7d86f39d",
+  "text": "Do you have parking here? Is that extra?"
+ },
+ "s02-11": {
+  "hash": "c80d698cb118044e",
+  "text": "Hi, this is room fourteen twelve. The AC doesn't seem to be working."
+ },
+ "s02-12": {
+  "hash": "2a848dc08b5c46e0",
+  "text": "I already tried the thermostat, but it's just blowing warm air."
+ },
+ "s02-13": {
+  "hash": "3c8aa1c3289c143c",
+  "text": "Sorry about that! I'll send someone up from maintenance to take a look."
+ },
+ "s02-14": {
+  "hash": "d551d2212b4a3440",
+  "text": "Also, the room's right next to the ice machine, so it's pretty noisy."
+ },
+ "s02-15": {
+  "hash": "df8eb9e355222f65",
+  "text": "Is there any way I could switch to a quieter room?"
+ },
+ "s02-15-a1": {
+  "hash": "503e1c85a6bf3b0c",
+  "text": "Could I switch rooms?"
+ },
+ "s02-16": {
+  "hash": "fa16ed4f9d60e80a",
+  "text": "Hi, could I get a couple more towels and a toothbrush?"
+ },
+ "s02-17": {
+  "hash": "06c6356a133f8348",
+  "text": "Sure thing. I'll have housekeeping bring those right up."
+ },
+ "s02-18": {
+  "hash": "26af31437d22958e",
+  "text": "Also, would it be possible to get a late checkout tomorrow?"
+ },
+ "s02-18-a1": {
+  "hash": "78e0174685acc847",
+  "text": "Could I check out a little later tomorrow, like around one?"
+ },
+ "s02-19": {
+  "hash": "9a48956eb6ae6c27",
+  "text": "I can give you until noon. After that, there'd be an extra charge."
+ },
+ "s02-20": {
+  "hash": "0178c0200d173e10",
+  "text": "That works. And could I leave my bags with you after I check out?"
+ },
+ "s02-21": {
+  "hash": "f74875f01dc526c6",
+  "text": "Hi, I'm checking out of room fourteen twelve. Here are the keys."
+ },
+ "s02-21-a1": {
+  "hash": "86ef67044c8a145c",
+  "text": "Hi, I'd like to check out, please. Room fourteen twelve."
+ },
+ "s02-22": {
+  "hash": "beaa833585cbe600",
+  "text": "Perfect. Here's your receipt. Everything look good?"
+ },
+ "s02-23": {
+  "hash": "95802e23ff581085",
+  "text": "Actually, there's a charge here I don't recognize. What's this for?"
+ },
+ "s02-23-a1": {
+  "hash": "f3e7a4905b915760",
+  "text": "Sorry, what's this charge here?"
+ },
+ "s02-24": {
+  "hash": "5026b7e57261d52a",
+  "text": "Let me check. That's from the minibar. Looks like a bottle of water and some chips."
+ },
+ "s02-25": {
+  "hash": "b0c823ba8d2d8fef",
+  "text": "I didn't touch anything in the minibar. Could you take that off the bill?"
+ },
+ "s02-25-a1": {
+  "hash": "4729f3728bf92346",
+  "text": "I never used the minibar. Can you remove that charge?"
+ },
+ "s02-26": {
+  "hash": "4f23313ac97325cd",
+  "text": "Hi! Just wanted to let you know we'll probably get in around ten tonight."
+ },
+ "s02-26-a1": {
+  "hash": "4f054036e96f72a1",
+  "text": "Hey, just a heads-up, we'll probably get in around ten tonight."
+ },
+ "s02-27": {
+  "hash": "9ab6cdee155c77ce",
+  "text": "Sounds good! It's self check-in. The door code is the last four digits of your phone number."
+ },
+ "s02-28": {
+  "hash": "6a0113361086e74c",
+  "text": "Hi, we're here, but the code isn't working. The lock just keeps beeping."
+ },
+ "s02-28-a1": {
+  "hash": "097dc1915cb33fe0",
+  "text": "Hey, we just got here, but the door code isn't working."
+ },
+ "s02-29": {
+  "hash": "e2dbdd48550b9728",
+  "text": "So sorry! Try tapping the screen to wake it up, then put in the code."
+ },
+ "s02-30": {
+  "hash": "c105a25ee0958619",
+  "text": "That worked, thanks! Also, the shower isn't getting hot. Is there a trick to it?"
+ },
+ "s03-01": {
+  "hash": "390e0fc6dd3e1be2",
+  "text": "Hi, do you have a table for two?"
+ },
+ "s03-01-a1": {
+  "hash": "468c2815f990b55b",
+  "text": "Hi, table for two, please."
+ },
+ "s03-02": {
+  "hash": "9f949fcca9745eca",
+  "text": "Right now it's about a thirty-minute wait. Can I get a name?"
+ },
+ "s03-03": {
+  "hash": "e01e969fb845f701",
+  "text": "Sure, put us on the list. It's Lin."
+ },
+ "s03-03-a1": {
+  "hash": "b44e67aa73b1d900",
+  "text": "Sounds good. It's Lin."
+ },
+ "s03-04": {
+  "hash": "ef08c8af0eb8aab3",
+  "text": "Lin, party of two? Your table's ready. Right this way."
+ },
+ "s03-05": {
+  "hash": "89d7185435bdb1f7",
+  "text": "Actually, is it OK if we sit in a booth instead?"
+ },
+ "s03-05-a1": {
+  "hash": "7eb5a415cda6a715",
+  "text": "Actually, could we get a booth instead?"
+ },
+ "s03-06": {
+  "hash": "d0b5669b3e634f43",
+  "text": "Hi guys, I'm Jen, and I'll be taking care of you tonight. Can I start you off with something to drink?"
+ },
+ "s03-07": {
+  "hash": "9f0f10466662a174",
+  "text": "Could we just get two waters for now?"
+ },
+ "s03-07-a1": {
+  "hash": "ea04ae9ee0c12e63",
+  "text": "Just water for now, thanks."
+ },
+ "s03-08": {
+  "hash": "9b6c10a2fa1da6f9",
+  "text": "What do you recommend? It's our first time here."
+ },
+ "s03-08-a1": {
+  "hash": "017febabc7e1ff3c",
+  "text": "What's good here?"
+ },
+ "s03-09": {
+  "hash": "ad93354bd19f0d17",
+  "text": "Honestly, you can't go wrong with the ribeye. It comes with a side salad."
+ },
+ "s03-10": {
+  "hash": "8233bf501b1a55e3",
+  "text": "Great, I'll go with that, medium rare. Dressing on the side, please."
+ },
+ "s03-11": {
+  "hash": "81b0741a1ff04428",
+  "text": "Oh, and I'm allergic to nuts. Does the salad have any nuts in it?"
+ },
+ "s03-12": {
+  "hash": "282b832c67d2d8bb",
+  "text": "It does have walnuts, but I'll have the kitchen leave them off."
+ },
+ "s03-13": {
+  "hash": "830ae6e0210ec300",
+  "text": "My friend's vegetarian. Do you have any vegetarian options?"
+ },
+ "s03-13-a1": {
+  "hash": "63dad063e3d068f2",
+  "text": "Is there anything vegetarian on the menu?"
+ },
+ "s03-14": {
+  "hash": "fbca6224fe6e6e88",
+  "text": "Yeah, the veggie tacos are really good, and the mushroom pasta is vegetarian too."
+ },
+ "s03-15": {
+  "hash": "8b579b3d0841591b",
+  "text": "She'll get the veggie tacos. Could you make them without cilantro?"
+ },
+ "s03-15-a1": {
+  "hash": "754414cdd360bb77",
+  "text": "She'll have the veggie tacos, no cilantro."
+ },
+ "s03-16": {
+  "hash": "cef752ced3b98492",
+  "text": "Excuse me, we ordered a while ago. Any idea how much longer it'll be?"
+ },
+ "s03-16-a1": {
+  "hash": "76acb41b83e0ca09",
+  "text": "Sorry to bother you, but is our food almost ready?"
+ },
+ "s03-17": {
+  "hash": "6cc7f35fcd7d1906",
+  "text": "I'm so sorry about the wait. Let me go check on that for you."
+ },
+ "s03-18": {
+  "hash": "f1c12cdbc1d5574e",
+  "text": "Sorry, I think these have chicken in them. She ordered the veggie tacos."
+ },
+ "s03-19": {
+  "hash": "3fea592b350e7432",
+  "text": "Also, I asked for medium rare, but this is more like well done."
+ },
+ "s03-19-a1": {
+  "hash": "d0f610892c186ebc",
+  "text": "Sorry, this is a little overcooked for me."
+ },
+ "s03-20": {
+  "hash": "454548f97a5d4443",
+  "text": "Oh no, I'm so sorry about that. Let me take these back and get that fixed for you."
+ },
+ "s03-21": {
+  "hash": "0f958a6853df892d",
+  "text": "Could I get a box for this?"
+ },
+ "s03-21-a1": {
+  "hash": "a189cd28553b37c3",
+  "text": "Could we get a to-go box?"
+ },
+ "s03-22": {
+  "hash": "13e220f9aef141d4",
+  "text": "And could we get the check whenever you get a chance?"
+ },
+ "s03-22-a1": {
+  "hash": "8fd7efbd7da8152b",
+  "text": "Can we get the check, please?"
+ },
+ "s03-23": {
+  "hash": "c296123ad47afa61",
+  "text": "Sure thing. Will that be together or separate?"
+ },
+ "s03-24": {
+  "hash": "5c48b6d482be0fb6",
+  "text": "Could you split it evenly between these two cards?"
+ },
+ "s03-24-a1": {
+  "hash": "042f3fe8b6dceb8d",
+  "text": "Can you put half on each card?"
+ },
+ "s03-25": {
+  "hash": "35e1e77284da5d0d",
+  "text": "Is the tip already included, or do I add it myself?"
+ },
+ "s03-25-a1": {
+  "hash": "b5af46b1bc5b2e93",
+  "text": "Does this include the tip?"
+ },
+ "s03-26": {
+  "hash": "68c7461295edcb95",
+  "text": "Hi there! What can I get started for you?"
+ },
+ "s03-27": {
+  "hash": "4af157882353290c",
+  "text": "Can I get a medium iced latte with oat milk?"
+ },
+ "s03-28": {
+  "hash": "15a0bd6069345bf3",
+  "text": "And a blueberry muffin, please. Could you warm it up?"
+ },
+ "s03-29": {
+  "hash": "457275aea6e192e3",
+  "text": "You got it. Is that for here or to go? And can I get a name for the order?"
+ },
+ "s03-30": {
+  "hash": "900a49010b5b2d59",
+  "text": "To go, please. The name's Lin."
+ },
+ "s04-01": {
+  "hash": "84e43523465de558",
+  "text": "Hi there! Are you looking for anything in particular today?"
+ },
+ "s04-02": {
+  "hash": "5edee9657a6e1c8c",
+  "text": "I'm just looking, thanks."
+ },
+ "s04-02-a1": {
+  "hash": "15d67557749721a2",
+  "text": "Just browsing, thanks."
+ },
+ "s04-03": {
+  "hash": "4d84d7499ce45ade",
+  "text": "Actually, where can I find the winter jackets?"
+ },
+ "s04-03-a1": {
+  "hash": "1a6b36d2175426e0",
+  "text": "Where are your winter jackets?"
+ },
+ "s04-04": {
+  "hash": "38868c0f0ed8fb23",
+  "text": "They're toward the back, on the left. I can walk you over."
+ },
+ "s04-05": {
+  "hash": "5850dce35229185e",
+  "text": "Does this one come in any other colors?"
+ },
+ "s04-05-a1": {
+  "hash": "0594efb3ab5701a6",
+  "text": "What other colors does it come in?"
+ },
+ "s04-06": {
+  "hash": "8036e0e4e64ee984",
+  "text": "Do you have this in a medium?"
+ },
+ "s04-06-a1": {
+  "hash": "3d01d91686cc93c4",
+  "text": "Do you have a medium in this?"
+ },
+ "s04-07": {
+  "hash": "0ec0162b564fe698",
+  "text": "Let me go check in the back for you."
+ },
+ "s04-08": {
+  "hash": "8d46beb23343bce3",
+  "text": "Thanks. Where can I try it on?"
+ },
+ "s04-08-a1": {
+  "hash": "27b7094f9e11b9c7",
+  "text": "Thanks. Where are the fitting rooms?"
+ },
+ "s04-09": {
+  "hash": "30de7539a9313234",
+  "text": "It's a little tight. Do you have the next size up?"
+ },
+ "s04-09-a1": {
+  "hash": "51a0f2d1ff7ad8b0",
+  "text": "It's a little snug. Could I try a large?"
+ },
+ "s04-10": {
+  "hash": "c6e619fdc1042a73",
+  "text": "This one fits much better. I'll take it."
+ },
+ "s04-11": {
+  "hash": "2a204eb8e9440e8a",
+  "text": "Excuse me, is this on sale too?"
+ },
+ "s04-11-a1": {
+  "hash": "724517ab0e09f54d",
+  "text": "Is this part of the sale too?"
+ },
+ "s04-12": {
+  "hash": "bedb1cbc944ffd65",
+  "text": "Yep, everything on this rack is 30 percent off."
+ },
+ "s04-13": {
+  "hash": "de1e6b0c2decf077",
+  "text": "This one doesn't have a price tag. Do you know how much it is?"
+ },
+ "s04-13-a1": {
+  "hash": "66df0805b703e97c",
+  "text": "There's no tag on this one. Do you know the price?"
+ },
+ "s04-14": {
+  "hash": "dba59e8db53a9c71",
+  "text": "Let me scan it real quick. Oh, that one's actually not part of the sale."
+ },
+ "s04-15": {
+  "hash": "69f74087a5c271bd",
+  "text": "Oh, okay. Do you have anything similar that's a little cheaper?"
+ },
+ "s04-15-a1": {
+  "hash": "f722a3508aa03589",
+  "text": "Is there anything like this that's a little cheaper?"
+ },
+ "s04-16": {
+  "hash": "c5d0babc9e85a371",
+  "text": "I can help whoever's next!"
+ },
+ "s04-17": {
+  "hash": "ccec94a8c526a477",
+  "text": "Hi, I have a coupon on my phone. Can I use it on this?"
+ },
+ "s04-18": {
+  "hash": "0e679aeae8bb6d1b",
+  "text": "Sure, just pull up the barcode and I'll scan it."
+ },
+ "s04-19": {
+  "hash": "d73d3dd82d66ad8c",
+  "text": "Wait, the total's higher than I expected. Is that with tax?"
+ },
+ "s04-19-a1": {
+  "hash": "99a4235da41b5771",
+  "text": "Wait, that's more than I thought. Does that include tax?"
+ },
+ "s04-20": {
+  "hash": "cc34ed6d43182576",
+  "text": "Do you guys take Apple Pay?"
+ },
+ "s04-20-a1": {
+  "hash": "62e56fabdd62d902",
+  "text": "Can I use Apple Pay?"
+ },
+ "s04-21": {
+  "hash": "363e85d220eaafec",
+  "text": "Hi, I'd like to return this sweater. It's too small for my dad."
+ },
+ "s04-21-a1": {
+  "hash": "909c1131b8409191",
+  "text": "Hi, I need to return this sweater. It doesn't fit my dad."
+ },
+ "s04-22": {
+  "hash": "d5676cca82170afb",
+  "text": "Sure. Do you have the receipt with you?"
+ },
+ "s04-23": {
+  "hash": "c96f5fc6c25bcbbe",
+  "text": "I lost the receipt, but I paid with this card."
+ },
+ "s04-24": {
+  "hash": "1a031adebe2ceac5",
+  "text": "Okay, I can look it up with your card. Do you want a refund, or would you rather exchange it?"
+ },
+ "s04-25": {
+  "hash": "1edf5e57e0de0341",
+  "text": "Could I exchange it for a large instead?"
+ },
+ "s04-25-a1": {
+  "hash": "ad34b9ea6076f507",
+  "text": "Could I swap it for a large instead?"
+ },
+ "s04-26": {
+  "hash": "65327e8bcee85d4a",
+  "text": "Excuse me, which aisle is the peanut butter in?"
+ },
+ "s04-26-a1": {
+  "hash": "a42c6ffcd2291f93",
+  "text": "Do you know where the peanut butter is?"
+ },
+ "s04-27": {
+  "hash": "c1580d1f70bd512f",
+  "text": "Aisle 7, about halfway down on the left."
+ },
+ "s04-28": {
+  "hash": "0143559fbc78c767",
+  "text": "Sorry, this won't scan. Could you take a look?"
+ },
+ "s04-29": {
+  "hash": "7ca3327a91d1ea96",
+  "text": "No worries. I'll just key it in for you."
+ },
+ "s04-30": {
+  "hash": "dfa429c5c85e4061",
+  "text": "Thanks. I'm not a member, but can I still get the sale price?"
+ },
+ "s04-30-a1": {
+  "hash": "246b9b26b0cd0770",
+  "text": "Do I need a membership to get the sale price?"
+ },
+ "s05-01": {
+  "hash": "92e9a47d4cfb7d1d",
+  "text": "Hi, who are you here to pick up?"
+ },
+ "s05-01-a1": {
+  "hash": "29319a30f52e5d47",
+  "text": "Hi, who are you picking up?"
+ },
+ "s05-02": {
+  "hash": "2eda0534b498b62a",
+  "text": "Lin? Hop in. Headed to the Hilton downtown?"
+ },
+ "s05-03": {
+  "hash": "a14724f24d956072",
+  "text": "Would you mind turning on the AC? It's a little warm back here."
+ },
+ "s05-03-a1": {
+  "hash": "83609ec6afc98079",
+  "text": "Could you turn on the AC? It's kind of warm back here."
+ },
+ "s05-04": {
+  "hash": "9523c49d612999cd",
+  "text": "Traffic's pretty bad on the freeway, so I'm gonna take side streets."
+ },
+ "s05-05": {
+  "hash": "1767debc1df68d19",
+  "text": "You can just drop me off here. I'll walk the rest of the way."
+ },
+ "s05-05-a1": {
+  "hash": "26e7b2647a43a07e",
+  "text": "Right here is fine, thanks."
+ },
+ "s05-06": {
+  "hash": "fe8bbae1ff01eb43",
+  "text": "Hi, how do I add money to this card?"
+ },
+ "s05-06-a1": {
+  "hash": "99be03eb44214c61",
+  "text": "How do I put more money on this card?"
+ },
+ "s05-07": {
+  "hash": "19b2d17b2b1f817e",
+  "text": "Just use one of those machines over there. It'll walk you through it."
+ },
+ "s05-08": {
+  "hash": "836e5cf10fdd904e",
+  "text": "Which train do I take to get to the Met?"
+ },
+ "s05-09": {
+  "hash": "3808791f9616d64a",
+  "text": "Take the 7 to Grand Central, then switch to the uptown 4 or 5."
+ },
+ "s05-10": {
+  "hash": "1d9982bd6c1fe0a2",
+  "text": "Does this train stop at 86th Street?"
+ },
+ "s05-11": {
+  "hash": "fe611746c106465f",
+  "text": "Hi, does this bus go to Navy Pier?"
+ },
+ "s05-11-a1": {
+  "hash": "7100c7a89c077219",
+  "text": "Is this the right bus for Navy Pier?"
+ },
+ "s05-12": {
+  "hash": "87989a228291c36a",
+  "text": "Yep, hop on. Just tap your card right there."
+ },
+ "s05-13": {
+  "hash": "8f57efa346f583fc",
+  "text": "Could you let me know when we get to Navy Pier?"
+ },
+ "s05-14": {
+  "hash": "9169444b9a4ff334",
+  "text": "Excuse me, do I get off here for Navy Pier?"
+ },
+ "s05-14-a1": {
+  "hash": "a47c4e4c191daecd",
+  "text": "Is this the stop for Navy Pier?"
+ },
+ "s05-15": {
+  "hash": "746b2011c045be6e",
+  "text": "Not yet, it's the next one. Pull the cord so the driver knows to stop."
+ },
+ "s05-16": {
+  "hash": "0a65af06916413cf",
+  "text": "Excuse me, I'm a little lost. Do you know where the public library is?"
+ },
+ "s05-17": {
+  "hash": "66d76a967c570031",
+  "text": "Oh, it's a bit of a walk from here. Maybe fifteen minutes or so."
+ },
+ "s05-18": {
+  "hash": "79d6459419e2fcee",
+  "text": "That's OK, I don't mind walking. Which way do I go?"
+ },
+ "s05-19": {
+  "hash": "6c3f293a62101f64",
+  "text": "Go straight and take a left at the church. It's the big stone building across from the park. You can't miss it."
+ },
+ "s05-20": {
+  "hash": "63f4d304305ae0d4",
+  "text": "Got it. So left at the church, and it's across from the park?"
+ },
+ "s05-20-a1": {
+  "hash": "46d8a729b3b6b4bc",
+  "text": "Okay, so I turn left at the church, and it's right across from the park?"
+ },
+ "s05-21": {
+  "hash": "b0e1e7e196113832",
+  "text": "Hi, I'm picking up a car. It should be under Lin."
+ },
+ "s05-21-a1": {
+  "hash": "253a713ec6d23ea9",
+  "text": "Hi, I have a car reserved under Lin."
+ },
+ "s05-22": {
+  "hash": "61efdf48cfa0c2d3",
+  "text": "Okay. Do you want to add insurance, or are you covered through your credit card?"
+ },
+ "s05-23": {
+  "hash": "a18c4f3559c53fd7",
+  "text": "I'm not sure. What exactly does your insurance cover?"
+ },
+ "s05-23-a1": {
+  "hash": "f16ec610b98a8f37",
+  "text": "I'm not sure. Can you tell me what it covers?"
+ },
+ "s05-24": {
+  "hash": "6a4ba9c52933034f",
+  "text": "Do I need to bring it back with a full tank?"
+ },
+ "s05-24-a1": {
+  "hash": "717b5e86c8928e97",
+  "text": "Do I have to fill it up before I return it?"
+ },
+ "s05-25": {
+  "hash": "d88348333b8d925e",
+  "text": "Can I drop it off at a different location?"
+ },
+ "s05-26": {
+  "hash": "3c4eb8544d6e5bbf",
+  "text": "Excuse me, which track does the train to D.C. leave from?"
+ },
+ "s05-27": {
+  "hash": "cb58bd1a4d55888f",
+  "text": "They haven't posted the track yet. Just keep an eye on the board."
+ },
+ "s05-28": {
+  "hash": "49540602ef1c829f",
+  "text": "Excuse me, is this seat taken?"
+ },
+ "s05-28-a1": {
+  "hash": "c79cf4047800e604",
+  "text": "Is anyone sitting here?"
+ },
+ "s05-29": {
+  "hash": "57e4f18795a05538",
+  "text": "Sorry, folks, we're being held here due to a signal problem. We should be moving shortly."
+ },
+ "s05-30": {
+  "hash": "2b06e351c25643bb",
+  "text": "Excuse me, do you know how long we'll be stuck here?"
+ },
+ "s05-30-a1": {
+  "hash": "a789abfd6faf11d9",
+  "text": "Excuse me, any idea how long we'll be stuck here?"
+ },
+ "s06-01": {
+  "hash": "8c90b3f46261117c",
+  "text": "Oh no, I can't find my phone anywhere."
+ },
+ "s06-02": {
+  "hash": "021e099440e7fdf7",
+  "text": "When's the last time you had it?"
+ },
+ "s06-03": {
+  "hash": "2eacd38a5d08adbd",
+  "text": "I must have left it at the coffee shop."
+ },
+ "s06-03-a1": {
+  "hash": "bd9d703f6f2fcd11",
+  "text": "I bet I left it at the coffee shop."
+ },
+ "s06-04": {
+  "hash": "df3d367d142f7d70",
+  "text": "Hi, did anyone turn in a phone? It's black, with a clear case."
+ },
+ "s06-05": {
+  "hash": "3d4bffeaee96996e",
+  "text": "Let me check our lost and found. Is this the one?"
+ },
+ "s06-06": {
+  "hash": "a2b29d74d7a26240",
+  "text": "Hi, I'd like to report a stolen bag."
+ },
+ "s06-06-a1": {
+  "hash": "3d0fed34ae5079d3",
+  "text": "Hi, my bag got stolen. I need to file a report."
+ },
+ "s06-07": {
+  "hash": "b3b31af747b8bf7f",
+  "text": "Okay. Why don't you tell me what happened?"
+ },
+ "s06-08": {
+  "hash": "c4a255723f48d9b5",
+  "text": "I was eating lunch outside, and when I turned around, my bag was gone."
+ },
+ "s06-08-a1": {
+  "hash": "c7a876551046ceb4",
+  "text": "Someone took my bag while I was eating lunch outside."
+ },
+ "s06-09": {
+  "hash": "895eb8bfb62c4a7d",
+  "text": "Alright, I'll take a report. Here's your case number. Hang on to that."
+ },
+ "s06-10": {
+  "hash": "6da68e7b41f0604b",
+  "text": "Thanks. Could I get a copy of the report? I need it for my insurance."
+ },
+ "s06-11": {
+  "hash": "b9f6a78306d34a7f",
+  "text": "Hi, do you have anything for a sore throat and a runny nose?"
+ },
+ "s06-12": {
+  "hash": "83dbbfca2bfa5237",
+  "text": "Yeah, this one works pretty well. Are you allergic to any medications?"
+ },
+ "s06-13": {
+  "hash": "8a11b540f9de3291",
+  "text": "Yes, I'm allergic to aspirin. Is this one okay for me?"
+ },
+ "s06-14": {
+  "hash": "1e213ce8bfbff595",
+  "text": "You should be fine. There's no aspirin in this one."
+ },
+ "s06-15": {
+  "hash": "fb168922e0101a33",
+  "text": "Great. Does it make you drowsy? I have to drive later."
+ },
+ "s06-15-a1": {
+  "hash": "60532dd0f1b55b70",
+  "text": "Is this the non-drowsy kind?"
+ },
+ "s06-16": {
+  "hash": "825fa49e2028d737",
+  "text": "Hi, I don't have an appointment. Can I still see a doctor today?"
+ },
+ "s06-16-a1": {
+  "hash": "ce0306090f66c882",
+  "text": "Hi, do you take walk-ins?"
+ },
+ "s06-17": {
+  "hash": "d9e5586e356c4dd0",
+  "text": "No problem. Can you fill out this form? And I'll need to see your ID and insurance card."
+ },
+ "s06-18": {
+  "hash": "17ae7c1a74fdd09f",
+  "text": "I only have travel insurance. Can I pay out of pocket and get reimbursed later?"
+ },
+ "s06-19": {
+  "hash": "48bee1d0d415935e",
+  "text": "So, what's going on? How long have you been feeling sick?"
+ },
+ "s06-20": {
+  "hash": "17e968ed09f8b3c7",
+  "text": "I've had a fever and a bad cough since Tuesday."
+ },
+ "s06-20-a1": {
+  "hash": "30f79c6f821f54aa",
+  "text": "I've been running a fever since Tuesday."
+ },
+ "s06-21": {
+  "hash": "d9e4e7fa4e57e3d1",
+  "text": "Excuse me, could you help me? I think I twisted my ankle."
+ },
+ "s06-21-a1": {
+  "hash": "df9a42e986b0ec91",
+  "text": "Sorry, could you give me a hand? I think I twisted my ankle."
+ },
+ "s06-22": {
+  "hash": "49e2dbfb6109343c",
+  "text": "Oh no! Can you put any weight on it?"
+ },
+ "s06-23": {
+  "hash": "e9051b0b201af925",
+  "text": "Not really. Could you help me over to that bench?"
+ },
+ "s06-23-a1": {
+  "hash": "c200767a8992e30e",
+  "text": "Not really. Can I lean on you for a sec?"
+ },
+ "s06-24": {
+  "hash": "99108715c6d9db7f",
+  "text": "Of course. Do you want me to call nine-one-one, or is there someone I can call for you?"
+ },
+ "s06-25": {
+  "hash": "80d7b9a96c1f072c",
+  "text": "No, it's not that serious. I just need to sit down for a minute."
+ },
+ "s06-25-a1": {
+  "hash": "8d4c161e09f248fb",
+  "text": "No, I'm okay. I just need a minute."
+ },
+ "s06-26": {
+  "hash": "526350f70c05922c",
+  "text": "Hmm, it's saying your card was declined."
+ },
+ "s06-27": {
+  "hash": "03e7d07d5570c657",
+  "text": "That's weird. Could you try running it again?"
+ },
+ "s06-27-a1": {
+  "hash": "b67ac369886d5e41",
+  "text": "That's weird. Can you try it one more time?"
+ },
+ "s06-28": {
+  "hash": "fb225a4a94ce4d18",
+  "text": "Same thing, sorry. Do you have another card you want to try?"
+ },
+ "s06-29": {
+  "hash": "36adbd9f19f89633",
+  "text": "Here, try this one instead. Sorry about that."
+ },
+ "s06-30": {
+  "hash": "9bb72980ae6e3ced",
+  "text": "Also, my phone's about to die. Is there an outlet I could use?"
+ },
+ "s06-30-a1": {
+  "hash": "33b0227f79f2089f",
+  "text": "Is there anywhere I can charge my phone? It's almost dead."
+ },
+ "s07-01": {
+  "hash": "5da12a5e1ff2df4c",
+  "text": "Morning! How's it going?"
+ },
+ "s07-02": {
+  "hash": "cadf20dad6b661a3",
+  "text": "Pretty good, thanks. How about you?"
+ },
+ "s07-02-a1": {
+  "hash": "18e91e5b4654b676",
+  "text": "Good, you?"
+ },
+ "s07-03": {
+  "hash": "e0881114e1a29b70",
+  "text": "Hey, look who's back! How have you been?"
+ },
+ "s07-03-a1": {
+  "hash": "08d3382b2c9c85d4",
+  "text": "Hey, you're back! What have you been up to?"
+ },
+ "s07-04": {
+  "hash": "5657831dd7725092",
+  "text": "Good! I just got back from two weeks off. Did I miss anything?"
+ },
+ "s07-05": {
+  "hash": "f74f3943a99950b4",
+  "text": "Not really. Same old, same old."
+ },
+ "s07-05-a1": {
+  "hash": "09b75adc54d4b18c",
+  "text": "Nope, you didn't miss much."
+ },
+ "s07-06": {
+  "hash": "9352cc49a3d708ec",
+  "text": "Can you believe this heat?"
+ },
+ "s07-07": {
+  "hash": "ded2597fe2eae0d0",
+  "text": "I know! It's way hotter than I expected."
+ },
+ "s07-08": {
+  "hash": "49f1cc39808cd2b3",
+  "text": "Is it always this humid here in the summer?"
+ },
+ "s07-09": {
+  "hash": "6ca589698196104b",
+  "text": "Pretty much. But it's supposed to be in the seventies next week."
+ },
+ "s07-10": {
+  "hash": "fb3f64d244d9b070",
+  "text": "Oh, thank goodness. I can't wait."
+ },
+ "s07-11": {
+  "hash": "4df98b2632921e06",
+  "text": "Hey! How was your weekend?"
+ },
+ "s07-12": {
+  "hash": "67a1876ec019ee79",
+  "text": "It was nice and relaxing. I mostly just slept in and took it easy."
+ },
+ "s07-13": {
+  "hash": "9bbe86cf36dc39ea",
+  "text": "What about you? Do anything fun?"
+ },
+ "s07-13-a1": {
+  "hash": "d1006f087919bab7",
+  "text": "How about you? How was yours?"
+ },
+ "s07-14": {
+  "hash": "0023418c2a6bac4a",
+  "text": "We took the kids to the beach. They had a blast."
+ },
+ "s07-15": {
+  "hash": "ec279c01030129c7",
+  "text": "That sounds like fun! Perfect beach weather, too."
+ },
+ "s07-16": {
+  "hash": "ecc0ddcb45f27e89",
+  "text": "I love your jacket! Where'd you get it?"
+ },
+ "s07-16-a1": {
+  "hash": "9b5707f142cb3e64",
+  "text": "That's a great jacket. Is it new?"
+ },
+ "s07-17": {
+  "hash": "bd34f91f7274db87",
+  "text": "Thanks! Believe it or not, I got it at a thrift store."
+ },
+ "s07-18": {
+  "hash": "e4ca59b8aafb29c8",
+  "text": "No way! It looks brand new."
+ },
+ "s07-19": {
+  "hash": "a884aeb9706a1048",
+  "text": "Aw, thanks. Hey, did you get a haircut? It looks great!"
+ },
+ "s07-20": {
+  "hash": "196aae2a317a3609",
+  "text": "Oh, thanks! Yeah, I just got it cut yesterday."
+ },
+ "s07-20-a1": {
+  "hash": "b8684059f242b3d5",
+  "text": "Aw, thank you! I wasn't sure about it at first."
+ },
+ "s07-21": {
+  "hash": "ee5e6d82bdc2eb88",
+  "text": "Wow, this line is crazy."
+ },
+ "s07-21-a1": {
+  "hash": "d2f3f802e76fbd01",
+  "text": "Wow, it's packed in here."
+ },
+ "s07-22": {
+  "hash": "347636929d7cebdc",
+  "text": "Tell me about it. It's like this every morning."
+ },
+ "s07-23": {
+  "hash": "71ba9869428b975d",
+  "text": "Is it worth the wait? I've never been here before."
+ },
+ "s07-24": {
+  "hash": "707b00a609cefcbc",
+  "text": "Oh, totally. You have to try the cold brew."
+ },
+ "s07-25": {
+  "hash": "1001c4be316b8178",
+  "text": "Good to know, thanks! I'll give it a try."
+ },
+ "s07-26": {
+  "hash": "5afcf64773bcc33e",
+  "text": "Anyway, I should probably let you go."
+ },
+ "s07-27": {
+  "hash": "175b45eec1a1eeee",
+  "text": "Yeah, I've gotta run too. It was so good to see you!"
+ },
+ "s07-28": {
+  "hash": "130190919ff7b6e4",
+  "text": "You too! It was really nice catching up."
+ },
+ "s07-29": {
+  "hash": "c8ece5d0e38faf7f",
+  "text": "Say hi to your family for me."
+ },
+ "s07-29-a1": {
+  "hash": "78fec99ecf7d6d03",
+  "text": "Tell Mike I said hi."
+ },
+ "s07-30": {
+  "hash": "e0e7eecfc59842fa",
+  "text": "Have a good one!"
+ },
+ "s07-30-a1": {
+  "hash": "8eca6abe44e0959d",
+  "text": "Take care! See you around."
+ },
+ "s08-01": {
+  "hash": "3aba89ed46523e96",
+  "text": "Hi, I don't think we've met. I'm Michael."
+ },
+ "s08-02": {
+  "hash": "46cef8121a1accee",
+  "text": "Nice to meet you, Michael. I'm Xiaolin, but you can just call me Lin."
+ },
+ "s08-02-a1": {
+  "hash": "665382026b2b7055",
+  "text": "Nice to meet you. I'm Xiaolin, but most people just call me Lin."
+ },
+ "s08-03": {
+  "hash": "fda2dc40cd73cc6a",
+  "text": "Should I call you Mike or Michael?"
+ },
+ "s08-03-a1": {
+  "hash": "3c04f80b64c0273e",
+  "text": "Do you go by Mike or Michael?"
+ },
+ "s08-04": {
+  "hash": "a452e5ab69389178",
+  "text": "Mike's fine. So how do you know Jen?"
+ },
+ "s08-05": {
+  "hash": "f32b18712f1effaa",
+  "text": "We met in a yoga class a few weeks ago."
+ },
+ "s08-05-a1": {
+  "hash": "cbfc6ff164fc13ca",
+  "text": "We take the same yoga class."
+ },
+ "s08-06": {
+  "hash": "47997aab459bd9d9",
+  "text": "Where are you from originally?"
+ },
+ "s08-07": {
+  "hash": "93e5dbcc94ca9bd0",
+  "text": "I'm from a city in China called Hangzhou."
+ },
+ "s08-07-a1": {
+  "hash": "fd90903cd0ae8996",
+  "text": "I'm from Hangzhou. It's in eastern China."
+ },
+ "s08-08": {
+  "hash": "ae81a0d6cfae5bf7",
+  "text": "Hangzhou? Sorry, I've never heard of it. Is that near Beijing?"
+ },
+ "s08-09": {
+  "hash": "e6a6fcf48e6a637f",
+  "text": "No, it's actually pretty close to Shanghai, about an hour by high-speed train."
+ },
+ "s08-09-a1": {
+  "hash": "ca14567b6037237b",
+  "text": "No, it's about an hour from Shanghai on the bullet train."
+ },
+ "s08-10": {
+  "hash": "e2133b4bd8fc88f3",
+  "text": "It's known for West Lake and green tea."
+ },
+ "s08-11": {
+  "hash": "a4522ac6dccadaf8",
+  "text": "So what do you do?"
+ },
+ "s08-12": {
+  "hash": "7f7fcdc49c933977",
+  "text": "I work in marketing for a tech company."
+ },
+ "s08-12-a1": {
+  "hash": "1f8d9c3ecb806bdb",
+  "text": "I'm in marketing. I work for a tech company."
+ },
+ "s08-13": {
+  "hash": "d43214d89c1ee68c",
+  "text": "Oh, cool. What kind of stuff do you do?"
+ },
+ "s08-14": {
+  "hash": "b5df3860719cd216",
+  "text": "Basically, I figure out how to get more people to use our app."
+ },
+ "s08-14-a1": {
+  "hash": "d0ace48ca72773aa",
+  "text": "Basically, my job is to get more people using our app."
+ },
+ "s08-15": {
+  "hash": "edb4603a82189586",
+  "text": "My company sent me over here for a year to help out at our New York office."
+ },
+ "s08-16": {
+  "hash": "dd30573206a5262e",
+  "text": "Your English is really good! How long have you been in the States?"
+ },
+ "s08-17": {
+  "hash": "0d3ba743bf27562b",
+  "text": "Thanks! It's not perfect, but I'm working on it."
+ },
+ "s08-18": {
+  "hash": "143703ea59388505",
+  "text": "I've only been here about three months, so I'm still getting used to things."
+ },
+ "s08-18-a1": {
+  "hash": "a95d3b69058477af",
+  "text": "I just got here three months ago, so everything's still pretty new."
+ },
+ "s08-19": {
+  "hash": "ef6b5982abefc5de",
+  "text": "Only three months? When I moved to Spain after college, I couldn't even order a coffee for, like, six months."
+ },
+ "s08-20": {
+  "hash": "106db990db6cbb8f",
+  "text": "Sorry, could you slow down a little? I missed the part about Spain."
+ },
+ "s08-20-a1": {
+  "hash": "de6270116fa51418",
+  "text": "Sorry, you lost me there. Could you say that a little slower?"
+ },
+ "s08-21": {
+  "hash": "ee5922281b149980",
+  "text": "Are you going home for the holidays?"
+ },
+ "s08-22": {
+  "hash": "7d9097fef990148f",
+  "text": "Not for Christmas, but I'm flying back for Chinese New Year."
+ },
+ "s08-23": {
+  "hash": "7b40da0ab0fb53fb",
+  "text": "Oh, fun! Is that a big deal in China?"
+ },
+ "s08-24": {
+  "hash": "a57be2f7d06b9810",
+  "text": "It's huge. It's kind of like Thanksgiving and Christmas rolled into one."
+ },
+ "s08-25": {
+  "hash": "3031d65937154cec",
+  "text": "I'm an only child, so my parents really want me home for it."
+ },
+ "s08-26": {
+  "hash": "40f4cfb42d93cc53",
+  "text": "So what do you like to do for fun?"
+ },
+ "s08-26-a1": {
+  "hash": "2d3fdd804d5a8861",
+  "text": "What do you do in your free time?"
+ },
+ "s08-27": {
+  "hash": "ef4c36b084b6f2cb",
+  "text": "Mostly hiking. There are some amazing trails upstate."
+ },
+ "s08-28": {
+  "hash": "1cd3e45a4e1b6a5e",
+  "text": "Oh, I love hiking too! Could you send me some of your favorite trails?"
+ },
+ "s08-29": {
+  "hash": "7cb078feb9c721b2",
+  "text": "We should keep in touch. Are you on Instagram?"
+ },
+ "s08-29-a1": {
+  "hash": "2e13ebbbab3aeb7f",
+  "text": "Let's stay in touch. Do you have WhatsApp?"
+ },
+ "s08-30": {
+  "hash": "d4d2bdc80472ac7c",
+  "text": "What's your handle? I'll follow you."
+ },
+ "s08-30-a1": {
+  "hash": "36abcdc6af145049",
+  "text": "What's your Instagram? I'll follow you."
+ },
+ "s09-01": {
+  "hash": "bbbc001001487be6",
+  "text": "Hey, do you want to grab lunch sometime this week?"
+ },
+ "s09-01-a1": {
+  "hash": "b6ab147dbd02db32",
+  "text": "Want to get lunch sometime this week?"
+ },
+ "s09-02": {
+  "hash": "d3f8ad0e1f80acc7",
+  "text": "Oh, for sure! What did you have in mind?"
+ },
+ "s09-03": {
+  "hash": "861f40877b117673",
+  "text": "There's a new ramen place near the office that I've been wanting to try."
+ },
+ "s09-03-a1": {
+  "hash": "18eb0d9e4f20e640",
+  "text": "I've been meaning to check out that new ramen place near the office."
+ },
+ "s09-04": {
+  "hash": "13d462f785a51a4d",
+  "text": "Oh, I've heard good things about that place. I'm in."
+ },
+ "s09-05": {
+  "hash": "ecf7965f645cf30d",
+  "text": "Cool. I'll text you later and we can figure out a day."
+ },
+ "s09-06": {
+  "hash": "25f0c1761fcc6b55",
+  "text": "Does Saturday afternoon work for you?"
+ },
+ "s09-06-a1": {
+  "hash": "5377faa9c44fcd76",
+  "text": "Are you free Saturday afternoon?"
+ },
+ "s09-07": {
+  "hash": "ea13fb8ef9a1b43a",
+  "text": "Saturday works! What time were you thinking?"
+ },
+ "s09-08": {
+  "hash": "4b44506f8b1c2ee6",
+  "text": "How about two-ish? I know a nice little coffee shop on Main Street."
+ },
+ "s09-08-a1": {
+  "hash": "7a8bd2124f87ca39",
+  "text": "Maybe around two? There's a cute little coffee shop on Main Street."
+ },
+ "s09-09": {
+  "hash": "274f6f93bd6bfeb9",
+  "text": "Sounds good! Do you need a ride, or should we just meet there?"
+ },
+ "s09-10": {
+  "hash": "096d36f57cacedb6",
+  "text": "That's okay, I'll just meet you there. Let me text you the address."
+ },
+ "s09-10-a1": {
+  "hash": "b492da92a2537a51",
+  "text": "No, that's okay. I'll see you there!"
+ },
+ "s09-11": {
+  "hash": "fe837adc4f2b0fd9",
+  "text": "We're having a few people over for a barbecue on Sunday. You should come!"
+ },
+ "s09-12": {
+  "hash": "41abb0382e5c5394",
+  "text": "I'd love to! Can I bring anything?"
+ },
+ "s09-13": {
+  "hash": "d8a2f0e4502fd82c",
+  "text": "A few of us are going to a baseball game Friday night. Want to come?"
+ },
+ "s09-14": {
+  "hash": "d307803850546267",
+  "text": "Oh, I wish I could, but I can't make it Friday."
+ },
+ "s09-14-a1": {
+  "hash": "74a205a841f1355f",
+  "text": "Ah, I'd love to, but I already have plans that night."
+ },
+ "s09-15": {
+  "hash": "b5535e4f1274d4f3",
+  "text": "Can I take a rain check? I'd really like to come next time."
+ },
+ "s09-15-a1": {
+  "hash": "cfdd55cf754c0c0f",
+  "text": "Maybe another time? I'd really like to come."
+ },
+ "s09-16": {
+  "hash": "3b9b9c6d23e34a08",
+  "text": "Hey, I'm so sorry, but something came up at work."
+ },
+ "s09-17": {
+  "hash": "09c06df73514a465",
+  "text": "Could we push dinner to next week instead?"
+ },
+ "s09-17-a1": {
+  "hash": "4b601aa7c9ebcf91",
+  "text": "Any chance we could do next week instead?"
+ },
+ "s09-18": {
+  "hash": "60e711820ff58b28",
+  "text": "Oh, no worries! Things come up. How's Tuesday looking for you?"
+ },
+ "s09-19": {
+  "hash": "e606ffcc6bb4d681",
+  "text": "Tuesday's perfect. Same time, same place?"
+ },
+ "s09-20": {
+  "hash": "29b1fb99d6597285",
+  "text": "Thanks for being so understanding."
+ },
+ "s09-21": {
+  "hash": "c01d762fd807e286",
+  "text": "Hey, I'm running about ten minutes late. Sorry!"
+ },
+ "s09-21-a1": {
+  "hash": "182f49cf2d6bd226",
+  "text": "Sorry, I'll be there in about ten minutes."
+ },
+ "s09-22": {
+  "hash": "b7dd8fdd46c82edf",
+  "text": "No rush! I just got here myself. I'll grab us a table."
+ },
+ "s09-23": {
+  "hash": "d9793daeae6cf281",
+  "text": "I'm here. Where are you sitting?"
+ },
+ "s09-23-a1": {
+  "hash": "9a7e7db30ba49ff9",
+  "text": "Okay, I'm here! Which table are you at?"
+ },
+ "s09-24": {
+  "hash": "840d11ba6eeea5b7",
+  "text": "I'm all the way in the back, on the left."
+ },
+ "s09-25": {
+  "hash": "d298e874a7c2eba8",
+  "text": "Sorry to keep you waiting. Traffic was crazy."
+ },
+ "s09-26": {
+  "hash": "99428fa6b6b76c62",
+  "text": "Are we still on for Saturday? Who else is coming?"
+ },
+ "s09-26-a1": {
+  "hash": "7cedbfa8dae6346a",
+  "text": "Still on for Saturday? Who's coming?"
+ },
+ "s09-27": {
+  "hash": "63f49b627aca4f1d",
+  "text": "Yep! Mike, Sarah, and Dave are coming, so that's five of us."
+ },
+ "s09-28": {
+  "hash": "1320d7e80d8b706f",
+  "text": "Great. I'll make a reservation for five, then."
+ },
+ "s09-28-a1": {
+  "hash": "1f039f40de3bcee6",
+  "text": "Nice. I'll book a table for five."
+ },
+ "s09-29": {
+  "hash": "6b3bfbede893421e",
+  "text": "Can we do seven-thirty? Dave doesn't get off work till seven."
+ },
+ "s09-30": {
+  "hash": "000e221fbcf96675",
+  "text": "Seven-thirty it is. I'll text everyone once it's booked."
+ },
+ "s09-30-a1": {
+  "hash": "610f51de46fd7f4d",
+  "text": "Okay, seven-thirty works. I'll let everyone know once it's booked."
+ },
+ "s10-01": {
+  "hash": "ee9be5ffbbe66de7",
+  "text": "So what did you think of the movie?"
+ },
+ "s10-02": {
+  "hash": "d6e84c6123115567",
+  "text": "Honestly, I feel like it was a little too long."
+ },
+ "s10-02-a1": {
+  "hash": "e66a6710a58f9065",
+  "text": "To be honest, it felt a little long to me."
+ },
+ "s10-03": {
+  "hash": "f90853cc18d44ad9",
+  "text": "Really? I loved it. The ending totally got me."
+ },
+ "s10-04": {
+  "hash": "8b0d004583ac07eb",
+  "text": "The ending was great, but the first half kind of dragged."
+ },
+ "s10-04-a1": {
+  "hash": "09250c113825f214",
+  "text": "I liked the ending, but the first half was kind of slow."
+ },
+ "s10-05": {
+  "hash": "d4d823c7f94d8d33",
+  "text": "I guess superhero movies just aren't really my thing."
+ },
+ "s10-05-a1": {
+  "hash": "18ed5c9381d7ffb1",
+  "text": "I guess superhero movies just aren't for me."
+ },
+ "s10-06": {
+  "hash": "7f0740f82d8f7089",
+  "text": "I don't know about you guys, but I think our daily meeting is kind of a waste of time."
+ },
+ "s10-07": {
+  "hash": "837ca103aede5874",
+  "text": "I see your point, but it's the only time we all actually catch up."
+ },
+ "s10-07-a1": {
+  "hash": "fe87329c929b1e2d",
+  "text": "I'm not so sure. It's kind of the only time we all talk."
+ },
+ "s10-08": {
+  "hash": "9b37986d9dbf55d6",
+  "text": "True, but it's supposed to be fifteen minutes, and it always runs over."
+ },
+ "s10-09": {
+  "hash": "948d54ae958a496e",
+  "text": "Totally. We always end up getting off track."
+ },
+ "s10-09-a1": {
+  "hash": "8f8a185e7c23d243",
+  "text": "That's true. We do get sidetracked a lot."
+ },
+ "s10-10": {
+  "hash": "20ebaf510d513519",
+  "text": "What if we kept it, but only did it twice a week?"
+ },
+ "s10-10-a1": {
+  "hash": "97e21a93dee5fdfc",
+  "text": "How about we just do it twice a week?"
+ },
+ "s10-11": {
+  "hash": "c260114286fffa8e",
+  "text": "You seem kind of out of it today. Everything okay?"
+ },
+ "s10-12": {
+  "hash": "5ca2c67e0f6a3733",
+  "text": "I'm just really stressed out. I have a big presentation on Friday."
+ },
+ "s10-12-a1": {
+  "hash": "02acd790b2d62527",
+  "text": "I'm under a lot of pressure. I've got a big presentation Friday."
+ },
+ "s10-13": {
+  "hash": "6bc8c56c88ad9586",
+  "text": "And to be honest, I've been feeling kind of homesick lately."
+ },
+ "s10-13-a1": {
+  "hash": "387ade000e884ed4",
+  "text": "Honestly, I really miss home these days."
+ },
+ "s10-14": {
+  "hash": "f41b68f235b2712e",
+  "text": "Aw, that's totally normal. Moving to a new country is a lot."
+ },
+ "s10-15": {
+  "hash": "10821031baadd56b",
+  "text": "On the bright side, my parents are visiting next month. I'm so excited!"
+ },
+ "s10-15-a1": {
+  "hash": "f7516aff42051ed4",
+  "text": "The good news is my parents are coming next month. I can't wait!"
+ },
+ "s10-16": {
+  "hash": "c4c9f972ca10ef9a",
+  "text": "Can I get you a glass of wine? We just opened a really nice bottle."
+ },
+ "s10-17": {
+  "hash": "474e4863cad55b7e",
+  "text": "I'll pass on the wine, thanks. I don't really drink."
+ },
+ "s10-17-a1": {
+  "hash": "287c33e8a1fad947",
+  "text": "No thanks, I'm not much of a drinker."
+ },
+ "s10-18": {
+  "hash": "3556876d1a27e2fe",
+  "text": "Here, have some more pasta. There's plenty!"
+ },
+ "s10-19": {
+  "hash": "1513ab270668d871",
+  "text": "I'm good, thanks. I'm stuffed."
+ },
+ "s10-19-a1": {
+  "hash": "1b7426feb8263c47",
+  "text": "Oh, I couldn't eat another bite. It was delicious, though."
+ },
+ "s10-20": {
+  "hash": "fee7593b3aca65c4",
+  "text": "That's so nice of you, but I'll be fine. I only live a few blocks away."
+ },
+ "s10-20-a1": {
+  "hash": "1f71c11ec67e32bd",
+  "text": "Aw, thanks, but it's just a short walk. I'll be fine."
+ },
+ "s10-21": {
+  "hash": "55640e6007f55ed2",
+  "text": "Hi, sorry to bother you. I live right downstairs."
+ },
+ "s10-22": {
+  "hash": "9077c7a73d9b5830",
+  "text": "I was wondering if you could keep the music down a little after ten."
+ },
+ "s10-22-a1": {
+  "hash": "b08bc794f8bd681b",
+  "text": "Would you mind turning the music down a bit at night?"
+ },
+ "s10-23": {
+  "hash": "986327696647da2c",
+  "text": "Oh no, I'm so sorry! I didn't realize it was that loud."
+ },
+ "s10-24": {
+  "hash": "d8bc2dcdc9d4c3d8",
+  "text": "No worries. I just have to be up early for work."
+ },
+ "s10-24-a1": {
+  "hash": "42a2a736e7ce340c",
+  "text": "It's okay. I just have an early morning tomorrow."
+ },
+ "s10-25": {
+  "hash": "1880480f9cb83f36",
+  "text": "Totally get it. We'll keep it down from now on."
+ },
+ "s10-26": {
+  "hash": "6859fe8ee1466f26",
+  "text": "Oops, my bad! Did I just step on your foot?"
+ },
+ "s10-27": {
+  "hash": "363fb3427fbd32c2",
+  "text": "I'm so sorry this took all day. I thought it'd be a lot quicker."
+ },
+ "s10-28": {
+  "hash": "7bfa11e650628170",
+  "text": "Are you kidding? That's what friends are for."
+ },
+ "s10-29": {
+  "hash": "3a08a92684394fe6",
+  "text": "Seriously, thank you. I really appreciate it."
+ },
+ "s10-30": {
+  "hash": "d15b7f761c3248b2",
+  "text": "You're a lifesaver. Dinner's on me tonight."
+ },
+ "s10-30-a1": {
+  "hash": "c7c07235f6dab639",
+  "text": "I owe you one. Let me buy you dinner tonight."
  }
 }
