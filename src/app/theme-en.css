@@ -1,0 +1,68 @@
+/* 英语课的外观：纽约地铁风格。打包英语课时由 tools/build.mjs 接在 styles.css 后面。
+   站牌的黑底白字和细白线、Helvetica 字体、黄色的线路圆标当播放按钮，场景前面是地铁线路的彩色圆标。
+   颜色的含义和日语课一样：错处用 --err，改正和进度用 --accent-text。线路圆标的颜色只是装饰。 */
+
+:root {
+  --font-ja: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-ui: 'Helvetica Neue', Helvetica, Arial, 'PingFang SC', 'HarmonyOS Sans SC', 'MiSans', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', sans-serif;
+  --bullet: #FCCC0A;   /* 播放按钮：黄色线路圆标 */
+  --sign: #0A0A0A;     /* 站牌底色 */
+  --bg: #000000; --surface: #141414; --raised: #222222; --dim: #2B2B2B; --line: #5E5E5E;
+  --text: #F5F5F5; --text2: #A5A5A5; --text3: #D0D0D0;
+  --accent: #F5F5F5; --accent-ink: #000000; --accent-text: #5B9BFF; --err: #FF6B5E;
+}
+:root[data-nh-theme="light"] {
+  --bg: #F2F2F0; --surface: #FFFFFF; --raised: #E6E6E3; --dim: #DADAD6; --line: #8C8C88;
+  --text: #111111; --text2: #555555; --text3: #333333;
+  --accent: #111111; --accent-ink: #FFFFFF; --accent-text: #0039A6; --err: #D52B1E;
+}
+
+/* 英语没有注音，行距收紧一些 */
+.ja-hero { font-weight: 700; letter-spacing: -0.01em; line-height: 1.45; overflow-wrap: break-word; }
+.ja-mid, .ja-small { line-height: 1.55; overflow-wrap: break-word; }
+.h1.ja { line-height: 1.4; }
+.answer-input { font-size: 18px; }
+
+/* 方方正正的站牌按钮和卡片 */
+.btn-primary, .btn-outline, .choice, .chip, .seg-btn, .text-input, .step { border-radius: 6px; }
+.card, .panel, .scene-row, .vocab-row, .tile, .row-link, .self, .alt, .word-pop, .answer-input { border-radius: 8px; }
+.btn-primary { font-weight: 700; letter-spacing: 0.01em; }
+.play { background: var(--bullet); color: #000; }
+
+/* 句子放在黑色站牌上，顶上一道细白线。白天晚上都是黑底 */
+.sentence-panel, .hero {
+  background: var(--sign) linear-gradient(#fff, #fff) no-repeat 0 10px / 100% 1.5px;
+  color: #fff; border-radius: 4px; padding: 26px 20px 20px; outline: 1px solid #2A2A2A;
+}
+.sentence-panel .label, .hero .label, .sentence-panel .btn-quiet, .hero .btn-quiet { color: #BDBDBD; }
+.sentence-panel .word, .hero .word { border-bottom-color: rgba(255, 255, 255, 0.5); }
+.sentence-panel .word.on, .hero .word.on, .sentence-panel .fix, .hero .fix { color: var(--bullet); border-bottom-color: var(--bullet); }
+.sentence-panel :focus-visible, .hero :focus-visible { outline-color: var(--bullet); }
+
+/* “别这么说”：红色圆标打叉 */
+.bad-mark {
+  display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; margin-right: 8px; vertical-align: 2px;
+  border-radius: 50%; background: var(--err); color: #fff; font-family: var(--font-ui); font-size: 11px; font-weight: 700;
+}
+.bad-text { color: var(--text); }
+
+/* 场景前面是地铁线路圆标；标题和进度上下两行，给圆标留出位置 */
+.scene-top { flex-direction: column; align-items: flex-start; gap: 2px; }
+.scene-row::before {
+  flex: none; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px;
+  border-radius: 50%; background: var(--line); color: #fff; font-family: var(--font-ja); font-size: 14px; font-weight: 700;
+}
+.scene-row:has(.scene-main[href="#scene-s01"])::before { content: '1'; background: #EE352E; }
+.scene-row:has(.scene-main[href="#scene-s02"])::before { content: '2'; background: #00933C; }
+.scene-row:has(.scene-main[href="#scene-s03"])::before { content: '3'; background: #0039A6; }
+.scene-row:has(.scene-main[href="#scene-s04"])::before { content: '4'; background: #FF6319; }
+.scene-row:has(.scene-main[href="#scene-s05"])::before { content: '5'; background: #6CBE45; }
+.scene-row:has(.scene-main[href="#scene-s06"])::before { content: '6'; background: #996633; }
+.scene-row:has(.scene-main[href="#scene-s07"])::before { content: '7'; background: #B933AD; }
+.scene-row:has(.scene-main[href="#scene-s08"])::before { content: '8'; background: #FCCC0A; color: #000; }
+.scene-row:has(.scene-main[href="#scene-s09"])::before { content: '9'; background: #808183; }
+.scene-row:has(.scene-main[href="#scene-s10"])::before { content: '10'; background: #00ADD0; font-size: 12px; }
+
+.type-tag { border-radius: 4px; background: var(--text); color: var(--bg); border-color: var(--text); }
+.type-tag.hear { background: transparent; color: var(--text3); border-color: var(--line); }
+.tab.on { color: var(--text); }

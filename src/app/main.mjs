@@ -1,5 +1,6 @@
 // 入口：页面切换、主题、启动时连接服务器。
 import { h, icon } from './dom.mjs';
+import { course } from './course.mjs';
 import { getState, subscribe, setRemote, pull, pushNow, importJson, exportJson, update, sync } from './store.mjs';
 import { getSession } from './session.mjs';
 import { setGrader } from './grade.mjs';
@@ -85,7 +86,7 @@ function applyTheme() {
   if (document.documentElement.dataset.nhTheme === theme) return;
   document.documentElement.dataset.nhTheme = theme;
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute('content', theme === 'light' ? '#EFECE4' : '#15171C');
+  if (meta) meta.setAttribute('content', course.themeColor[theme]);
 }
 
 function render() {

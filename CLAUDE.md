@@ -36,5 +36,7 @@
 - 两门课的差别集中在 `src/shared/course.mjs`：界面文字、判题比对、批改提示词、错误类别、朗读文字、是否有注音和跟读录音。页面里不要再直接写“日语”或 `lang: 'ja'`，用 `course` 和 `LANG`（`src/app/course.mjs`）。
 - 句子在程序内部统一用 `ja` 字段存“要学的那句外语”。英语句子文件里写的是 `en`，`tools/build.mjs` 打包时换成 `ja`。
 - 英语课命令：`npm run validate:en`、`npm run build:en`、`node tools/tts.mjs --course en`、`python3 tools/audio-check.py --course en`、`npm run deploy:en`（`wrangler.toml` 的 `[env.en]`，Worker 名 english，KV 单独一个）。
+- 英语课的外观是纽约地铁风格，写在 `src/app/theme-en.css`，打包时接在 `styles.css` 后面：Helvetica 字体，句子放在黑底白字的站牌上，播放按钮是黄色圆标，场景前面是线路圆标（这些颜色只是装饰，错处和改正仍然只用 `--err`、`--accent-text`）。日语课不受影响。
+- 外观默认跟随系统（设置里的 `look`：auto、light、dark），由 `main.mjs` 的 `applyTheme()` 决定，浏览器顶栏颜色取 `course.themeColor`。
 - 英语句子规范在 `content-en/SPEC.md`。英语课特有：“别这么说”（`chinglish`）、发音提示（`sound`）、跟读录音（`src/app/shadow.mjs`，录音不上传不保存）。
 - 改了共用的页面代码，两门课都要构建一遍看看。日语课的测试（`npm run test:e2e`）必须一直通过。

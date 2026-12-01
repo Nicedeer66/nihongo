@@ -70,15 +70,8 @@ if (hasFonts) {
 const ARTIFACT_HEAD = '<meta name="claude:viewport-fit-sides" content="cover">\n' +
   '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap">\n';
 
-// 英语课没有注音，用设备自带的西文字体，行距也收紧一些
-const EN_CSS = `
-:root { --font-ja: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
-.ja-hero { line-height: 1.45; overflow-wrap: break-word; }
-.ja-mid, .ja-small { line-height: 1.55; overflow-wrap: break-word; }
-.h1.ja { line-height: 1.4; }
-.answer-input { font-size: 18px; }
-`;
-const baseCss = read('src/app/styles.css') + (EN ? EN_CSS : '');
+// 英语课有自己的外观（纽约地铁风格），接在共用样式后面
+const baseCss = read('src/app/styles.css') + (EN ? read('src/app/theme-en.css') : '');
 
 async function bundle(mode) {
   const result = await build({
@@ -102,7 +95,7 @@ const fragment = (js, css, head = '') =>
 const fullPage = js =>
   '<!doctype html>\n<html lang="zh-CN">\n<head>\n<meta charset="utf-8">\n' +
   '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n' +
-  '<meta name="theme-color" content="#15171C">\n' +
+  `<meta name="theme-color" content="${course.themeColor.dark}">\n` +
   '</head>\n<body>\n' + fragment(js, fontCss + baseCss) + '</body>\n</html>\n';
 
 mkdirSync(join(root, OUT), { recursive: true });

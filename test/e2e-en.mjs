@@ -60,6 +60,14 @@ console.log('英语课（本地版）');
     await page.goto(pathToFileURL(join(dist, 'static.html')).href);
     await page.waitForSelector('text=今天的练习');
     assert.equal(await page.title(), '英语回翻');
+    // 外观：纽约地铁风格，场景前面有线路圆标，跟随系统切换浅色深色
+    assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('.scene-row'), '::before').content), '"1"');
+    await page.emulateMedia({ colorScheme: 'light' });
+    await page.waitForSelector('html[data-nh-theme="light"]');
+    assert.equal(await page.locator('meta[name="theme-color"]').getAttribute('content'), '#F2F2F0');
+    await page.emulateMedia({ colorScheme: 'dark' });
+    await page.waitForSelector('html[data-nh-theme="dark"]');
+    assert.equal(await page.locator('meta[name="theme-color"]').getAttribute('content'), '#000000');
     await page.click('.task-card >> text=开始');
     await page.waitForSelector('.stepper');
 
@@ -72,6 +80,7 @@ console.log('英语课（本地版）');
       await page.waitForSelector('.stepper');
       if (await page.locator('.footer >> text=显示原文').count()) await page.click('.footer >> text=显示原文');
       const hero = page.locator('.ja-hero');
+      assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('.sentence-panel')).backgroundColor), 'rgb(10, 10, 10)', '句子在黑色站牌上');
       assert.equal(await hero.getAttribute('lang'), 'en');
       assert.equal(await hero.locator('ruby, wbr').count(), 0, '英语句子没有注音和强制断行');
       assert.equal((await hero.innerText()).replace(/\s+/g, ' ').trim(), s.ja);

@@ -16,6 +16,7 @@ const JA = {
   inputHint: '汉字写不出来可以用假名',
   flagHint: '练习时觉得哪句日语、读音或解释不对',
   storageKey: 'nihongo.state.v1',
+  themeColor: { light: '#EFECE4', dark: '#15171C' },   // 手机浏览器顶栏的颜色，和页面底色一致
   fileName: 'nihongo',
   voiceLang: /^ja([-_]|$)/i,
   voiceNames: /kyoko|o-ren|nanami|haruka|google/i,
@@ -40,6 +41,7 @@ const EN = {
   inputHint: '大小写和标点不用管，缩写写不写都行',
   flagHint: '练习时觉得哪句英语不地道、翻译或解释不对',
   storageKey: 'english.state.v1',
+  themeColor: { light: '#F2F2F0', dark: '#000000' },
   fileName: 'english',
   voiceLang: /^en[-_]us/i,
   voiceNames: /samantha|ava|allison|google us|jenny|aria/i,
