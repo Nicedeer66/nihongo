@@ -240,7 +240,16 @@ async function staticFlow(browser) {
   const exported = JSON.parse(readFileSync(await download.path(), 'utf8'));
   assert.equal(Object.keys(exported.state.cards).length, Object.keys((await state(page)).cards).length);
   await page.click('.seg-btn >> text=深色');
-  step('进度、生词本、语法本、设置、浅色外观、导出');
+  await page.waitForSelector('html[data-nh-theme="dark"]');
+  // 跟随系统：系统切换浅色和深色时页面跟着变，不用刷新
+  await page.click('.seg-btn >> text=跟随系统');
+  await page.emulateMedia({ colorScheme: 'light' });
+  await page.waitForSelector('html[data-nh-theme="light"]');
+  assert.equal(await page.locator('meta[name="theme-color"]').getAttribute('content'), '#EFECE4');
+  await page.emulateMedia({ colorScheme: 'dark' });
+  await page.waitForSelector('html[data-nh-theme="dark"]');
+  assert.equal((await state(page)).settings.look, 'auto');
+  step('进度、生词本、语法本、设置、浅色外观、跟随系统、导出');
 
   // 太简单，跳过：这句不再复习，本次练习里它后面的回翻也去掉；可以撤销，也可以在“跳过的句子”里恢复
   await page.goto(pathToFileURL(join(dist, 'static.html')).href + '#library');

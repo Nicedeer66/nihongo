@@ -11,7 +11,7 @@ export function emptyState() {
     events: [],    // 每次作答的记录 { t, sid, verdict, types }，用来统计弱项
     vocab: {},     // 生词本：词 → { ja, zh, sid, t, u, del }
     flags: {},     // 标记有问题的句子：句子编号 → { t, u, del }
-    settings: { newPerDay: 5, reviewCap: 20, theme: 'dark', rate: 1, u: 0 },
+    settings: { newPerDay: 5, reviewCap: 20, look: 'auto', rate: 1, u: 0 },
     u: 0,
   };
 }
@@ -91,7 +91,11 @@ export function sanitizeState(raw) {
     const s = raw.settings;
     if ([5, 10, 15].includes(s.newPerDay)) out.settings.newPerDay = s.newPerDay;
     if (Number.isFinite(s.reviewCap)) out.settings.reviewCap = Math.max(5, Math.min(100, Math.floor(s.reviewCap)));
-    if (['dark', 'light'].includes(s.theme)) out.settings.theme = s.theme;
+    // 外观：auto 跟随系统（默认），dark 深色，light 浅色。
+    // 以前的版本存的是 theme，只有 dark 和 light，而且 dark 是默认值，分不出是不是自己选的，
+    // 所以旧记录里只保留“浅色”，其余一律改成跟随系统。
+    if (['auto', 'dark', 'light'].includes(s.look)) out.settings.look = s.look;
+    else if (s.theme === 'light') out.settings.look = 'light';
     if (Number.isFinite(s.rate)) out.settings.rate = Math.max(0.5, Math.min(1.2, s.rate));
     if (typeof s.focus === 'string' && /^s\d{2}$/.test(s.focus)) out.settings.focus = s.focus;
     if (Number.isFinite(s.u)) out.settings.u = s.u;

@@ -24,16 +24,17 @@ html { -webkit-text-size-adjust: 100%; }
   color-scheme: dark;
 }
 
-/* 外观由网站自己的设置决定（默认深色），不跟随系统 */
+/* 浅色。用哪种由 main.mjs 的 applyTheme() 决定：默认跟随系统，也可以在设置里固定成浅色或深色 */
 :root[data-nh-theme="light"] {
-  --bg: #F5F4F0;
-  --surface: #FFFFFF;
-  --raised: #ECEAE3;
-  --dim: #DFDDD5;
-  --line: #A9A69C;
+  /* 底色是偏暖的米色，卡片近白，两者拉开一点，白天强光下也分得清 */
+  --bg: #EFECE4;
+  --surface: #FFFDF8;
+  --raised: #E5E1D6;
+  --dim: #DCD8CC;
+  --line: #9C978B;
   --text: #1B1D22;
-  --text2: #5B5F68;
-  --text3: #3F434B;
+  --text2: #555962;
+  --text3: #3A3E46;
   --accent-text: #7A5A00;
   --err: #B5391F;
   color-scheme: light;

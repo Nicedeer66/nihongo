@@ -154,7 +154,13 @@ test('记录整理：坏数据被丢掉，不会让程序出错', () => {
   assert.equal(s.events.length, 1);
   assert.deepEqual(Object.keys(s.vocab), ['払えます']);
   assert.equal(s.settings.newPerDay, 5);
-  assert.equal(s.settings.theme, 'dark');
+  assert.equal(s.settings.look, 'auto');
+  assert.equal(s.settings.theme, undefined);
+  // 外观：旧记录里的“浅色”保留，“深色”（以前的默认值）改成跟随系统
+  assert.equal(sanitizeState({ settings: { theme: 'light' } }).settings.look, 'light');
+  assert.equal(sanitizeState({ settings: { theme: 'dark', u: 5 } }).settings.look, 'auto');
+  assert.equal(sanitizeState({ settings: { look: 'dark', theme: 'light' } }).settings.look, 'dark');
+  assert.equal(sanitizeState({ settings: { look: 'sepia' } }).settings.look, 'auto');
   assert.equal(s.settings.focus, 's06');
   assert.deepEqual(sanitizeState(null), emptyState());
 });

@@ -376,7 +376,7 @@ export function settingsView(ctx) {
       segmented('每天学几句新的', [[5, '5 句'], [10, '10 句'], [15, '15 句']], st.newPerDay, v => set('newPerDay', v)),
       segmented('每天最多复习', [[10, '10 句'], [20, '20 句'], [40, '40 句']], st.reviewCap, v => set('reviewCap', v)),
       segmented('朗读速度', [[0.85, '稍慢'], [1, '正常']], st.rate, v => set('rate', v)),
-      segmented('外观', [['dark', '深色'], ['light', '浅色']], st.theme, v => set('theme', v))),
+      segmented('外观', [['auto', '跟随系统'], ['light', '浅色'], ['dark', '深色']], st.look, v => set('look', v))),
     h('div', { class: 'card' },
       h('div', { class: 'card-title' }, '备份'),
       h('p', { class: 'sub' }, '学习记录可以导出成一个文件保存，也可以从文件导入。导入不会覆盖现有记录，每句话保留较新的那份。'),

@@ -76,11 +76,16 @@ const ctx = {
   },
 };
 
+// 外观设置成“跟随系统”时，看手机或电脑当前是浅色还是深色；系统切换时页面跟着变
+const systemLight = window.matchMedia ? window.matchMedia('(prefers-color-scheme: light)') : null;
+
 function applyTheme() {
-  const theme = getState().settings.theme === 'light' ? 'light' : 'dark';
+  const look = getState().settings.look;
+  const theme = look === 'light' || look === 'dark' ? look : systemLight && systemLight.matches ? 'light' : 'dark';
+  if (document.documentElement.dataset.nhTheme === theme) return;
   document.documentElement.dataset.nhTheme = theme;
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute('content', theme === 'light' ? '#F5F4F0' : '#15171C');
+  if (meta) meta.setAttribute('content', theme === 'light' ? '#EFECE4' : '#15171C');
 }
 
 function render() {
@@ -110,6 +115,14 @@ window.addEventListener('hashchange', () => {
   render();
   window.scrollTo(0, 0);
 });
+
+if (systemLight) {
+  try {
+    systemLight.addEventListener('change', applyTheme);
+  } catch {
+    systemLight.addListener(applyTheme); // 旧版 Safari
+  }
+}
 
 // 记录变了就重画。练习页自己管自己的画面，不在这里重画，免得打断正在做的题。
 subscribe(() => {
