@@ -103,7 +103,7 @@ class Session {
     update(state => {
       const before = state.cards[item.sid];
       const wasLearned = !!(before && before.learned);
-      state.cards[item.sid] = schedule(before, verdict, t, item.mode);
+      state.cards[item.sid] = schedule(before, verdict, t, item.mode, { retention: state.settings.retention });
       const day = state.days[t] || (state.days[t] = { n: 0, new: 0 });
       if (item.mode !== 'retry') {
         day.n += 1;

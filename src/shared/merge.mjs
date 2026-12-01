@@ -11,7 +11,7 @@ export function emptyState() {
     events: [],    // 每次作答的记录 { t, sid, verdict, types }，用来统计弱项
     vocab: {},     // 生词本：词 → { ja, zh, sid, t, u, del }
     flags: {},     // 标记有问题的句子：句子编号 → { t, u, del }
-    settings: { newPerDay: 5, reviewCap: 20, look: 'auto', rate: 1, u: 0 },
+    settings: { newPerDay: 5, reviewCap: 20, retention: 0.9, look: 'auto', rate: 1, u: 0 },
     u: 0,
   };
 }
@@ -29,13 +29,18 @@ export function sanitizeState(raw) {
       if (!/^s\d{2}-\d{2}$/.test(sid) || !isObj(c)) continue;
       const card = {
         learned: !!c.learned,
-        step: Number.isInteger(c.step) ? Math.max(-1, Math.min(20, c.step)) : -1,
         due: typeof c.due === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(c.due) ? c.due : '',
         lapses: Number.isFinite(c.lapses) ? Math.max(0, Math.floor(c.lapses)) : 0,
         seen: Number.isFinite(c.seen) ? Math.max(0, Math.floor(c.seen)) : 0,
         last: ['ok', 'meh', 'bad', 'skip'].includes(c.last) ? c.last : '',
         u: Number.isFinite(c.u) ? c.u : 0,
       };
+      // FSRS 的记忆状态（见 srs.mjs）
+      if (Number.isFinite(c.s) && c.s > 0) card.s = Math.min(36500, Math.max(0.01, c.s));
+      if (Number.isFinite(c.d)) card.d = Math.min(10, Math.max(1, c.d));
+      if (typeof c.lr === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(c.lr)) card.lr = c.lr;
+      // 旧版固定间隔表的位置，还没换算成 s、d 的记录要靠它
+      if (!card.s && Number.isInteger(c.step) && c.step >= 0) card.step = Math.min(20, c.step);
       if (c.want) card.want = true;
       if (c.easy) card.easy = true;
       out.cards[sid] = card;
@@ -96,6 +101,7 @@ export function sanitizeState(raw) {
     // 所以旧记录里只保留“浅色”，其余一律改成跟随系统。
     if (['auto', 'dark', 'light'].includes(s.look)) out.settings.look = s.look;
     else if (s.theme === 'light') out.settings.look = 'light';
+    if ([0.85, 0.9, 0.95].includes(s.retention)) out.settings.retention = s.retention;
     if (Number.isFinite(s.rate)) out.settings.rate = Math.max(0.5, Math.min(1.2, s.rate));
     if (typeof s.focus === 'string' && /^s\d{2}$/.test(s.focus)) out.settings.focus = s.focus;
     if (Number.isFinite(s.u)) out.settings.u = s.u;

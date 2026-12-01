@@ -31,6 +31,8 @@ for (const width of [360, 390]) {
       const out = [];
       const W = document.documentElement.clientWidth;
       if (document.documentElement.scrollWidth > W + 1) out.push(`页面宽 ${document.documentElement.scrollWidth} > ${W}`);
+      // 句子里不能有 <button>：iPhone 会把按钮当成一整块，词组换行时挤成一团
+      if (document.querySelector('.sentence-panel p button')) out.push('句子里有按钮元素');
       for (const el of document.querySelectorAll('.sentence-panel, .sentence-panel .play, .alt-item, .word-row, .note')) {
         const r = el.getBoundingClientRect();
         if (r.right > W + 1) out.push(`${el.className} 右边超出 ${Math.round(r.right - W)}px`);
@@ -53,6 +55,7 @@ for (let i = 0; i < 20; i++) {
   const W = await page.evaluate(() => document.documentElement.clientWidth);
   const sw = await page.evaluate(() => document.documentElement.scrollWidth);
   if (sw > W + 1) problems.push(`练习页第 ${i + 1} 步：页面宽 ${sw} > ${W}`);
+  if (await page.locator('.sentence-panel p button').count()) problems.push(`练习页第 ${i + 1} 步：句子里有按钮元素`);
   const item = await page.evaluate(() => window.__nihongo.session() && window.__nihongo.session().current);
   if (!item) break;
   if (await page.locator('.footer >> text=显示原文').count()) await page.click('.footer >> text=显示原文');

@@ -58,7 +58,19 @@ export function sentenceNode(s, { cls, onWord, activeWord, marks } = {}) {
         // 一个词放在一个不换行的盒子里，句子换行时就不会把词拆开（太长的词除外，免得撑出屏幕）
         const keep = wi >= 0 && spans[wi] && spans[wi].end - spans[wi].start <= 8 ? 'w' : '';
         holder = wi < 0 ? h('span')
-          : onWord ? h('button', { type: 'button', class: (keep + ' word' + (wi === activeWord ? ' on' : '')).trim(), onClick: () => onWord(wi) })
+          // 可以点的词用普通的行内文字，不用 <button>：iPhone 把按钮当成一整块，
+          // 词组一换行就挤成居中的一坨，后面的标点也会被挤到下一行
+          : onWord ? h('span', {
+            role: 'button', tabindex: '0', 'aria-pressed': wi === activeWord ? 'true' : 'false',
+            class: (keep + ' word' + (wi === activeWord ? ' on' : '')).trim(),
+            onClick: () => onWord(wi),
+            onKeydown: e => {
+              if (e.key !== 'Enter' && e.key !== ' ') return;
+              e.preventDefault();
+              e.stopPropagation();
+              onWord(wi);
+            },
+          })
             : h('span', { class: keep });
         // 词和词之间明确标出可以换行的位置。iPhone 的浏览器不会在两个不换行的盒子之间自己换行
         if (el.lastChild && course.ruby) el.append(document.createElement('wbr'));
@@ -456,7 +468,7 @@ export function practiceView(ctx) {
 
     body.push(h('div', { class: 'result-grid' }, h('div', { class: 'result-col' }, left), h('div', { class: 'result-col' }, right)));
 
-    const preview = verdict ? schedule(card(s.id), verdict, today(), item.mode) : null;
+    const preview = verdict ? schedule(card(s.id), verdict, today(), item.mode, { retention: getState().settings.retention }) : null;
     const when = item.mode === 'retry' ? '再试一次不改变复习安排'
       : item.mode === 'test' && preview && !preview.learned ? '这句留到以后正式学'
         : preview ? nextReviewText(preview, today()) : '';

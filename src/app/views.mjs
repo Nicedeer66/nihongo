@@ -4,7 +4,7 @@ import { h, ja, prose, icon, button, rubyNodes } from './dom.mjs';
 import { scenes, sceneById, sentenceById, grammar, grammarById, sentencesWithGrammar } from './data.mjs';
 import { getState, update, card, today, exportJson, importJson, sync, hasRemote } from './store.mjs';
 import { dueList, nextNewGroup, todayCount, sceneProgress, startDaily, startTest, overview, weakness } from './session.mjs';
-import { streak, isMastered, markEasy, unmarkEasy } from '../shared/srs.mjs';
+import { streak, isMastered, markEasy, unmarkEasy, recallChance } from '../shared/srs.mjs';
 import { typeName } from '../shared/grading.mjs';
 import { plain } from '../shared/ruby.mjs';
 import { sentenceNode, wordList, flagButton, grammarSheet, altBlock, chinglishBlock, notes, shadow } from './practice.mjs';
@@ -169,7 +169,9 @@ export function sentenceView(ctx, id) {
   const c = card(s.id);
   const scene = sceneById.get(s.scene);
   const rate = getState().settings.rate;
-  const status = !c.learned ? '还没学' : c.easy ? '太简单，已跳过' : `${isMastered(c) ? '已掌握' : '正在学'}，下次复习 ${c.due}`;
+  const chance = recallChance(c, today());
+  const status = !c.learned ? '还没学' : c.easy ? '太简单，已跳过'
+    : `${isMastered(c) ? '已掌握' : '正在学'}，下次复习 ${c.due}${chance != null ? `，现在记得的把握约 ${Math.round(chance * 100)}%` : ''}`;
   return page(null,
     backBar('#scene-' + s.scene, scene.title),
     h('div', { class: 'meta' }, s.type === 'say' ? '要会说' : `只要听懂 · ${s.who}说的话`, '　', status),
@@ -346,12 +348,19 @@ function grammarDetail(id) {
 }
 
 // —— 设置 ——
-function segmented(label, options, value, onPick) {
+function segmented(label, options, value, onPick, hint) {
   return h('div', { class: 'setting' },
     h('div', { class: 'setting-label' }, label),
     h('div', { class: 'seg', role: 'group', 'aria-label': label }, options.map(([v, name]) =>
-      h('button', { type: 'button', class: 'seg-btn' + (v === value ? ' on' : ''), 'aria-pressed': v === value ? 'true' : 'false', onClick: () => onPick(v) }, name))));
+      h('button', { type: 'button', class: 'seg-btn' + (v === value ? ' on' : ''), 'aria-pressed': v === value ? 'true' : 'false', onClick: () => onPick(v) }, name))),
+    hint && h('p', { class: 'sub setting-hint' }, hint));
 }
+
+const RETENTION_HINT = {
+  0.85: '复习时大约八成五的句子还记得。复习的次数最少，偶尔会忘。',
+  0.9: '复习时大约九成的句子还记得。大多数人用这个。',
+  0.95: '复习时大约九成五的句子还记得。复习明显更勤，适合快要出发前冲刺。',
+};
 
 export function settingsView(ctx) {
   const st = getState().settings;
@@ -375,6 +384,7 @@ export function settingsView(ctx) {
     h('div', { class: 'card' },
       segmented('每天学几句新的', [[5, '5 句'], [10, '10 句'], [15, '15 句']], st.newPerDay, v => set('newPerDay', v)),
       segmented('每天最多复习', [[10, '10 句'], [20, '20 句'], [40, '40 句']], st.reviewCap, v => set('reviewCap', v)),
+      segmented('复习安排', [[0.85, '少复习'], [0.9, '标准'], [0.95, '记得更牢']], st.retention, v => set('retention', v), RETENTION_HINT[st.retention]),
       segmented('朗读速度', [[0.85, '稍慢'], [1, '正常']], st.rate, v => set('rate', v)),
       segmented('外观', [['auto', '跟随系统'], ['light', '浅色'], ['dark', '深色']], st.look, v => set('look', v))),
     h('div', { class: 'card' },

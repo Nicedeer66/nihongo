@@ -83,16 +83,16 @@ test('登录后能读写记录，两台设备的记录会合并', async () => {
   assert.deepEqual(me, { user: 'owner', ai: true });
 
   const phone = emptyState();
-  phone.cards['s06-24'] = { learned: true, step: 1, due: '2026-11-29', lapses: 0, seen: 2, last: 'ok', u: 100 };
+  phone.cards['s06-24'] = { learned: true, s: 3.2, d: 5, lr: '2026-11-26', due: '2026-11-29', lapses: 0, seen: 2, last: 'ok', u: 100 };
   phone.days['2026-11-26'] = { n: 2, new: 1 };
   assert.equal((await json('/api/state', 'PUT', { state: phone }, cookie)).status, 200);
 
   const laptop = emptyState();
-  laptop.cards['s06-24'] = { learned: true, step: 0, due: '2026-11-27', lapses: 0, seen: 1, last: 'bad', u: 50 };
-  laptop.cards['s06-01'] = { learned: true, step: 0, due: '2026-11-27', lapses: 0, seen: 1, last: 'ok', u: 60 };
+  laptop.cards['s06-24'] = { learned: true, s: 0.4, d: 7, lr: '2026-11-26', due: '2026-11-27', lapses: 0, seen: 1, last: 'bad', u: 50 };
+  laptop.cards['s06-01'] = { learned: true, s: 0.4, d: 7, lr: '2026-11-26', due: '2026-11-27', lapses: 0, seen: 1, last: 'ok', u: 60 };
   const merged = (await (await json('/api/state', 'PUT', { state: laptop }, cookie)).json()).state;
-  assert.equal(merged.cards['s06-24'].step, 1, '较新的那份留下');
-  assert.equal(merged.cards['s06-01'].step, 0);
+  assert.equal(merged.cards['s06-24'].s, 3.2, '较新的那份留下');
+  assert.equal(merged.cards['s06-01'].s, 0.4);
 
   const again = (await (await json('/api/state', 'GET', null, cookie)).json()).state;
   assert.deepEqual(again, merged);

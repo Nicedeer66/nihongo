@@ -15,6 +15,8 @@
 ## 约定
 
 - `src/shared/` 里的代码网页和服务器都会用，只写纯函数，不碰 DOM 和文件。
+- 复习安排用 FSRS（第 5 版公式和默认参数，`src/shared/srs.mjs`），按天安排，不加随机扰动。答题结果对应四档：写错和没写出来 = 1，不太自然 = 2，写对 = 3。刚学完的第一次回翻和答错的复习一律明天再考。改公式后要和 FSRS 官方实现（npm 包 ts-fsrs 4.x，关掉 short_term 和 fuzz）对照，间隔必须一致。旧版固定间隔表的记录（只有 `step`）由 `memoryOf()` 换算，不要删。
+- 句子里可以点的词用带 `role="button"` 的 `<span>`，不要用 `<button>`：iPhone 把按钮当成一整块，词组换行时会挤成一团（`test/layout-check.mjs` 会检查）。
 - 学习记录的结构定义在 `src/shared/merge.mjs`。加字段时同时改 `emptyState`、`sanitizeState`、`mergeState`，记录合并必须和顺序无关。
 - 页面元素一律用 `dom.mjs` 的 `h()` 生成，文字作为文本节点插入，不拼 HTML。AI 返回的内容和用户输入都不可信。
 - 页面地址用 `#名字` 或 `#名字-参数`，不要用 `#/路径`，也不要用 `settings` 这类 claude.ai 保留的名字。

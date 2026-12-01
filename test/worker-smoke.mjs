@@ -80,13 +80,13 @@ try {
   step('口令错误被拒绝，正确后拿到登录凭证');
 
   const phone = emptyState();
-  phone.cards['s06-24'] = { learned: true, step: 1, due: '2026-11-29', lapses: 0, seen: 2, last: 'ok', u: 100 };
+  phone.cards['s06-24'] = { learned: true, s: 3.2, d: 5, lr: '2026-11-26', due: '2026-11-29', lapses: 0, seen: 2, last: 'ok', u: 100 };
   await api('/api/state', 'PUT', { state: phone }, cookie);
   const laptop = emptyState();
-  laptop.cards['s06-24'] = { learned: true, step: 0, due: '2026-11-27', lapses: 0, seen: 1, last: 'bad', u: 50 };
-  laptop.cards['s06-01'] = { learned: true, step: 0, due: '2026-11-27', lapses: 0, seen: 1, last: 'ok', u: 60, easy: true };
+  laptop.cards['s06-24'] = { learned: true, s: 0.4, d: 7, lr: '2026-11-26', due: '2026-11-27', lapses: 0, seen: 1, last: 'bad', u: 50 };
+  laptop.cards['s06-01'] = { learned: true, s: 0.4, d: 7, lr: '2026-11-26', due: '2026-11-27', lapses: 0, seen: 1, last: 'ok', u: 60, easy: true };
   const merged = (await (await api('/api/state', 'PUT', { state: laptop }, cookie)).json()).state;
-  assert.equal(merged.cards['s06-24'].step, 1);
+  assert.equal(merged.cards['s06-24'].s, 3.2);
   assert.equal(merged.cards['s06-01'].easy, true);
   assert.deepEqual((await (await api('/api/state', 'GET', null, cookie)).json()).state, merged);
   assert.equal((await fetch(base + '/api/state', { method: 'PUT', headers: { cookie, 'content-type': 'text/plain' }, body: '{}' })).status, 415);

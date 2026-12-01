@@ -3,7 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { plain, kana, parse, checkMarkup, hasBareKanji, jaSegments, sameAnswer, speechText, ttsText } from '../src/shared/ruby.mjs';
-import { STEPS, schedule, emptyCard, addDays, daysBetween, isDue, isMastered, streak, nextReviewText, markEasy, unmarkEasy } from '../src/shared/srs.mjs';
+import { W, MAX_INTERVAL, schedule, emptyCard, addDays, daysBetween, isDue, isMastered, streak, nextReviewText, markEasy, unmarkEasy, memoryOf, recallChance } from '../src/shared/srs.mjs';
 import { emptyState, sanitizeState, mergeState } from '../src/shared/merge.mjs';
 import { parseGrade } from '../src/shared/grading.mjs';
 import { sameAnswerEn, normalizeEn, ttsTextEn, ERROR_TYPES_EN } from '../src/shared/english.mjs';
@@ -64,11 +64,15 @@ test('语音合成文字：保持汉字，只有数字换成读法，拉丁字�
   assert.equal(ttsText('Suicaを{一枚|いちまい}ください。'), 'スイカを一枚ください。');
 });
 
-test('复习安排：新学的句子明天再考，之后间隔拉长', () => {
+test('复习安排（FSRS）：新学的句子不管对错明天再考，之后答对间隔越拉越长', () => {
   const day = '2026-11-26';
-  let c = schedule(undefined, 'bad', day, 'recall');
+  let c = schedule(undefined, 'ok', day, 'recall');
   assert.equal(c.learned, true);
   assert.equal(c.due, '2026-11-27');
+  assert.equal(c.lr, day);
+  assert.ok(Math.abs(c.s - W[2]) < 1e-3, '答对：初始稳定度用“记得”这一档');
+  assert.equal(schedule(undefined, 'bad', day, 'recall').due, '2026-11-27', '答错也是明天');
+  assert.ok(schedule(undefined, 'bad', day, 'recall').s < c.s, '答错的初始稳定度更低');
   const gaps = [];
   let today = c.due;
   for (let i = 0; i < 4; i++) {
@@ -76,29 +80,59 @@ test('复习安排：新学的句子明天再考，之后间隔拉长', () => {
     gaps.push(daysBetween(today, c.due));
     today = c.due;
   }
-  assert.deepEqual(gaps, [3, 7, 15, 30]);
+  // 和 FSRS 官方实现（ts-fsrs 4.7，FSRS-5 默认参数，不加随机扰动）算出来的一样
+  assert.deepEqual(gaps, [6, 20, 60, 167]);
+  for (let i = 1; i < gaps.length; i++) assert.ok(gaps[i] > gaps[i - 1]);
   assert.equal(isMastered(c), true);
+  assert.equal(schedule(c, 'ok', today, 'review').due <= addDays(today, MAX_INTERVAL), true, '最长一年');
 });
 
-test('复习安排：答错回到 1 天，不自然保持间隔，重试不改安排', () => {
+test('复习安排（FSRS）：答错明天再考、稳定度变小；吃力的间隔比答对短；隔得越久答对，间隔拉得越长', () => {
   const day = '2026-11-26';
-  const base = { ...emptyCard(), learned: true, step: 3, due: day };
+  const base = { ...emptyCard(), learned: true, s: 20, d: 5, lr: addDays(day, -20), due: day };
   const bad = schedule(base, 'bad', day, 'review');
-  assert.equal(bad.step, 0);
   assert.equal(bad.due, addDays(day, 1));
   assert.equal(bad.lapses, 1);
+  assert.ok(bad.s < base.s && bad.d > base.d);
   const meh = schedule(base, 'meh', day, 'review');
-  assert.equal(meh.step, 3);
-  assert.equal(meh.due, addDays(day, STEPS[3]));
+  const ok = schedule(base, 'ok', day, 'review');
+  assert.ok(daysBetween(day, meh.due) < daysBetween(day, ok.due));
+  assert.ok(meh.d > base.d && ok.s > base.s);
+  const late = schedule({ ...base, lr: addDays(day, -40) }, 'ok', day, 'review');
+  assert.ok(late.s > ok.s, '晚了很久还记得，说明记得更牢');
   const retry = schedule(bad, 'ok', day, 'retry');
   assert.deepEqual(retry, bad);
 });
 
-test('复习安排：直接考，对了跳到 7 天，错了留到以后学', () => {
+test('复习安排（FSRS）：要求记得更牢，间隔更短', () => {
+  const day = '2026-11-26';
+  const base = { ...emptyCard(), learned: true, s: 10, d: 5, lr: addDays(day, -10), due: day };
+  const gap = r => daysBetween(day, schedule(base, 'ok', day, 'review', { retention: r }).due);
+  assert.ok(gap(0.95) < gap(0.9) && gap(0.9) < gap(0.85));
+  assert.equal(gap(0.5), gap(0.9), '不认识的设置按默认算');
+});
+
+test('复习安排：旧版固定间隔表的记录换算成 FSRS，接着安排', () => {
+  const day = '2026-11-26';
+  const old = { learned: true, step: 2, due: day, lapses: 1, seen: 4, last: 'ok', u: 1 };
+  const m = memoryOf(old, day);
+  assert.equal(m.s, 7);
+  assert.equal(m.lr, addDays(day, -7));
+  assert.equal(isMastered(old), false);
+  assert.equal(isMastered({ ...old, step: 3 }), true);
+  const next = schedule(old, 'ok', day, 'review');
+  assert.equal(next.step, undefined);
+  assert.ok(next.s > 7 && next.lr === day);
+  assert.ok(Math.abs(recallChance(old, day) - 0.9) < 0.01, '到期那天记得的把握大约九成');
+});
+
+test('复习安排：直接考，对了直接算学过，错了留到以后学', () => {
   const day = '2026-11-26';
   const ok = schedule(undefined, 'ok', day, 'test');
   assert.equal(ok.learned, true);
-  assert.equal(ok.due, addDays(day, 7));
+  assert.equal(ok.due, addDays(day, 3));
+  const meh = schedule(undefined, 'meh', day, 'test');
+  assert.ok(meh.due < ok.due);
   const bad = schedule(undefined, 'bad', day, 'test');
   assert.equal(bad.learned, false);
   assert.equal(bad.want, true);
@@ -107,7 +141,7 @@ test('复习安排：直接考，对了跳到 7 天，错了留到以后学', ()
 
 test('太简单跳过：算已掌握、不再到期；恢复后明天再考', () => {
   const day = '2026-11-26';
-  const learning = { ...emptyCard(), learned: true, step: 1, due: day };
+  const learning = { ...emptyCard(), learned: true, s: 3, d: 5, lr: day, due: day };
   const easy = markEasy(learning, 5);
   assert.equal(easy.easy, true);
   assert.equal(isDue(easy, '2030-01-01'), false);
@@ -117,8 +151,10 @@ test('太简单跳过：算已掌握、不再到期；恢复后明天再考', ()
   const back = unmarkEasy(easy, day, 6);
   assert.equal(back.easy, undefined);
   assert.equal(back.due, '2026-11-27');
+  assert.equal(back.s, 3);
   assert.equal(isDue(back, '2026-11-27'), true);
-  assert.equal(unmarkEasy(fresh, day).step, 0);
+  const freshBack = unmarkEasy(fresh, day);
+  assert.ok(freshBack.s > 0 && freshBack.d >= 1 && freshBack.lr === day);
 });
 
 test('日期：跨月、跨年、提示文字', () => {
@@ -138,16 +174,27 @@ test('连续天数：今天还没学时从昨天往前数', () => {
 
 test('记录整理：坏数据被丢掉，不会让程序出错', () => {
   const s = sanitizeState({
-    cards: { 's01-01': { learned: 1, step: 2.5, due: 'tomorrow', u: 5, easy: true }, 'bad id': { learned: true }, 's01-02': 'x' },
+    cards: {
+      's01-01': { learned: 1, step: 2.5, due: 'tomorrow', u: 5, easy: true, s: -3, d: 99, lr: 'yesterday' }, 'bad id': { learned: true }, 's01-02': 'x',
+      's01-03': { learned: true, s: 12.5, d: 4.2, lr: '2026-11-20', due: '2026-12-02', step: 2 },
+      's01-04': { learned: true, step: 3, due: '2026-12-02' },
+    },
     days: { '2026-11-26': { n: '3' }, nope: { n: 1 } },
     events: [{ t: 1, sid: 's01-01', verdict: 'ok' }, { t: 'x' }, { t: 2, sid: 's01-01', verdict: 'weird' }],
     vocab: { 払えます: { ja: '{払|はら}えます', zh: '能付' }, bad: 5 },
-    settings: { newPerDay: 7, theme: 'pink', focus: 's06' },
+    settings: { newPerDay: 7, theme: 'pink', focus: 's06', retention: 0.99 },
     flags: { 's06-24': { t: 1, u: 2 }, nope: { t: 1 } },
   });
   assert.deepEqual(s.flags, { 's06-24': { t: 1, u: 2 } });
-  assert.deepEqual(Object.keys(s.cards), ['s01-01']);
-  assert.equal(s.cards['s01-01'].step, -1);
+  assert.deepEqual(Object.keys(s.cards), ['s01-01', 's01-03', 's01-04']);
+  assert.equal(s.cards['s01-01'].step, undefined);
+  assert.equal(s.cards['s01-01'].s, undefined);
+  assert.equal(s.cards['s01-01'].d, 10);
+  assert.equal(s.cards['s01-01'].lr, undefined);
+  assert.deepEqual([s.cards['s01-03'].s, s.cards['s01-03'].d, s.cards['s01-03'].lr, s.cards['s01-03'].step], [12.5, 4.2, '2026-11-20', undefined]);
+  assert.equal(s.cards['s01-04'].step, 3, '旧版记录保留间隔位置，复习时换算');
+  assert.equal(s.settings.retention, 0.9);
+  assert.equal(sanitizeState({ settings: { retention: 0.95 } }).settings.retention, 0.95);
   assert.equal(s.cards['s01-01'].due, '');
   assert.equal(s.cards['s01-01'].easy, true, '跳过标记在同步时保留');
   assert.deepEqual(Object.keys(s.days), ['2026-11-26']);
@@ -167,9 +214,9 @@ test('记录整理：坏数据被丢掉，不会让程序出错', () => {
 
 test('记录合并：每句取较新的那份，作答记录不重复', () => {
   const a = emptyState(), b = emptyState();
-  a.cards['s01-01'] = { ...emptyCard(), learned: true, step: 1, u: 10 };
-  b.cards['s01-01'] = { ...emptyCard(), learned: true, step: 2, u: 20 };
-  a.cards['s01-02'] = { ...emptyCard(), learned: true, step: 0, u: 5 };
+  a.cards['s01-01'] = { ...emptyCard(), learned: true, s: 3, d: 5, u: 10 };
+  b.cards['s01-01'] = { ...emptyCard(), learned: true, s: 8, d: 5, u: 20 };
+  a.cards['s01-02'] = { ...emptyCard(), learned: true, s: 1, d: 6, u: 5 };
   a.days['2026-11-26'] = { n: 4, new: 2 };
   b.days['2026-11-26'] = { n: 6, new: 1 };
   a.events = [{ t: 1, sid: 's01-01', verdict: 'ok', types: [] }];
@@ -177,8 +224,8 @@ test('记录合并：每句取较新的那份，作答记录不重复', () => {
   a.settings.u = 3;
   a.settings.newPerDay = 10;
   const m = mergeState(a, b);
-  assert.equal(m.cards['s01-01'].step, 2);
-  assert.equal(m.cards['s01-02'].step, 0);
+  assert.equal(m.cards['s01-01'].s, 8);
+  assert.equal(m.cards['s01-02'].s, 1);
   assert.deepEqual(m.days['2026-11-26'], { n: 6, new: 2 });
   assert.equal(m.events.length, 2);
   assert.equal(m.settings.newPerDay, 10);

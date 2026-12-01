@@ -10,6 +10,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createApp, readConfig } from '../server/server.mjs';
 import { kana, plain } from '../src/shared/ruby.mjs';
+import { daysBetween } from '../src/shared/srs.mjs';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -161,7 +162,7 @@ async function staticFlow(browser) {
   await answerItem(page, 'right');
   await answerItem(page, 'skip');
   st = await state(page);
-  assert.ok(Object.values(st.cards).some(c => c.step === 1), '复习答对的句子间隔拉长');
+  assert.ok(Object.values(st.cards).some(c => c.last === 'ok' && c.s > 3 && c.lr && c.due > c.lr && daysBetween(c.lr, c.due) > 1), '复习答对的句子间隔拉长');
   await page.click('.topbar .icon-btn');
   await page.waitForSelector('text=今天的练习');
   step('到期的句子进入复习，答对拉长间隔，可以中途退出');
@@ -175,7 +176,7 @@ async function staticFlow(browser) {
   await answerItem(page, 'wrong');
   st = await state(page);
   assert.equal(st.cards[first.s.id].learned, true, '直接考答对的算学过');
-  assert.equal(st.cards[first.s.id].step, 2);
+  assert.ok(st.cards[first.s.id].s > 0 && daysBetween(st.cards[first.s.id].lr, st.cards[first.s.id].due) >= 3, '按 FSRS 定下记忆状态');
   await page.click('.topbar .icon-btn');
   await page.waitForSelector('h1:has-text("句库")');
   step('直接考：答对的句子直接算学过');
