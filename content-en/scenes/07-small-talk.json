@@ -1,0 +1,486 @@
+{
+  "id": "s07",
+  "title": "闲聊",
+  "stage": 2,
+  "groups": [
+    {
+      "title": "打招呼",
+      "intro": "早上到公司，你和同事们打招呼。",
+      "sentences": [
+        {
+          "id": "s07-01",
+          "type": "hear",
+          "who": "同事",
+          "en": "Morning! How's it going?",
+          "zh": "早啊！还好吧？",
+          "words": [
+            ["How's it going", "打招呼用语，相当于“你好啊”，不是真要听你讲近况"]
+          ],
+          "grammar": ["fixed"],
+          "note": "How are you? 和 What's up? 也一样只是打招呼，简单回一句就行。",
+          "sound": "How's it 连读成 how-zit，going 常念成 goin'"
+        },
+        {
+          "id": "s07-02",
+          "type": "say",
+          "en": "Pretty good, thanks. How about you?",
+          "zh": "挺好的，谢谢。你呢？",
+          "words": [
+            ["Pretty good", "挺好的；pretty 在口语里是“相当、挺”"],
+            ["How about you", "你呢？把问题抛回给对方"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "I'm fine, thank you. And you?", "why": "课本里的标准答案，美国人听着像背课文；口语说 Pretty good 或 Good, you?" }
+          ],
+          "alt": [
+            { "en": "Good, you?", "note": "最短的回法，擦肩而过时很常用。" }
+          ],
+          "note": "别人问 What's up? 时，答 Not much, you? 就行，不用说 I'm fine。"
+        },
+        {
+          "id": "s07-03",
+          "type": "say",
+          "en": "Hey, look who's back! How have you been?",
+          "zh": "嘿，看谁回来了！最近怎么样？",
+          "words": [
+            ["look who's back", "看谁回来了！见到久别的熟人时的玩笑话"],
+            ["How have you been", "这阵子过得怎么样？问一段时间以来的近况"]
+          ],
+          "grammar": ["present-perfect"],
+          "chinglish": [
+            { "bad": "Hey, how are you recently?", "why": "recently 不配一般现在时；问这段时间过得怎样，用完成时 How have you been。" }
+          ],
+          "alt": [
+            { "en": "Hey, you're back! What have you been up to?", "note": "问对方这阵子在忙什么，比直译 What are you busy with 自然。" }
+          ],
+          "sound": "口语常缩成 How've you been，have 念得很轻"
+        },
+        {
+          "id": "s07-04",
+          "type": "hear",
+          "who": "休假回来的同事",
+          "en": "Good! I just got back from two weeks off. Did I miss anything?",
+          "zh": "挺好的！我刚休完两周假回来。我不在的时候有什么事吗？",
+          "words": [
+            ["got back from", "从……回来"],
+            ["two weeks off", "休两周假；off 表示不上班"],
+            ["Did I miss anything", "我错过什么了吗？问自己不在时发生的事"]
+          ],
+          "grammar": ["past-simple"]
+        },
+        {
+          "id": "s07-05",
+          "type": "say",
+          "en": "Not really. Same old, same old.",
+          "zh": "没什么。还是老样子。",
+          "words": [
+            ["Not really", "没什么、不太有；比直接说 No 柔和"],
+            ["Same old, same old", "老样子，没什么新鲜事；固定说法"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "No. Everything is the same as before.", "why": "直译“一切照旧”，像在写报告；口语说 Same old, same old。" }
+          ],
+          "alt": [
+            { "en": "Nope, you didn't miss much.", "note": "直接说“你没错过什么”，同样常用。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "聊天气",
+      "intro": "夏天在楼下碰到邻居，聊起了天气。",
+      "sentences": [
+        {
+          "id": "s07-06",
+          "type": "hear",
+          "who": "邻居",
+          "en": "Can you believe this heat?",
+          "zh": "这天也热得太离谱了吧？",
+          "words": [
+            ["Can you believe", "你能信吗？聊天时用来感叹，不是真的提问"],
+            ["this heat", "这么热的天；heat 指炎热的天气"]
+          ],
+          "grammar": ["fixed"],
+          "note": "美国说气温用华氏度，九十多度大约是三十二到三十七摄氏度。"
+        },
+        {
+          "id": "s07-07",
+          "type": "say",
+          "en": "I know! It's way hotter than I expected.",
+          "zh": "就是啊！比我想的热多了。",
+          "words": [
+            ["I know", "就是啊！附和对方，不是“我知道”"],
+            ["way hotter", "热得多；way 加比较级表示“……得多”，很口语"],
+            ["than I expected", "比我预想的"]
+          ],
+          "grammar": ["comparative"],
+          "chinglish": [
+            { "bad": "Yes, it's much hotter than I think.", "why": "“想的”是之前的事，要用过去时：than I expected 或 than I thought。" }
+          ]
+        },
+        {
+          "id": "s07-08",
+          "type": "say",
+          "en": "Is it always this humid here in the summer?",
+          "zh": "这儿夏天一直都这么闷热潮湿吗？",
+          "words": [
+            ["this humid", "这么潮湿闷热；this 加形容词表示“这么……”"],
+            ["in the summer", "夏天的时候；美国口语常带 the"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Is the weather here always so wet in summer?", "why": "空气潮湿说 humid；wet 是东西湿了或下雨，美国人听了会以为你说雨多。" }
+          ]
+        },
+        {
+          "id": "s07-09",
+          "type": "hear",
+          "who": "邻居",
+          "en": "Pretty much. But it's supposed to be in the seventies next week.",
+          "zh": "差不多吧。不过听说下周会降到七十几度。",
+          "words": [
+            ["Pretty much", "差不多就是这样"],
+            ["supposed to", "按说会、预报说会"],
+            ["in the seventies", "（华氏）七十几度"]
+          ],
+          "grammar": [],
+          "note": "华氏七十几度大约是二十一到二十六摄氏度，算很舒服的天气。"
+        },
+        {
+          "id": "s07-10",
+          "type": "say",
+          "en": "Oh, thank goodness. I can't wait.",
+          "zh": "那可谢天谢地。真盼着呢。",
+          "words": [
+            ["thank goodness", "谢天谢地；比 thank God 温和"],
+            ["I can't wait", "等不及了，非常期待"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "That's great. I'm very looking forward to it.", "why": "looking forward 前面不能用 very，要用 really。" }
+          ],
+          "sound": "can't 的 t 常听不见，靠重读区分：can't 重读，can 轻读"
+        }
+      ]
+    },
+    {
+      "title": "聊周末",
+      "intro": "周一上班，同事问你周末过得怎么样。",
+      "sentences": [
+        {
+          "id": "s07-11",
+          "type": "hear",
+          "who": "同事",
+          "en": "Hey! How was your weekend?",
+          "zh": "嘿！周末过得怎么样？",
+          "words": [
+            ["How was your weekend", "周末过得怎么样？周一最常听到的寒暄"]
+          ],
+          "grammar": ["past-simple"],
+          "note": "回答一两句就够，再反问一句 What about you? 聊天就接上了。"
+        },
+        {
+          "id": "s07-12",
+          "type": "say",
+          "en": "It was nice and relaxing. I mostly just slept in and took it easy.",
+          "zh": "挺放松的。基本上就是睡懒觉、歇着。",
+          "words": [
+            ["nice and relaxing", "挺放松的；nice and 加形容词表示“挺……的”"],
+            ["slept in", "睡了懒觉；sleep in 是早上晚起"],
+            ["took it easy", "放松、歇着，不干累活"]
+          ],
+          "grammar": ["phrasal-verb", "past-simple"],
+          "chinglish": [
+            { "bad": "It was very relax.", "why": "relax 是动词；说周末让人放松用 relaxing，说人放松了用 relaxed。" },
+            { "bad": "I just had a good sleep and had a rest at home.", "why": "直译“睡个好觉、在家休息”；睡懒觉说 sleep in，歇着说 take it easy。" }
+          ]
+        },
+        {
+          "id": "s07-13",
+          "type": "say",
+          "en": "What about you? Do anything fun?",
+          "zh": "你呢？干什么好玩的了吗？",
+          "words": [
+            ["What about you", "你呢？"],
+            ["Do anything fun", "干了什么好玩的吗？口语省略了 Did you"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "And you? What did you do on weekend?", "why": "weekend 前要加 the 或 your；美式说法是 on the weekend。" }
+          ],
+          "alt": [
+            { "en": "How about you? How was yours?", "note": "用 yours 代替 your weekend，避免重复。" }
+          ]
+        },
+        {
+          "id": "s07-14",
+          "type": "hear",
+          "who": "同事",
+          "en": "We took the kids to the beach. They had a blast.",
+          "zh": "我们带孩子去海边了。孩子们玩疯了。",
+          "words": [
+            ["took the kids to", "带孩子去……"],
+            ["had a blast", "玩得特别开心"]
+          ],
+          "grammar": ["past-simple"]
+        },
+        {
+          "id": "s07-15",
+          "type": "say",
+          "en": "That sounds like fun! Perfect beach weather, too.",
+          "zh": "听起来真好玩！天气也正适合去海边。",
+          "words": [
+            ["sounds like fun", "听起来很好玩；sound like 后接名词，也常说 sounds fun"],
+            ["Perfect beach weather", "最适合去海边的天气；前面省略了 It was"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "That sounds very funny!", "why": "funny 是“好笑、滑稽”；“好玩”是 fun：That sounds like fun。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "夸人和回应",
+      "intro": "你和朋友见面，互相夸了几句。",
+      "sentences": [
+        {
+          "id": "s07-16",
+          "type": "say",
+          "en": "I love your jacket! Where'd you get it?",
+          "zh": "你这件夹克真好看！在哪儿买的？",
+          "words": [
+            ["I love your", "夸人常用的开头：我好喜欢你的……"],
+            ["Where'd you get it", "在哪儿买的？Where'd 是 Where did 的缩写，买常说 get"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "Your clothes are very beautiful.", "why": "clothes 泛指一身衣服，夸一件说 jacket；美国人夸东西常说 I love your……" }
+          ],
+          "alt": [
+            { "en": "That's a great jacket. Is it new?", "note": "换一种夸法，顺便问一句，同样常用。" }
+          ],
+          "note": "美国人很爱随口夸别人的衣服、包、发型，这是很常见的搭话方式。",
+          "sound": "Where'd you 连读，d 和 you 合成 joo 的音"
+        },
+        {
+          "id": "s07-17",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Thanks! Believe it or not, I got it at a thrift store.",
+          "zh": "谢谢！说出来你可能不信，是在二手店买的。",
+          "words": [
+            ["Believe it or not", "信不信由你、说出来你可能不信"],
+            ["thrift store", "二手店，卖别人捐出来的旧衣物等"]
+          ],
+          "grammar": ["past-simple"],
+          "note": "美国人被夸时常顺口说说东西的来历，话题就这么接下去了。"
+        },
+        {
+          "id": "s07-18",
+          "type": "say",
+          "en": "No way! It looks brand new.",
+          "zh": "不会吧！看着跟新的一样。",
+          "words": [
+            ["No way", "不会吧！表示惊讶，不是拒绝"],
+            ["brand new", "全新的"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "Impossible! It looks very new.", "why": "Impossible 语气太重，像在说对方撒谎；表示惊讶说 No way! 或 Really?" }
+          ]
+        },
+        {
+          "id": "s07-19",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Aw, thanks. Hey, did you get a haircut? It looks great!",
+          "zh": "谢啦。哎，你剪头发了？真好看！",
+          "words": [
+            ["get a haircut", "（去理发店）剪头发"]
+          ],
+          "grammar": ["past-simple"]
+        },
+        {
+          "id": "s07-20",
+          "type": "say",
+          "en": "Oh, thanks! Yeah, I just got it cut yesterday.",
+          "zh": "哦，谢谢！对，昨天刚剪的。",
+          "words": [
+            ["got it cut", "让人把（头发）剪了；get 加宾语再加过去分词"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "Thank you for your praise.", "why": "直译“谢谢夸奖”，praise 太正式，像受表彰；说 Thanks! 就好。" }
+          ],
+          "alt": [
+            { "en": "Aw, thank you! I wasn't sure about it at first.", "note": "道谢后说句自己的感受，聊天能接下去。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "排队搭话",
+      "intro": "早上在咖啡店排长队，你和前面的人聊了几句。",
+      "sentences": [
+        {
+          "id": "s07-21",
+          "type": "say",
+          "en": "Wow, this line is crazy.",
+          "zh": "哇，这队排得也太长了。",
+          "words": [
+            ["this line is crazy", "这队长得离谱；美国说 line，crazy 在口语里是“夸张”"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Wow, so many people are queuing here.", "why": "queue 是英式说法，美国人说 line。" }
+          ],
+          "alt": [
+            { "en": "Wow, it's packed in here.", "note": "packed 是“挤满了人”，店里人多时很常说。" }
+          ],
+          "note": "和陌生人搭话，从眼前的共同处境说起最自然，对方一般会接一句。"
+        },
+        {
+          "id": "s07-22",
+          "type": "hear",
+          "who": "排在前面的人",
+          "en": "Tell me about it. It's like this every morning.",
+          "zh": "可不是嘛。每天早上都这样。",
+          "words": [
+            ["Tell me about it", "可不是嘛！表示深有同感，不是让你讲"]
+          ],
+          "grammar": ["fixed"]
+        },
+        {
+          "id": "s07-23",
+          "type": "say",
+          "en": "Is it worth the wait? I've never been here before.",
+          "zh": "值得排吗？我以前没来过。",
+          "words": [
+            ["worth the wait", "值得等；worth 后面接名词或 -ing"],
+            ["never been here before", "以前从没来过这儿；说经历用现在完成时"]
+          ],
+          "grammar": ["gerund-infinitive", "present-perfect"],
+          "chinglish": [
+            { "bad": "Is it worth to wait?", "why": "worth 后面不接不定式，要说 worth the wait。" },
+            { "bad": "I never came here before.", "why": "说“从没来过”，美国人习惯说 I've never been here，不用 came。" }
+          ]
+        },
+        {
+          "id": "s07-24",
+          "type": "hear",
+          "who": "排在前面的人",
+          "en": "Oh, totally. You have to try the cold brew.",
+          "zh": "绝对值得。你一定要尝尝这儿的冷萃。",
+          "words": [
+            ["totally", "绝对、完全是；口语里表示强烈同意"],
+            ["You have to try", "你一定得试试；have to 在这里是热情推荐"],
+            ["cold brew", "冷萃咖啡"]
+          ],
+          "grammar": ["modal-should"]
+        },
+        {
+          "id": "s07-25",
+          "type": "say",
+          "en": "Good to know, thanks! I'll give it a try.",
+          "zh": "好嘞，记下了，谢谢！我试试。",
+          "words": [
+            ["Good to know", "知道了、这个有用；收到有用信息时说"],
+            ["give it a try", "试一试"]
+          ],
+          "grammar": ["will-offer"],
+          "chinglish": [
+            { "bad": "OK, thanks. I will have a try.", "why": "have a try 偏英式；美国人更常说 give it a try 或 I'll try it。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "结束聊天",
+      "intro": "在路上碰到邻居聊了一会儿，你准备走了。",
+      "sentences": [
+        {
+          "id": "s07-26",
+          "type": "say",
+          "en": "Anyway, I should probably let you go.",
+          "zh": "好了，我就不耽误你了。",
+          "words": [
+            ["Anyway", "好了、总之；聊天时用来转向收尾"],
+            ["let you go", "不耽误你了；把结束说成是为对方着想"]
+          ],
+          "grammar": ["modal-should", "softener"],
+          "chinglish": [
+            { "bad": "OK, I won't delay you anymore.", "why": "直译“不耽误你了”；delay 是使事情延误，这么说很别扭。" },
+            { "bad": "OK, I have to go now. Bye.", "why": "太突然，像急着脱身；先说 I should let you go 铺垫一下更客气。" }
+          ],
+          "note": "打电话想结束通话时，也常说 I should let you go。"
+        },
+        {
+          "id": "s07-27",
+          "type": "hear",
+          "who": "邻居",
+          "en": "Yeah, I've gotta run too. It was so good to see you!",
+          "zh": "嗯，我也得走了。见到你真好！",
+          "words": [
+            ["I've gotta run", "我得走了；gotta 是 got to 的口语形式"],
+            ["good to see you", "见到你真好；熟人之间见面和告别时说"]
+          ],
+          "grammar": ["fixed"],
+          "note": "第一次见面才说 Nice to meet you，见到认识的人说 Good to see you。",
+          "sound": "gotta 中间的 t 念得像轻轻的 d：godda"
+        },
+        {
+          "id": "s07-28",
+          "type": "say",
+          "en": "You too! It was really nice catching up.",
+          "zh": "我也是！跟你聊聊近况挺开心的。",
+          "words": [
+            ["You too", "你也是；回应对方的好话或祝福"],
+            ["catching up", "叙旧、聊聊彼此的近况"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "Me too! I'm very happy to chat with you.", "why": "对方说见到你真好，要回 You too；Me too 意思对不上。" }
+          ]
+        },
+        {
+          "id": "s07-29",
+          "type": "say",
+          "en": "Say hi to your family for me.",
+          "zh": "替我向你家里人问好。",
+          "words": [
+            ["Say hi to", "向……问好"],
+            ["for me", "替我、代我"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "Help me say hello to your family.", "why": "直译“帮我问好”，help me 听着像要对方帮忙干活；说 say hi to……for me。" },
+            { "bad": "Please send my best regards to your family.", "why": "best regards 是写信结尾的客套话，当面说太正式。" }
+          ],
+          "alt": [
+            { "en": "Tell Mike I said hi.", "note": "另一种说法，把名字换成对方的家人或朋友。" }
+          ]
+        },
+        {
+          "id": "s07-30",
+          "type": "say",
+          "en": "Have a good one!",
+          "zh": "祝你今天过得愉快！",
+          "words": [
+            ["Have a good one", "祝你愉快；one 指今天、今晚或周末，看时候"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "Wish you have a nice day.", "why": "wish 后面不能接句子表祝愿；直接说 Have a good day 就行。" }
+          ],
+          "alt": [
+            { "en": "Take care! See you around.", "note": "Take care 是“保重”，See you around 是不约时间的“回头见”。" }
+          ],
+          "note": "对邻居、同事、店员都能说，什么时候道别都适用。"
+        }
+      ]
+    }
+  ]
+}

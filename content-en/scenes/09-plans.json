@@ -1,0 +1,495 @@
+{
+  "id": "s09",
+  "title": "约时间和计划",
+  "stage": 2,
+  "groups": [
+    {
+      "title": "约同事吃饭",
+      "intro": "你想约新来的同事一起吃个午饭。",
+      "sentences": [
+        {
+          "id": "s09-01",
+          "type": "say",
+          "en": "Hey, do you want to grab lunch sometime this week?",
+          "zh": "嘿，这周要不要找时间一起吃个午饭？",
+          "words": [
+            ["grab lunch", "随便吃个午饭；grab 表示简单、不正式地吃喝"],
+            ["sometime this week", "这周找个时间，具体哪天还没定"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Let's have a lunch together sometime this week.", "why": "三餐前一般不加 a；约饭说 grab lunch 更轻松。" },
+            { "bad": "I want to invite you to eat lunch with me.", "why": "invite 听着很正式，像要郑重请客；随口约饭说 grab lunch。" }
+          ],
+          "alt": [
+            { "en": "Want to get lunch sometime this week?", "note": "省掉 Do you，更随意；get lunch 和 grab lunch 一样常用。" }
+          ],
+          "note": "约喝咖啡就换成 grab coffee。",
+          "sound": "do you want to 口语常连读成 d'you wanna"
+        },
+        {
+          "id": "s09-02",
+          "type": "hear",
+          "who": "同事",
+          "en": "Oh, for sure! What did you have in mind?",
+          "zh": "好呀，没问题！你想好去哪儿了吗？",
+          "words": [
+            ["for sure", "当然、没问题，比单说 sure 热情"],
+            ["What did you have in mind", "你是怎么打算的？问对方心里想好的安排"]
+          ],
+          "grammar": [],
+          "note": "What did you have in mind? 很常用，问对方想好的时间、地点或做什么。"
+        },
+        {
+          "id": "s09-03",
+          "type": "say",
+          "en": "There's a new ramen place near the office that I've been wanting to try.",
+          "zh": "办公室附近新开了一家拉面馆，我一直想去尝尝。",
+          "words": [
+            ["ramen place", "拉面馆；口语里小饭馆常叫 place"],
+            ["near the office", "公司附近；上班的地方说 the office"],
+            ["I've been wanting to try", "一直想去尝尝，惦记了好一阵"]
+          ],
+          "grammar": ["present-perfect-continuous"],
+          "chinglish": [
+            { "bad": "There is a new opened ramen restaurant near our company.", "why": "“新开的”不说 new opened；上班地点说 the office，company 是公司机构。" }
+          ],
+          "alt": [
+            { "en": "I've been meaning to check out that new ramen place near the office.", "note": "been meaning to 也是“一直打算”；check out 是“去看看、去试试”。" }
+          ]
+        },
+        {
+          "id": "s09-04",
+          "type": "hear",
+          "who": "同事",
+          "en": "Oh, I've heard good things about that place. I'm in.",
+          "zh": "哦，我听说那家挺不错的。算我一个。",
+          "words": [
+            ["heard good things about", "听说……口碑不错"],
+            ["I'm in", "算我一个、我参加"]
+          ],
+          "grammar": ["present-perfect"],
+          "note": "I'm in 答应得很干脆，多人约活动时也常用。"
+        },
+        {
+          "id": "s09-05",
+          "type": "say",
+          "en": "Cool. I'll text you later and we can figure out a day.",
+          "zh": "好嘞。我晚点给你发消息，咱们再定哪天。",
+          "words": [
+            ["text you", "给你发消息；text 直接作动词"],
+            ["figure out a day", "商量出哪天；figure out 是“弄清楚、定下来”"]
+          ],
+          "grammar": ["will-offer", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "OK, I will send a message to you later to decide the date.", "why": "又啰嗦又正式；发消息说 text you，“定哪天”说 figure out a day。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "定时间地点",
+      "intro": "你和朋友发消息，约周末一起喝咖啡。",
+      "sentences": [
+        {
+          "id": "s09-06",
+          "type": "say",
+          "en": "Does Saturday afternoon work for you?",
+          "zh": "周六下午你方便吗？",
+          "words": [
+            ["work for you", "对你来说行不行；约时间最常用的问法"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Are you convenient on Saturday afternoon?", "why": "convenient 不用来说人；问人方不方便说 Does it work for you。" }
+          ],
+          "alt": [
+            { "en": "Are you free Saturday afternoon?", "note": "直接问有没有空，同样常用；口语里星期前的 on 常省掉。" }
+          ]
+        },
+        {
+          "id": "s09-07",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Saturday works! What time were you thinking?",
+          "zh": "周六可以！你想约几点？",
+          "words": [
+            ["What time were you thinking", "你想约几点？用过去进行时，语气更委婉"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s09-08",
+          "type": "say",
+          "en": "How about two-ish? I know a nice little coffee shop on Main Street.",
+          "zh": "两点左右怎么样？我知道主街上有家挺好的小咖啡店。",
+          "words": [
+            ["two-ish", "两点左右；-ish 加在时间后面表示“大概”"],
+            ["nice little", "又好又小的，带点喜爱的语气"],
+            ["on Main Street", "在主街上；街道前用 on"]
+          ],
+          "grammar": ["prep-time-place"],
+          "chinglish": [
+            { "bad": "I know a nice coffee shop in Main Street.", "why": "美国人说在某条街上用 on；in 是英式说法。" }
+          ],
+          "alt": [
+            { "en": "Maybe around two? There's a cute little coffee shop on Main Street.", "note": "around two 也是“两点左右”；cute 形容店铺小巧可爱，很常听到。" }
+          ]
+        },
+        {
+          "id": "s09-09",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Sounds good! Do you need a ride, or should we just meet there?",
+          "zh": "好啊！要我开车去接你吗，还是直接在那儿见？",
+          "words": [
+            ["Sounds good", "好啊，听着不错；答应提议的常用说法"],
+            ["need a ride", "需要搭车；ride 指别人开车捎你"],
+            ["just meet there", "直接在那儿碰头，各自过去"]
+          ],
+          "grammar": ["modal-should"]
+        },
+        {
+          "id": "s09-10",
+          "type": "say",
+          "en": "That's okay, I'll just meet you there. Let me text you the address.",
+          "zh": "不用啦，我自己过去，咱们那儿见。我把地址发你。",
+          "words": [
+            ["That's okay", "不用了；客气地谢绝好意，不是“好的”"],
+            ["meet you there", "在那儿和你碰头"],
+            ["text you the address", "把地址发给你"]
+          ],
+          "grammar": ["will-offer"],
+          "chinglish": [
+            { "bad": "Don't need. We can meet there directly.", "why": "Don't need 是直译“不用”，缺主语；directly 也是直译“直接”，听着别扭。" }
+          ],
+          "alt": [
+            { "en": "No, that's okay. I'll see you there!", "note": "前面加 No 更清楚是在谢绝；see you there 就是“那儿见”。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "答应和拒绝",
+      "intro": "邻居请你周日去烧烤，同事约你周五看球。",
+      "sentences": [
+        {
+          "id": "s09-11",
+          "type": "hear",
+          "who": "邻居",
+          "en": "We're having a few people over for a barbecue on Sunday. You should come!",
+          "zh": "我们周日请几个朋友来家里烧烤。你也来吧！",
+          "words": [
+            ["having a few people over", "请几个人来家里；have someone over 是请到家里"],
+            ["You should come", "你也来吧；热情邀请，不是命令"]
+          ],
+          "grammar": ["present-continuous-plan", "phrasal-verb"]
+        },
+        {
+          "id": "s09-12",
+          "type": "say",
+          "en": "I'd love to! Can I bring anything?",
+          "zh": "我很乐意去！要我带点什么吗？",
+          "words": [
+            ["I'd love to", "我很乐意，接受邀请最常用的说法"],
+            ["Can I bring anything", "要我带点什么吗？去别人家做客的礼貌问法"]
+          ],
+          "grammar": ["would-like", "can-i"],
+          "chinglish": [
+            { "bad": "Thank you for your invitation. I will attend on time.", "why": "像回复正式请柬；朋友邀请说 I'd love to 就够了。" },
+            { "bad": "OK, I will go. What should I take?", "why": "问主人要带什么，美国人一般说 bring（往对方那儿带）；I will go 也显得勉强。" }
+          ],
+          "note": "去别人家聚会，就算主人说不用带，带点饮料或甜点也很常见。"
+        },
+        {
+          "id": "s09-13",
+          "type": "hear",
+          "who": "同事",
+          "en": "A few of us are going to a baseball game Friday night. Want to come?",
+          "zh": "我们几个周五晚上去看棒球赛。你要一起来吗？",
+          "words": [
+            ["A few of us", "我们几个人"],
+            ["Want to come", "要不要一起来？省掉了 Do you"]
+          ],
+          "grammar": ["present-continuous-plan"]
+        },
+        {
+          "id": "s09-14",
+          "type": "say",
+          "en": "Oh, I wish I could, but I can't make it Friday.",
+          "zh": "哎，我也很想去，可惜周五去不了。",
+          "words": [
+            ["I wish I could", "我也很想（可惜不行），婉拒的客气开头"],
+            ["can't make it", "去不了、到不了场"]
+          ],
+          "grammar": ["softener"],
+          "chinglish": [
+            { "bad": "Sorry, I have no time on Friday.", "why": "直译“没时间”，听着像随口推脱；说 I can't make it 更自然客气。" },
+            { "bad": "I wish I can, but I can't go.", "why": "I wish 后面用 could，表示和事实相反的愿望。" }
+          ],
+          "alt": [
+            { "en": "Ah, I'd love to, but I already have plans that night.", "note": "说已经有安排，是最常见的婉拒理由，不用说是什么事。" }
+          ],
+          "sound": "can't 的 t 常吞掉，靠更长更重的元音和 can 区分"
+        },
+        {
+          "id": "s09-15",
+          "type": "say",
+          "en": "Can I take a rain check? I'd really like to come next time.",
+          "zh": "改天再约好吗？下次我真的很想去。",
+          "words": [
+            ["take a rain check", "改天再约；婉拒时表示下次还想去"]
+          ],
+          "grammar": ["can-i"],
+          "chinglish": [
+            { "bad": "Let's change another day.", "why": "直译“改天”，英语没这么说；说 take a rain check 或 another time。" }
+          ],
+          "alt": [
+            { "en": "Maybe another time? I'd really like to come.", "note": "更简单；后面补一句真想去，对方就知道不是敷衍。" }
+          ],
+          "note": "rain check 原指比赛因雨取消后补发的票，现在泛指“改天再约”。"
+        }
+      ]
+    },
+    {
+      "title": "临时改期",
+      "intro": "约好周四和朋友吃晚饭，你却临时有事。",
+      "sentences": [
+        {
+          "id": "s09-16",
+          "type": "say",
+          "en": "Hey, I'm so sorry, but something came up at work.",
+          "zh": "嘿，真不好意思，工作上临时有点事。",
+          "words": [
+            ["something came up", "临时有事；come up 表示事情突然冒出来"]
+          ],
+          "grammar": ["phrasal-verb", "past-simple"],
+          "chinglish": [
+            { "bad": "Sorry, I suddenly have something to do.", "why": "直译“突然有事”，美国人不这么说；临时有事固定说 something came up。" }
+          ],
+          "note": "不必说清是什么事，对方一般不会追问。"
+        },
+        {
+          "id": "s09-17",
+          "type": "say",
+          "en": "Could we push dinner to next week instead?",
+          "zh": "我们能不能把晚饭改到下周？",
+          "words": [
+            ["push dinner to", "把晚饭推到（某个时间）；push 表示往后挪"],
+            ["instead", "改成这样，代替原来的安排"]
+          ],
+          "grammar": ["polite-request"],
+          "chinglish": [
+            { "bad": "Can we delay our dinner to next week?", "why": "delay 多指被动地延误，比如航班晚点；主动改期说 push 或 move。" },
+            { "bad": "Could we postpone our dinner appointment?", "why": "postpone 偏正式；appointment 是看病、办事的预约，和朋友吃饭不用它。" }
+          ],
+          "alt": [
+            { "en": "Any chance we could do next week instead?", "note": "Any chance 开头更委婉；这里的 do 指“约这顿饭”。" }
+          ]
+        },
+        {
+          "id": "s09-18",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Oh, no worries! Things come up. How's Tuesday looking for you?",
+          "zh": "哦，没事！谁都会临时有事嘛。你周二怎么样？",
+          "words": [
+            ["no worries", "没关系、别在意"],
+            ["Things come up", "难免会有事，安慰对方的话"],
+            ["How's Tuesday looking", "周二怎么样？问对方那天的安排"]
+          ],
+          "grammar": ["fixed"]
+        },
+        {
+          "id": "s09-19",
+          "type": "say",
+          "en": "Tuesday's perfect. Same time, same place?",
+          "zh": "周二正好。还是老时间、老地方？",
+          "words": [
+            ["Same time, same place", "老时间、老地方"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "Old time, old place?", "why": "逐字直译“老时间老地方”，美国人听不懂；说 same time, same place。" }
+          ]
+        },
+        {
+          "id": "s09-20",
+          "type": "say",
+          "en": "Thanks for being so understanding.",
+          "zh": "谢谢你这么体谅我。",
+          "words": [
+            ["being so understanding", "这么体谅人；understanding 作形容词是“通情达理的”"]
+          ],
+          "grammar": ["gerund-infinitive"],
+          "chinglish": [
+            { "bad": "Thank you for your understanding.", "why": "像公司通知或客服用语；对朋友说 thanks for being so understanding。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "迟到碰面",
+      "intro": "周二晚上你赶去餐厅赴约，路上堵车了。",
+      "sentences": [
+        {
+          "id": "s09-21",
+          "type": "say",
+          "en": "Hey, I'm running about ten minutes late. Sorry!",
+          "zh": "嘿，我大概要晚十分钟到。抱歉！",
+          "words": [
+            ["running about ten minutes late", "大概要晚十分钟；run late 表示时间来不及了"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Sorry, I will be late for ten minutes.", "why": "晚多久不加 for，说 ten minutes late；口语常说 running late。" }
+          ],
+          "alt": [
+            { "en": "Sorry, I'll be there in about ten minutes.", "note": "直接说还要多久到，也很常见。" }
+          ],
+          "note": "要晚到就提前发消息说一声，美国人很看重这个。"
+        },
+        {
+          "id": "s09-22",
+          "type": "hear",
+          "who": "朋友",
+          "en": "No rush! I just got here myself. I'll grab us a table.",
+          "zh": "不着急！我也刚到。我先去找张桌子。",
+          "words": [
+            ["No rush", "不着急，慢慢来"],
+            ["just got here myself", "我自己也刚到；myself 强调“我也一样”"],
+            ["grab us a table", "给咱们找张桌子坐下"]
+          ],
+          "grammar": ["will-offer"]
+        },
+        {
+          "id": "s09-23",
+          "type": "say",
+          "en": "I'm here. Where are you sitting?",
+          "zh": "我到了。你坐在哪儿？",
+          "words": [
+            ["I'm here", "我到了；到约定地点时最常说"],
+            ["Where are you sitting", "你坐在哪儿？问此刻的情况用进行时"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "I arrived. Where do you sit?", "why": "“到了”说 I'm here；问现在坐哪儿要用进行时 are you sitting。" }
+          ],
+          "alt": [
+            { "en": "Okay, I'm here! Which table are you at?", "note": "直接问哪张桌子；坐在桌子旁用 at。" }
+          ]
+        },
+        {
+          "id": "s09-24",
+          "type": "hear",
+          "who": "朋友",
+          "en": "I'm all the way in the back, on the left.",
+          "zh": "我在最里面，左手边。",
+          "words": [
+            ["all the way in the back", "在最里面；all the way 强调“一直到头”"],
+            ["on the left", "在左手边"]
+          ],
+          "grammar": ["prep-time-place"]
+        },
+        {
+          "id": "s09-25",
+          "type": "say",
+          "en": "Sorry to keep you waiting. Traffic was crazy.",
+          "zh": "抱歉让你久等了。路上堵得要命。",
+          "words": [
+            ["Sorry to keep you waiting", "抱歉让你久等了"],
+            ["Traffic was crazy", "路上堵得厉害；crazy 口语里表示程度夸张"]
+          ],
+          "grammar": ["gerund-infinitive"],
+          "chinglish": [
+            { "bad": "Sorry to let you wait so long.", "why": "直译“让你等”；固定说法是 Sorry to keep you waiting。" },
+            { "bad": "The traffic jam was very serious.", "why": "serious 不用来说堵车；说 traffic was bad 或 crazy。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "多人聚餐",
+      "intro": "你和几个朋友约了周六聚餐，提前确认一下。",
+      "sentences": [
+        {
+          "id": "s09-26",
+          "type": "say",
+          "en": "Are we still on for Saturday? Who else is coming?",
+          "zh": "周六的安排还照旧吧？还有谁来？",
+          "words": [
+            ["still on for", "（约好的事）还照旧；on 表示安排仍然有效"],
+            ["Who else", "还有谁"]
+          ],
+          "grammar": ["present-continuous-plan"],
+          "chinglish": [
+            { "bad": "Do we still meet on Saturday?", "why": "一般现在时不用来确认约好的事；说 Are we still on 或 still meeting。" },
+            { "bad": "Who else are coming?", "why": "who 作主语时动词一般用单数，问好几个人也一样。" }
+          ],
+          "alt": [
+            { "en": "Still on for Saturday? Who's coming?", "note": "省掉 Are we，发消息时更常见。" }
+          ]
+        },
+        {
+          "id": "s09-27",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Yep! Mike, Sarah, and Dave are coming, so that's five of us.",
+          "zh": "对！迈克、莎拉和戴夫都来，所以一共五个人。",
+          "words": [
+            ["that's five of us", "我们一共五个人；数字加 of us 表示人数"]
+          ],
+          "grammar": ["present-continuous-plan"]
+        },
+        {
+          "id": "s09-28",
+          "type": "say",
+          "en": "Great. I'll make a reservation for five, then.",
+          "zh": "好，那我来订五个人的位子。",
+          "words": [
+            ["make a reservation for five", "订五个人的位子；for 后面直接跟人数"]
+          ],
+          "grammar": ["will-offer"],
+          "chinglish": [
+            { "bad": "I will order a table for five people.", "why": "order 是点菜、下单；订位说 make a reservation。" },
+            { "bad": "I'll book a table of five people.", "why": "几个人的位子用 for，不用 of；说 for five 就够了。" }
+          ],
+          "alt": [
+            { "en": "Nice. I'll book a table for five.", "note": "book a table 和 make a reservation 意思一样。" }
+          ]
+        },
+        {
+          "id": "s09-29",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Can we do seven-thirty? Dave doesn't get off work till seven.",
+          "zh": "能订七点半吗？戴夫七点才下班。",
+          "words": [
+            ["Can we do", "能不能定在……；do 指安排在某个时间"],
+            ["get off work", "下班"],
+            ["till seven", "直到七点；not ... till 表示“到……才”"]
+          ],
+          "grammar": ["phrasal-verb"]
+        },
+        {
+          "id": "s09-30",
+          "type": "say",
+          "en": "Seven-thirty it is. I'll text everyone once it's booked.",
+          "zh": "那就七点半。订好了我发消息告诉大家。",
+          "words": [
+            ["Seven-thirty it is", "那就七点半；X it is 表示就这么定了"],
+            ["once it's booked", "一订好就……；once 表示“一……就”"]
+          ],
+          "grammar": ["will-offer"],
+          "chinglish": [
+            { "bad": "OK, seven thirty. After I book successfully, I will tell everybody.", "why": "book successfully 直译“订成功”，不地道；用 once it's booked。" }
+          ],
+          "alt": [
+            { "en": "Okay, seven-thirty works. I'll let everyone know once it's booked.", "note": "let everyone know 是“告诉大家”，不限于发消息。" }
+          ],
+          "sound": "thirty 中间的 t 常念得像轻的 d"
+        }
+      ]
+    }
+  ]
+}

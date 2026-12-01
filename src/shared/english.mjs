@@ -33,6 +33,15 @@ export function normalizeEn(text) {
     .trim();
 }
 
+// 交给语音合成的文字。页面上照常显示，只有容易念错的写法换成念法：
+// 911 美国人一位一位地念 nine-one-one，语音合成可能念成 nine eleven。
+const SPOKEN_EN = [[/\b911\b/g, 'nine-one-one']];
+export function ttsTextEn(text) {
+  let t = String(text);
+  for (const [re, spoken] of SPOKEN_EN) t = t.replace(re, spoken);
+  return t;
+}
+
 export function sameAnswerEn(answer, reference) {
   return normalizeEn(answer) === normalizeEn(reference);
 }

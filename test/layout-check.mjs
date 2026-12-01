@@ -2,6 +2,7 @@
 // iPhone 的浏览器不会在两个“不许拆开的词”之间自动换行，电脑上的 Chromium 会，所以这里加一条
 // word-break: keep-all，让 Chromium 也只在明确允许的地方换行，模拟 iPhone 的情况。
 // 用法：npm run build && node test/layout-check.mjs
+//       英语课：npm run build:en && DIST=dist-en node test/layout-check.mjs
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import { readFileSync } from 'node:fs';
@@ -10,8 +11,9 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const url = pathToFileURL(join(root, 'dist', 'static.html')).href;
-const content = JSON.parse(readFileSync(join(root, 'dist', 'content.json'), 'utf8'));
+const dist = process.env.DIST || 'dist';
+const url = pathToFileURL(join(root, dist, 'static.html')).href;
+const content = JSON.parse(readFileSync(join(root, dist, 'content.json'), 'utf8'));
 const ids = content.scenes.flatMap(s => s.groups.flatMap(g => g.sentences.map(x => x.id)));
 const STRICT = '.ja, .ja * { word-break: keep-all !important; }';
 

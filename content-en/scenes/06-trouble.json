@@ -1,0 +1,493 @@
+{
+  "id": "s06",
+  "title": "遇到麻烦",
+  "stage": 1,
+  "newGrammar": [
+    {"id": "modal-perfect-guess", "title": "must have / might have + 过去分词", "explain": "推测过去发生的事：must have 是“肯定是”，might have 是“可能是”。I must have left it in the cab."}
+  ],
+  "groups": [
+    {
+      "title": "手机不见了",
+      "intro": "你发现手机不见了，朋友帮你一起找。",
+      "sentences": [
+        {
+          "id": "s06-01",
+          "type": "say",
+          "en": "Oh no, I can't find my phone anywhere.",
+          "zh": "糟了，我的手机到处都找不到。",
+          "words": [
+            ["can't find my phone anywhere", "到处都找不到；否定句里“到处”用 anywhere"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Oh no, I can't find my phone everywhere.", "why": "否定句里“到处”用 anywhere；用 everywhere 像是“不是处处都找得到”。" }
+          ],
+          "note": "说“到处都找过了”才用 everywhere：I've looked everywhere."
+        },
+        {
+          "id": "s06-02",
+          "type": "hear",
+          "who": "朋友",
+          "en": "When's the last time you had it?",
+          "zh": "你最后一次见到它是什么时候？",
+          "words": [
+            ["the last time you had it", "最后一次东西还在你手上；找东西时的常用问法"]
+          ],
+          "grammar": ["past-simple"],
+          "note": "回答可以说 I had it at lunch.（吃午饭的时候还在。）"
+        },
+        {
+          "id": "s06-03",
+          "type": "say",
+          "en": "I must have left it at the coffee shop.",
+          "zh": "我肯定是把它落在咖啡店了。",
+          "words": [
+            ["must have left it", "肯定是落下了；推测过去用 must have 加过去分词"]
+          ],
+          "grammar": ["modal-perfect-guess"],
+          "chinglish": [
+            { "bad": "I must left it at the coffee shop.", "why": "推测过去的事用 must have 加过去分词，must 后面不能直接跟过去式。" }
+          ],
+          "alt": [
+            { "en": "I bet I left it at the coffee shop.", "note": "I bet 是“我敢说、八成是”，更口语。" }
+          ]
+        },
+        {
+          "id": "s06-04",
+          "type": "say",
+          "en": "Hi, did anyone turn in a phone? It's black, with a clear case.",
+          "zh": "你好，有没有人交上来一部手机？黑色的，套着透明手机壳。",
+          "words": [
+            ["turn in", "上交（捡到的东西）"],
+            ["clear case", "透明手机壳；clear 就是透明"]
+          ],
+          "grammar": ["past-simple", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "Did anyone pick up a phone here?", "why": "pick up 只是“拿起来”，还可能听成接电话；问有没有人交给店里，用 turn in。" },
+            { "bad": "It has a transparent shell.", "why": "手机壳叫 case，shell 是贝壳、外壳；“透明”口语常说 clear。" }
+          ],
+          "note": "可以再补充一个特征，比如锁屏图片，方便店员确认。"
+        },
+        {
+          "id": "s06-05",
+          "type": "hear",
+          "who": "店员",
+          "en": "Let me check our lost and found. Is this the one?",
+          "zh": "我去失物招领那儿看看。是这部吗？",
+          "words": [
+            ["lost and found", "失物招领处；店里常是柜台后面的一个箱子"],
+            ["Is this the one", "是这个吗？the one 指你要找的那个"]
+          ],
+          "grammar": [],
+          "note": "找到了就说 Yes, that's it! Thank you so much!"
+        }
+      ]
+    },
+    {
+      "title": "包被偷了",
+      "intro": "你的包被偷了，你去附近的警察局报案。",
+      "sentences": [
+        {
+          "id": "s06-06",
+          "type": "say",
+          "en": "Hi, I'd like to report a stolen bag.",
+          "zh": "你好，我来报案，我的包被偷了。",
+          "words": [
+            ["report a stolen bag", "报案说包被偷；report 后面直接接被偷的东西"]
+          ],
+          "grammar": ["would-like"],
+          "chinglish": [
+            { "bad": "I want to report a case.", "why": "report a case 是词典里“报案”的直译，美国人不这么说；直接 report 被偷的东西。" }
+          ],
+          "alt": [
+            { "en": "Hi, my bag got stolen. I need to file a report.", "note": "got stolen 更口语；file a report 是正式报案。" }
+          ],
+          "note": "不紧急的报案一般不打 911，可以打当地警察局的非紧急电话，或者直接去。"
+        },
+        {
+          "id": "s06-07",
+          "type": "hear",
+          "who": "警察",
+          "en": "Okay. Why don't you tell me what happened?",
+          "zh": "好的。你跟我说说是怎么回事吧。",
+          "words": [
+            ["Why don't you", "你……吧；委婉地请对方做事，不是在问为什么"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s06-08",
+          "type": "say",
+          "en": "I was eating lunch outside, and when I turned around, my bag was gone.",
+          "zh": "我刚才在外面吃午饭，一转身，包就不见了。",
+          "words": [
+            ["turned around", "转身"],
+            ["was gone", "不见了；东西没了用 be gone"]
+          ],
+          "grammar": ["past-continuous", "past-simple"],
+          "chinglish": [
+            { "bad": "When I turned around, my bag was disappeared.", "why": "disappear 没有被动，不说 was disappeared；“不见了”说 was gone。" }
+          ],
+          "alt": [
+            { "en": "Someone took my bag while I was eating lunch outside.", "note": "先说结果，再交代当时在做什么，同样自然。" }
+          ],
+          "note": "讲经过时，先用过去进行时交代背景，再用过去时说突然发生的事。"
+        },
+        {
+          "id": "s06-09",
+          "type": "hear",
+          "who": "警察",
+          "en": "Alright, I'll take a report. Here's your case number. Hang on to that.",
+          "zh": "好，我给你登记报案。这是案件编号，收好。",
+          "words": [
+            ["take a report", "（警察）受理报案、做记录"],
+            ["case number", "案件编号，之后查进度、理赔常会用到"],
+            ["Hang on to that", "留好、别弄丢；hang on to 是“保留”"]
+          ],
+          "grammar": ["will-offer", "phrasal-verb"]
+        },
+        {
+          "id": "s06-10",
+          "type": "say",
+          "en": "Thanks. Could I get a copy of the report? I need it for my insurance.",
+          "zh": "谢谢。能给我一份报案记录吗？我要拿去给保险公司。",
+          "words": [
+            ["a copy of the report", "一份报案记录（的副本）"],
+            ["for my insurance", "给保险公司用；理赔常要报案证明"]
+          ],
+          "grammar": ["would-like"],
+          "chinglish": [
+            { "bad": "Can you give me a proof? The insurance company needs it.", "why": "proof 太笼统，也不能加 a；要的是报案记录：a copy of the report。" }
+          ],
+          "note": "护照也丢了的话，还要尽快联系中国驻美使领馆补办证件。"
+        }
+      ]
+    },
+    {
+      "title": "药店买药",
+      "intro": "你感冒了，去药店请药剂师推荐药。",
+      "sentences": [
+        {
+          "id": "s06-11",
+          "type": "say",
+          "en": "Hi, do you have anything for a sore throat and a runny nose?",
+          "zh": "你好，有没有治嗓子疼和流鼻涕的药？",
+          "words": [
+            ["anything for", "有没有治……的（药）；药店里最常用的问法"],
+            ["sore throat", "嗓子疼"],
+            ["runny nose", "流鼻涕；runny 是“流水的”"]
+          ],
+          "grammar": ["articles"],
+          "chinglish": [
+            { "bad": "Do you have medicine for throat pain and running nose?", "why": "嗓子疼是 a sore throat，流鼻涕是 a runny nose，不是 running。" }
+          ],
+          "note": "别的症状：a headache（头疼）、a fever（发烧）、a cough（咳嗽）。"
+        },
+        {
+          "id": "s06-12",
+          "type": "hear",
+          "who": "药剂师",
+          "en": "Yeah, this one works pretty well. Are you allergic to any medications?",
+          "zh": "有，这个效果挺好的。你对什么药过敏吗？",
+          "words": [
+            ["works pretty well", "效果挺好；药管用说 work"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s06-13",
+          "type": "say",
+          "en": "Yes, I'm allergic to aspirin. Is this one okay for me?",
+          "zh": "有，我对阿司匹林过敏。这个我能吃吗？",
+          "words": [
+            ["I'm allergic to", "我对……过敏；介词用 to"],
+            ["okay for me", "我（用）没问题吧"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "I'm allergy to aspirin.", "why": "allergy 是名词；“对……过敏”要用形容词：I'm allergic to。" }
+          ],
+          "note": "没有过敏就说 Not that I know of.（据我所知没有。）",
+          "sound": "aspirin 口语常念成两个音节：AS-prin"
+        },
+        {
+          "id": "s06-14",
+          "type": "hear",
+          "who": "药剂师",
+          "en": "You should be fine. There's no aspirin in this one.",
+          "zh": "应该没问题。这个药里没有阿司匹林。",
+          "words": [
+            ["You should be fine", "应该没问题；should 在这里表示推测"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s06-15",
+          "type": "say",
+          "en": "Great. Does it make you drowsy? I have to drive later.",
+          "zh": "太好了。这个吃了会犯困吗？我待会儿还要开车。",
+          "words": [
+            ["make you drowsy", "让人犯困；药品说明上常见 drowsy"]
+          ],
+          "grammar": ["modal-should"],
+          "chinglish": [
+            { "bad": "Will I feel sleepy after eating it?", "why": "吃药用 take，不用 eat；问会不会犯困，常说 Does it make you drowsy?" }
+          ],
+          "alt": [
+            { "en": "Is this the non-drowsy kind?", "note": "美国药盒上常印 non-drowsy（不犯困），可以直接这么问。" }
+          ],
+          "sound": "drowsy 的 ow 和 how 的元音一样"
+        }
+      ]
+    },
+    {
+      "title": "去诊所看病",
+      "intro": "感冒一直不好，你去一家急诊诊所看病。",
+      "sentences": [
+        {
+          "id": "s06-16",
+          "type": "say",
+          "en": "Hi, I don't have an appointment. Can I still see a doctor today?",
+          "zh": "你好，我没有预约。今天还能看医生吗？",
+          "words": [
+            ["have an appointment", "有预约；看病、理发的预约叫 appointment"],
+            ["see a doctor", "看医生；看病一般说 see a doctor"]
+          ],
+          "grammar": ["can-i"],
+          "chinglish": [
+            { "bad": "Hello, I want to register.", "why": "“挂号”直译成 register，听着像注册登记；在美国诊所直接说想看医生就行。" },
+            { "bad": "I didn't make a reservation.", "why": "reservation 用于餐厅、酒店；看病、理发的预约叫 appointment。" }
+          ],
+          "alt": [
+            { "en": "Hi, do you take walk-ins?", "note": "walk-in 指没预约直接来的人；问诊所接不接，很常用。" }
+          ],
+          "note": "美国的急诊诊所（urgent care）一般不用预约，但可能要等一阵。"
+        },
+        {
+          "id": "s06-17",
+          "type": "hear",
+          "who": "前台",
+          "en": "No problem. Can you fill out this form? And I'll need to see your ID and insurance card.",
+          "zh": "没问题。请填一下这张表。另外我需要看一下你的证件和保险卡。",
+          "words": [
+            ["fill out this form", "填表；美式说 fill out"],
+            ["insurance card", "医疗保险卡"]
+          ],
+          "grammar": ["polite-request", "phrasal-verb"]
+        },
+        {
+          "id": "s06-18",
+          "type": "say",
+          "en": "I only have travel insurance. Can I pay out of pocket and get reimbursed later?",
+          "zh": "我只有旅行保险。能先自己付钱，之后再报销吗？",
+          "words": [
+            ["pay out of pocket", "自己掏钱付，不走保险"],
+            ["get reimbursed", "拿到报销的钱；get 加过去分词表示“被……”"]
+          ],
+          "grammar": ["can-i"],
+          "chinglish": [
+            { "bad": "Can I pay by myself first and reimburse later?", "why": "reimburse 是“把钱还给别人”，还钱的是保险公司；你拿回钱说 get reimbursed。" }
+          ],
+          "note": "能不能直接用保险、要留哪些单据，以诊所和保险公司说的为准。",
+          "sound": "reimbursed 重音在 burse 上：re-im-BURSED"
+        },
+        {
+          "id": "s06-19",
+          "type": "hear",
+          "who": "医生",
+          "en": "So, what's going on? How long have you been feeling sick?",
+          "zh": "说说怎么了？不舒服多久了？",
+          "words": [
+            ["what's going on", "怎么了；医生开场常这么问"],
+            ["How long have you been", "……多久了；问持续到现在的时间"]
+          ],
+          "grammar": ["present-perfect-continuous"]
+        },
+        {
+          "id": "s06-20",
+          "type": "say",
+          "en": "I've had a fever and a bad cough since Tuesday.",
+          "zh": "我从星期二开始发烧，还咳得很厉害。",
+          "words": [
+            ["I've had a fever", "一直在发烧；持续到现在用现在完成时"],
+            ["a bad cough", "咳得厉害；bad 形容病得厉害"],
+            ["since Tuesday", "从星期二到现在；since 接开始的时间点"]
+          ],
+          "grammar": ["present-perfect"],
+          "chinglish": [
+            { "bad": "I have a fever since Tuesday.", "why": "从过去持续到现在的状态要用现在完成时 I've had，不能用 I have。" },
+            { "bad": "My cough is very serious.", "why": "serious 偏向“病情严重、危险”；日常说咳得厉害，用 a bad cough。" }
+          ],
+          "alt": [
+            { "en": "I've been running a fever since Tuesday.", "note": "run a fever 是“发烧”的口语说法，常用进行时。" }
+          ],
+          "note": "把 since 后面换成开始的时间就行：since yesterday、since last night。"
+        }
+      ]
+    },
+    {
+      "title": "扭伤了脚",
+      "intro": "你在公园散步时扭了脚，向路人求助。",
+      "sentences": [
+        {
+          "id": "s06-21",
+          "type": "say",
+          "en": "Excuse me, could you help me? I think I twisted my ankle.",
+          "zh": "不好意思，能帮我一下吗？我好像把脚踝扭了。",
+          "words": [
+            ["twisted my ankle", "扭了脚踝；扭到脚，英语说扭到 ankle"]
+          ],
+          "grammar": ["polite-request", "past-simple"],
+          "chinglish": [
+            { "bad": "Excuse me, can you help me a favor?", "why": "把 help me 和 do me a favor 混在一起了，二选一。" }
+          ],
+          "alt": [
+            { "en": "Sorry, could you give me a hand? I think I twisted my ankle.", "note": "give me a hand 是“帮把手”，口语很常用。" }
+          ]
+        },
+        {
+          "id": "s06-22",
+          "type": "hear",
+          "who": "路人",
+          "en": "Oh no! Can you put any weight on it?",
+          "zh": "哎呀！那只脚还能踩地吗？",
+          "words": [
+            ["put any weight on it", "（脚）能不能踩地、受力"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s06-23",
+          "type": "say",
+          "en": "Not really. Could you help me over to that bench?",
+          "zh": "不太行。你能扶我到那边的长椅上吗？",
+          "words": [
+            ["Not really", "不太行；比直接说 No 委婉"],
+            ["help me over to", "扶我过去到……"]
+          ],
+          "grammar": ["polite-request"],
+          "chinglish": [
+            { "bad": "Not really. Can you support me to that chair?", "why": "support 不能接“到哪儿”；扶人过去说 help me over to，长椅叫 bench。" }
+          ],
+          "alt": [
+            { "en": "Not really. Can I lean on you for a sec?", "note": "lean on 是“扶着、靠着”；for a sec 是“一下下”，很口语。" }
+          ]
+        },
+        {
+          "id": "s06-24",
+          "type": "hear",
+          "who": "路人",
+          "en": "Of course. Do you want me to call 911, or is there someone I can call for you?",
+          "zh": "当然。要我帮你打911吗？还是帮你打给什么人？",
+          "words": [
+            ["Do you want me to", "要我……吗？主动提出帮忙的说法"],
+            ["someone I can call for you", "我能替你打电话联系的人"]
+          ],
+          "grammar": [],
+          "note": "有人昏倒、呼吸困难、大量出血这类紧急情况，直接打 911。",
+          "sound": "911 读作 nine-one-one，一位一位地念"
+        },
+        {
+          "id": "s06-25",
+          "type": "say",
+          "en": "No, it's not that serious. I just need to sit down for a minute.",
+          "zh": "不用，没那么严重。我坐一会儿就好。",
+          "words": [
+            ["not that serious", "没那么严重；that 在这里是“那么”"],
+            ["for a minute", "一会儿；不是真的一分钟"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "No, I sit for a while is OK.", "why": "照“坐一会儿就好”直译，一句里有两个谓语；说 I just need to sit down。" }
+          ],
+          "alt": [
+            { "en": "No, I'm okay. I just need a minute.", "note": "I just need a minute 是“缓一下就好”，很常用。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "卡和手机出状况",
+      "intro": "你在咖啡店结账时卡刷不了，手机也快没电了。",
+      "sentences": [
+        {
+          "id": "s06-26",
+          "type": "hear",
+          "who": "收银员",
+          "en": "Hmm, it's saying your card was declined.",
+          "zh": "嗯，显示你的卡被拒了。",
+          "words": [
+            ["it's saying", "（屏幕、机器上）显示"],
+            ["was declined", "（卡）被拒，刷不了"]
+          ],
+          "grammar": [],
+          "note": "在国外刷卡被拒，有时是银行出于安全拦下了交易，可以打电话问银行。"
+        },
+        {
+          "id": "s06-27",
+          "type": "say",
+          "en": "That's weird. Could you try running it again?",
+          "zh": "奇怪。能再刷一次试试吗？",
+          "words": [
+            ["That's weird", "真奇怪；口语里比 strange 常用"],
+            ["try running it again", "再刷一次试试；刷卡说 run"]
+          ],
+          "grammar": ["polite-request", "gerund-infinitive"],
+          "chinglish": [
+            { "bad": "Please brush my card again.", "why": "刷卡不是 brush（用刷子刷）；说 run it 或 swipe it again。" }
+          ],
+          "alt": [
+            { "en": "That's weird. Can you try it one more time?", "note": "one more time 就是“再一次”，同样常用。" }
+          ],
+          "note": "刷卡也说 swipe；插卡是 insert，碰一下付款是 tap。"
+        },
+        {
+          "id": "s06-28",
+          "type": "hear",
+          "who": "收银员",
+          "en": "Same thing, sorry. Do you have another card you want to try?",
+          "zh": "还是不行，不好意思。你还有别的卡要试试吗？",
+          "words": [
+            ["Same thing", "还是一样；结果没变"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s06-29",
+          "type": "say",
+          "en": "Here, try this one instead. Sorry about that.",
+          "zh": "给，换这张试试吧。不好意思啊。",
+          "words": [
+            ["try this one instead", "换这张试试；instead 表示“换成”"],
+            ["Sorry about that", "不好意思；为小麻烦随口道歉"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Use this one to try.", "why": "照“用这张试试”的语序直译，很别扭；说 try this one 就行。" },
+            { "bad": "Sorry to give you so much trouble.", "why": "照“给你添麻烦了”直译，太郑重；这种小事随口说 Sorry about that。" }
+          ]
+        },
+        {
+          "id": "s06-30",
+          "type": "say",
+          "en": "Also, my phone's about to die. Is there an outlet I could use?",
+          "zh": "还有，我手机快没电了。这儿有插座能用一下吗？",
+          "words": [
+            ["about to die", "快没电了；die 口语指电量耗尽"],
+            ["outlet", "墙上的插座，美式说法"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "My phone is out of electricity.", "why": "electricity 是电力、供电；手机没电说 my phone's dead。" },
+            { "bad": "Is there a socket I can use?", "why": "美国人管墙上的插座叫 outlet，socket 多是英式说法。" }
+          ],
+          "alt": [
+            { "en": "Is there anywhere I can charge my phone? It's almost dead.", "note": "不确定有没有插座时这样问；almost dead 就是快没电。" }
+          ],
+          "note": "口语里插座也常叫 plug：Is there a plug around here?",
+          "sound": "about to 口语里常连读，听起来像 abouta"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "id": "s05",
+  "title": "交通出行",
+  "stage": 1,
+  "groups": [
+    {
+      "title": "坐网约车",
+      "intro": "你在西雅图用手机叫了一辆 Uber，车刚到。",
+      "sentences": [
+        {
+          "id": "s05-01",
+          "type": "say",
+          "en": "Hi, who are you here to pick up?",
+          "zh": "你好，你是来接谁的？",
+          "words": [
+            ["here to pick up", "来接（某人）；pick up 指开车去接人"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "Hello, who do you come to pick up?", "why": "问的是眼下这一趟，不用一般现在时；要说 are you here to pick up。" },
+            { "bad": "Is this my car?", "why": "有点含糊，像在问车归不归你；跟司机核对一般说 Are you my Uber?" }
+          ],
+          "alt": [
+            { "en": "Hi, who are you picking up?", "note": "用进行时问，意思一样，也很常用。" }
+          ],
+          "note": "为了安全，先让司机说出你的名字，再核对车牌和车型。"
+        },
+        {
+          "id": "s05-02",
+          "type": "hear",
+          "who": "司机",
+          "en": "Lin? Hop in. Headed to the Hilton downtown?",
+          "zh": "是林吗？上车吧。去市中心的希尔顿，对吧？",
+          "words": [
+            ["Hop in", "上车吧，口语，语气轻松"],
+            ["Headed to", "去……；前面省略了 Are you"]
+          ],
+          "grammar": [],
+          "note": "目的地不对就当场纠正，用 Actually, it's... 开头比较客气。"
+        },
+        {
+          "id": "s05-03",
+          "type": "say",
+          "en": "Would you mind turning on the AC? It's a little warm back here.",
+          "zh": "能麻烦你开一下空调吗？后座有点热。",
+          "words": [
+            ["Would you mind turning on", "麻烦你打开……好吗？mind 后面接 -ing"],
+            ["the AC", "空调，读 A-C，是 air conditioning 的缩写"],
+            ["back here", "（我）这后面，坐后座时说"]
+          ],
+          "grammar": ["polite-request", "gerund-infinitive"],
+          "chinglish": [
+            { "bad": "Can you open the air conditioner?", "why": "开空调用 turn on，open 是打开门窗、盖子；空调口语一般说 AC。" }
+          ],
+          "alt": [
+            { "en": "Could you turn on the AC? It's kind of warm back here.", "note": "Could you 也很客气，比 Would you mind 稍直接一点。" }
+          ],
+          "note": "对方回答 Not at all 或 Sure 都是“没问题”，别理解反了。"
+        },
+        {
+          "id": "s05-04",
+          "type": "hear",
+          "who": "司机",
+          "en": "Traffic's pretty bad on the freeway, so I'm gonna take side streets.",
+          "zh": "高速上挺堵的，我走小路吧。",
+          "words": [
+            ["Traffic's pretty bad", "路上挺堵；堵车常说 traffic is bad"],
+            ["freeway", "高速公路，美国西部常这么叫"],
+            ["take side streets", "走小路，绕开大路"]
+          ],
+          "grammar": ["going-to"],
+          "sound": "gonna 就是 going to，说快了连成一个词"
+        },
+        {
+          "id": "s05-05",
+          "type": "say",
+          "en": "You can just drop me off here. I'll walk the rest of the way.",
+          "zh": "在这儿放我下来就行。剩下的路我走过去。",
+          "words": [
+            ["drop me off", "让我下车；drop off 指开车把人送到、放下"],
+            ["the rest of the way", "剩下的一段路"]
+          ],
+          "grammar": ["phrasal-verb", "will-offer"],
+          "chinglish": [
+            { "bad": "You can put me down here.", "why": "直译“放我下来”；put me down 是“贬低我”或“把抱着的我放下”。" },
+            { "bad": "I want to get off here.", "why": "下小汽车说 get out，get off 用于公交、地铁、飞机；I want 也偏直接。" }
+          ],
+          "alt": [
+            { "en": "Right here is fine, thanks.", "note": "最简短的说法，快到时一说，司机就会靠边停。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "坐地铁",
+      "intro": "你在纽约时代广场，要坐地铁去博物馆。",
+      "sentences": [
+        {
+          "id": "s05-06",
+          "type": "say",
+          "en": "Hi, how do I add money to this card?",
+          "zh": "你好，这张卡怎么充值？",
+          "words": [
+            ["add money to", "往（卡里）充钱；美国人一般不说 recharge"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Hello, how to recharge this card?", "why": "How to 不能单独当问句用；“充值”美国人说 add money 或 put money on。" },
+            { "bad": "Hi, how do I top up this card?", "why": "top up 是英式说法，美国人听得懂，但更常说 add money 或 reload。" }
+          ],
+          "alt": [
+            { "en": "How do I put more money on this card?", "note": "put money on a card 也很常用，意思一样。" }
+          ],
+          "note": "很多地方进站也可以直接刷手机或银行卡，各地不一样，看站里的说明。"
+        },
+        {
+          "id": "s05-07",
+          "type": "hear",
+          "who": "站务员",
+          "en": "Just use one of those machines over there. It'll walk you through it.",
+          "zh": "用那边的机器就行，它会一步步告诉你怎么弄。",
+          "words": [
+            ["walk you through it", "一步步带你操作；walk sb through 指手把手指导"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "note": "walk you through 也常用在人身上：I'll walk you through it. 我一步步教你。"
+        },
+        {
+          "id": "s05-08",
+          "type": "say",
+          "en": "Which train do I take to get to the Met?",
+          "zh": "去大都会艺术博物馆要坐哪条线？",
+          "words": [
+            ["Which train do I take", "坐哪趟车；纽约人说 the 7 train 指 7 号线"],
+            ["to get to", "去到……，问路时常用"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Which subway should I sit to go to the Met?", "why": "“坐”车用 take，sit 只表示坐下这个动作。" },
+            { "bad": "Which number line goes to the Met?", "why": "直译“几号线”；问 Which train 或 Which line 就行。" }
+          ],
+          "note": "大都会艺术博物馆，当地人简称 the Met。"
+        },
+        {
+          "id": "s05-09",
+          "type": "hear",
+          "who": "路人",
+          "en": "Take the 7 to Grand Central, then switch to the uptown 4 or 5.",
+          "zh": "坐 7 号线到中央车站，然后换往上城方向的 4 号或 5 号线。",
+          "words": [
+            ["switch to", "换乘……；比 transfer 更口语"],
+            ["uptown", "（曼哈顿）往北的方向；往南是 downtown"]
+          ],
+          "grammar": [],
+          "note": "纽约很多地铁站，上城和下城方向的入口是分开的，进站前看清楚。"
+        },
+        {
+          "id": "s05-10",
+          "type": "say",
+          "en": "Does this train stop at 86th Street?",
+          "zh": "这趟车在 86 街停吗？",
+          "words": [
+            ["Does this train stop at", "这趟车停不停……站；分快慢车的线路要问清"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Will this subway arrive 86th Street?", "why": "arrive 后面要加 at；问停不停某站，直接用 stop at。" }
+          ],
+          "note": "纽约有些线分快车（express）和慢车（local），快车不是每站都停。",
+          "sound": "86th 读 eighty-sixth，结尾的 th 别吞掉"
+        }
+      ]
+    },
+    {
+      "title": "坐公交",
+      "intro": "你在芝加哥坐公交车去海军码头。",
+      "sentences": [
+        {
+          "id": "s05-11",
+          "type": "say",
+          "en": "Hi, does this bus go to Navy Pier?",
+          "zh": "你好，这趟车到海军码头吗？",
+          "words": [
+            ["does this bus go to", "这趟车去不去……，上车前问司机"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Hello, does this bus go to Navy Pier or not?", "why": "直译“去不去”；加 or not 听着像不耐烦、在质问。" }
+          ],
+          "alt": [
+            { "en": "Is this the right bus for Navy Pier?", "note": "问“去……是不是坐这趟”，同样常用。" }
+          ],
+          "note": "车头的屏幕上一般会显示线路和终点，拿不准就问司机。"
+        },
+        {
+          "id": "s05-12",
+          "type": "hear",
+          "who": "司机",
+          "en": "Yep, hop on. Just tap your card right there.",
+          "zh": "对，上来吧。在那儿刷一下卡就行。",
+          "words": [
+            ["hop on", "上车（公交、火车），口语"],
+            ["tap your card", "刷卡；tap 是把卡贴一下"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "note": "上公交说 get on 或 hop on，上小汽车说 get in 或 hop in。"
+        },
+        {
+          "id": "s05-13",
+          "type": "say",
+          "en": "Could you let me know when we get to Navy Pier?",
+          "zh": "到海军码头的时候，能跟我说一声吗？",
+          "words": [
+            ["let me know", "告诉我一声，口语常用"],
+            ["when we get to", "到……的时候；从句用一般现在时"]
+          ],
+          "grammar": ["polite-request"],
+          "chinglish": [
+            { "bad": "Please tell me when arrive Navy Pier.", "why": "漏了主语 we，arrive 后面还少了 at；口语常说 let me know。" },
+            { "bad": "Can you remind me when we will arrive at Navy Pier?", "why": "when 从句说将来也用一般现在时，不加 will。" }
+          ],
+          "note": "司机忙起来可能会忘，自己也留意一下站名。",
+          "sound": "let me 口语常连读成 lemme"
+        },
+        {
+          "id": "s05-14",
+          "type": "say",
+          "en": "Excuse me, do I get off here for Navy Pier?",
+          "zh": "不好意思，去海军码头是在这站下吗？",
+          "words": [
+            ["get off here", "在这站下车"],
+            ["for Navy Pier", "去海军码头的；for 表示要去的地方"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "Excuse me, should I get down here to go to Navy Pier?", "why": "“下车”说 get off，get down 是蹲下、趴下或从高处下来。" },
+            { "bad": "Is this the Navy Pier station?", "why": "公交车站叫 stop，station 指火车站、地铁站。" }
+          ],
+          "alt": [
+            { "en": "Is this the stop for Navy Pier?", "note": "问“这是不是去……的那站”，同样常用。" }
+          ]
+        },
+        {
+          "id": "s05-15",
+          "type": "hear",
+          "who": "旁边的乘客",
+          "en": "Not yet, it's the next one. Pull the cord so the driver knows to stop.",
+          "zh": "还没到，是下一站。拉一下那根绳，司机就知道要停了。",
+          "words": [
+            ["Pull the cord", "拉一下窗边的绳子，示意要下车"],
+            ["knows to stop", "know to do 表示“知道该做……”"]
+          ],
+          "grammar": [],
+          "note": "美国公交不一定每站都停，要下车得提前拉绳或按按钮。"
+        }
+      ]
+    },
+    {
+      "title": "步行问路",
+      "intro": "你在街上找图书馆，有点迷路了。",
+      "sentences": [
+        {
+          "id": "s05-16",
+          "type": "say",
+          "en": "Excuse me, I'm a little lost. Do you know where the public library is?",
+          "zh": "不好意思，我有点迷路了。你知道公共图书馆在哪儿吗？",
+          "words": [
+            ["I'm a little lost", "我有点迷路了；lost 当形容词，表示状态"],
+            ["Do you know where", "你知道……在哪儿吗？后面用陈述语序"]
+          ],
+          "grammar": ["indirect-question", "softener"],
+          "chinglish": [
+            { "bad": "Excuse me, I lost my way.", "why": "lose my way 偏书面；口语说 I'm lost 或 I got lost。" },
+            { "bad": "Do you know where is the public library?", "why": "do you know 后面用陈述语序：where the library is。" }
+          ]
+        },
+        {
+          "id": "s05-17",
+          "type": "hear",
+          "who": "路人",
+          "en": "Oh, it's a bit of a walk from here. Maybe fifteen minutes or so.",
+          "zh": "哦，从这儿走过去有点远，大概十五分钟吧。",
+          "words": [
+            ["a bit of a walk", "要走一阵子，委婉地说“有点远”"],
+            ["or so", "左右、大概"]
+          ],
+          "grammar": [],
+          "note": "如果对方说 It's just around the corner，就是拐个弯就到。"
+        },
+        {
+          "id": "s05-18",
+          "type": "say",
+          "en": "That's OK, I don't mind walking. Which way do I go?",
+          "zh": "没事，我不介意走路。往哪边走？",
+          "words": [
+            ["I don't mind walking", "我不介意走路；mind 后面接 -ing"],
+            ["Which way", "哪个方向，往哪边"]
+          ],
+          "grammar": ["gerund-infinitive"],
+          "chinglish": [
+            { "bad": "It's OK, I don't mind to walk.", "why": "mind 后面要接 -ing，不能接 to do。" },
+            { "bad": "Which direction should I go to?", "why": "这里 go 后面不加 to；问方向口语常说 Which way，比 direction 随意。" }
+          ]
+        },
+        {
+          "id": "s05-19",
+          "type": "hear",
+          "who": "路人",
+          "en": "Go straight and take a left at the church. It's the big stone building across from the park. You can't miss it.",
+          "zh": "一直往前走，到教堂那儿左转。公园对面那栋很大的石头楼就是，很好找。",
+          "words": [
+            ["take a left", "左转，比 turn left 更口语"],
+            ["at the church", "在教堂那儿；在某个地点转弯用 at"],
+            ["across from", "在……对面"],
+            ["You can't miss it", "你不会错过的，就是“很好找”"]
+          ],
+          "grammar": ["prep-time-place", "fixed"]
+        },
+        {
+          "id": "s05-20",
+          "type": "say",
+          "en": "Got it. So left at the church, and it's across from the park?",
+          "zh": "明白了。就是在教堂那儿左转，然后在公园对面，对吧？",
+          "words": [
+            ["Got it", "明白了，口语里比 I understand 常用"],
+            ["So left at the church", "就是在教堂左转；口语确认时常省掉动词"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "I understand. Turn left in the church, and it's in the opposite of the park?", "why": "转弯用 at；“对面”说 across from，in the opposite of 不对。" }
+          ],
+          "alt": [
+            { "en": "Okay, so I turn left at the church, and it's right across from the park?", "note": "说成完整的句子来确认，也很自然。" }
+          ],
+          "note": "把路线复述一遍，说错了对方会帮你纠正。"
+        }
+      ]
+    },
+    {
+      "title": "租车",
+      "intro": "你到租车公司的柜台，取提前订好的车。",
+      "sentences": [
+        {
+          "id": "s05-21",
+          "type": "say",
+          "en": "Hi, I'm picking up a car. It should be under Lin.",
+          "zh": "你好，我来取车。应该是用林这个名字订的。",
+          "words": [
+            ["picking up a car", "取（租的）车；进行时表示“我来办这件事”"],
+            ["should be under Lin", "应该在林的名下；should 表示推测，预订人名字用 under"]
+          ],
+          "grammar": ["present-continuous-plan", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "Hello, I come to take my car.", "why": "直译“我来取车”；take my car 像车本来是你的，取租的车说 pick up。" }
+          ],
+          "alt": [
+            { "en": "Hi, I have a car reserved under Lin.", "note": "have a car reserved 是“有一辆订好的车”，柜台常听到。" }
+          ]
+        },
+        {
+          "id": "s05-22",
+          "type": "hear",
+          "who": "柜台人员",
+          "en": "Okay. Do you want to add insurance, or are you covered through your credit card?",
+          "zh": "好的。要加保险吗？还是你的信用卡已经带保险了？",
+          "words": [
+            ["add insurance", "加购保险"],
+            ["are you covered through", "你是不是已经通过……有了保险；be covered 指有保障"]
+          ],
+          "grammar": [],
+          "note": "信用卡带不带租车保险、保哪些，各家规定不同，出发前问清楚。"
+        },
+        {
+          "id": "s05-23",
+          "type": "say",
+          "en": "I'm not sure. What exactly does your insurance cover?",
+          "zh": "我不太确定。你们的保险具体保哪些？",
+          "words": [
+            ["What exactly", "具体是什么；exactly 放在疑问词后面"],
+            ["cover", "（保险）保……，负责赔"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "I'm not sure. What is the range of your insurance?", "why": "直译“保险范围”，range 不这么用；问保什么直接用动词 cover。" }
+          ],
+          "alt": [
+            { "en": "I'm not sure. Can you tell me what it covers?", "note": "用间接问句，语气更软；what it covers 是陈述语序。" }
+          ],
+          "note": "条款听不懂，可以请对方说慢一点，或者要一份书面说明。"
+        },
+        {
+          "id": "s05-24",
+          "type": "say",
+          "en": "Do I need to bring it back with a full tank?",
+          "zh": "还车的时候需要把油加满吗？",
+          "words": [
+            ["bring it back", "把（车）还回来"],
+            ["with a full tank", "油箱是满的；tank 指油箱"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "Do I need to fill the oil when I return it?", "why": "汽车的油美国人说 gas，oil 是机油；加满说 fill it up。" }
+          ],
+          "alt": [
+            { "en": "Do I have to fill it up before I return it?", "note": "fill it up 就是加满油，同样常用。" }
+          ],
+          "note": "没加满会怎么收费，以租车公司说的为准。"
+        },
+        {
+          "id": "s05-25",
+          "type": "say",
+          "en": "Can I drop it off at a different location?",
+          "zh": "我能在别的网点还车吗？",
+          "words": [
+            ["drop it off", "还车；drop off 指把东西送到、放下"],
+            ["a different location", "别的门店、网点；连锁店的分店叫 location"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "Can I return the car in other place?", "why": "place 可数，要说 another place；连锁门店一般叫 location，介词用 at。" }
+          ],
+          "note": "异地还车可能要另外收费，最好订车时就问清楚。"
+        }
+      ]
+    },
+    {
+      "title": "坐火车",
+      "intro": "你在费城坐 Amtrak 火车去华盛顿。",
+      "sentences": [
+        {
+          "id": "s05-26",
+          "type": "say",
+          "en": "Excuse me, which track does the train to D.C. leave from?",
+          "zh": "不好意思，去华盛顿的火车从几号站台发车？",
+          "words": [
+            ["which track", "几号站台；美国车站屏幕上写的是 track"],
+            ["leave from", "从……出发"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Excuse me, which platform does the train to Washington start from?", "why": "火车出发用 leave，不用 start；美国车站一般说 track 几号。" }
+          ],
+          "note": "美国人说华盛顿特区一般叫 D.C.，好和华盛顿州区分开。"
+        },
+        {
+          "id": "s05-27",
+          "type": "hear",
+          "who": "车站工作人员",
+          "en": "They haven't posted the track yet. Just keep an eye on the board.",
+          "zh": "站台还没公布。留意一下大屏幕就行。",
+          "words": [
+            ["haven't posted the track yet", "还没公布站台；post 指贴出、显示出来"],
+            ["keep an eye on", "留意、盯着"],
+            ["the board", "车站的信息屏"]
+          ],
+          "grammar": ["present-perfect"],
+          "note": "大车站常常快开车时才公布站台，先在大厅等着。"
+        },
+        {
+          "id": "s05-28",
+          "type": "say",
+          "en": "Excuse me, is this seat taken?",
+          "zh": "不好意思，这个座位有人吗？",
+          "words": [
+            ["is this seat taken", "这个座位有人吗？固定问法"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "Excuse me, does this seat have people?", "why": "直译“有人吗”；问座位有没有人坐，用 Is this seat taken?" }
+          ],
+          "alt": [
+            { "en": "Is anyone sitting here?", "note": "问“有人坐这儿吗”，和 taken 一样常用。" }
+          ],
+          "note": "对方说 Go ahead 或 It's all yours，就是可以坐。"
+        },
+        {
+          "id": "s05-29",
+          "type": "hear",
+          "who": "列车广播",
+          "en": "Sorry, folks, we're being held here due to a signal problem. We should be moving shortly.",
+          "zh": "各位，抱歉，因为信号故障，列车暂时停在这里，应该很快就能开了。",
+          "words": [
+            ["folks", "各位，对一群人的口语称呼"],
+            ["being held", "被（调度）暂时停住"],
+            ["due to", "因为……，广播里常用"],
+            ["moving shortly", "很快就开；shortly 是“马上、不久”"]
+          ],
+          "grammar": [],
+          "note": "晚点也常说 running late，如 We're running ten minutes late."
+        },
+        {
+          "id": "s05-30",
+          "type": "say",
+          "en": "Excuse me, do you know how long we'll be stuck here?",
+          "zh": "不好意思，知道我们还要在这儿停多久吗？",
+          "words": [
+            ["do you know how long we'll", "知道还要多久吗；know 后面用陈述语序 we'll"],
+            ["be stuck here", "困在这儿、动不了"]
+          ],
+          "grammar": ["indirect-question"],
+          "chinglish": [
+            { "bad": "Excuse me, do you know how long will we stop here?", "why": "do you know 后面用陈述语序；被困说 be stuck，stop 像是主动停。" }
+          ],
+          "alt": [
+            { "en": "Excuse me, any idea how long we'll be stuck here?", "note": "any idea 是 Do you have any idea 的口语省略，更随意。" }
+          ],
+          "note": "美国火车上的列车员叫 conductor，会走过车厢查票，有事可以问他们。"
+        }
+      ]
+    }
+  ]
+}

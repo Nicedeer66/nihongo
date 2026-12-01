@@ -1,0 +1,503 @@
+{
+  "id": "s08",
+  "title": "介绍自己",
+  "stage": 2,
+  "groups": [
+    {
+      "title": "初次见面",
+      "intro": "在朋友珍家的聚会上，有人过来跟你打招呼。",
+      "sentences": [
+        {
+          "id": "s08-01",
+          "type": "hear",
+          "who": "派对上的人",
+          "en": "Hi, I don't think we've met. I'm Michael.",
+          "zh": "你好，我们好像还没见过。我叫迈克尔。",
+          "words": [
+            ["I don't think we've met", "我们好像没见过；主动认识人的常用开场白"]
+          ],
+          "grammar": ["present-perfect", "softener"],
+          "note": "聚会上美国人常这样主动过来打招呼，你也可以用这句先开口。"
+        },
+        {
+          "id": "s08-02",
+          "type": "say",
+          "en": "Nice to meet you, Michael. I'm Xiaolin, but you can just call me Lin.",
+          "zh": "很高兴认识你，迈克尔。我叫晓琳，叫我琳就行。",
+          "words": [
+            ["you can just call me", "叫我……就行；告诉对方怎么称呼你"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "My name is Xiaolin, you can call me Lin is OK.", "why": "直译“叫我琳就行”，一句里塞了两个谓语；说 you can just call me Lin。" },
+            { "bad": "Hello, let me introduce myself. My name is Xiaolin.", "why": "像在课堂上做自我介绍，太正式；聚会上直接说 I'm Xiaolin 就行。" }
+          ],
+          "alt": [
+            { "en": "Nice to meet you. I'm Xiaolin, but most people just call me Lin.", "note": "说“大家一般叫我琳”，同样是在告诉对方叫法。" }
+          ],
+          "note": "换成你自己的名字。名字不好念时主动给个简单叫法，对方会轻松很多。"
+        },
+        {
+          "id": "s08-03",
+          "type": "say",
+          "en": "Should I call you Mike or Michael?",
+          "zh": "我该叫你迈克还是迈克尔？",
+          "words": [
+            ["Should I call you", "我该叫你……？问对方希望怎么被称呼"]
+          ],
+          "grammar": ["modal-should"],
+          "chinglish": [
+            { "bad": "How should I call you?", "why": "直译“怎么称呼您”。问叫什么要用 what：What should I call you?" }
+          ],
+          "alt": [
+            { "en": "Do you go by Mike or Michael?", "note": "go by 是“平时用（某个名字）”，美国人常这么问。" }
+          ],
+          "note": "对长辈或上司也可以这么问。美国人大多希望你直接叫名字。"
+        },
+        {
+          "id": "s08-04",
+          "type": "hear",
+          "who": "迈克",
+          "en": "Mike's fine. So how do you know Jen?",
+          "zh": "叫迈克就行。那你和珍是怎么认识的？",
+          "words": [
+            ["Mike's fine", "叫迈克就行；fine 表示“可以、没问题”"],
+            ["how do you know", "你们是怎么认识的？聚会上常问和主人的关系"]
+          ],
+          "grammar": [],
+          "note": "这句问的是你们怎么认识的，不是问“你怎么知道”。"
+        },
+        {
+          "id": "s08-05",
+          "type": "say",
+          "en": "We met in a yoga class a few weeks ago.",
+          "zh": "我们是几个星期前在瑜伽课上认识的。",
+          "words": [
+            ["We met", "我们认识的；“结识”的那一刻用 meet"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "We knew each other in a yoga class a few weeks ago.", "why": "这里的“认识”是“结识”，用 met；know 是一直认识的状态。" }
+          ],
+          "alt": [
+            { "en": "We take the same yoga class.", "note": "说“我们上同一个瑜伽课”，强调现在还一起上。" }
+          ],
+          "note": "被问到怎么认识的，简单说在哪儿认识就够了。"
+        }
+      ]
+    },
+    {
+      "title": "老家在哪",
+      "intro": "聊了几句，迈克问起你的老家。",
+      "sentences": [
+        {
+          "id": "s08-06",
+          "type": "hear",
+          "who": "迈克",
+          "en": "Where are you from originally?",
+          "zh": "你老家是哪儿的？",
+          "words": [
+            ["originally", "原本、最初；问老家时常加在句尾"]
+          ],
+          "grammar": [],
+          "note": "加 originally 是因为美国人搬家多，现在住的地方常常不是老家。"
+        },
+        {
+          "id": "s08-07",
+          "type": "say",
+          "en": "I'm from a city in China called Hangzhou.",
+          "zh": "我来自中国一个叫杭州的城市。",
+          "words": [
+            ["a city in China called", "中国一个叫……的城市；对方可能不熟悉时这么说"]
+          ],
+          "grammar": ["articles"],
+          "chinglish": [
+            { "bad": "I come from Hangzhou City, Zhejiang Province, China.", "why": "像在填表。城市名后一般不加 City，省份美国人也不熟，说城市和国家就够了。" }
+          ],
+          "alt": [
+            { "en": "I'm from Hangzhou. It's in eastern China.", "note": "先说城市，再补一句在哪儿，也很自然。" }
+          ],
+          "note": "把杭州换成你自己的家乡。"
+        },
+        {
+          "id": "s08-08",
+          "type": "hear",
+          "who": "迈克",
+          "en": "Hangzhou? Sorry, I've never heard of it. Is that near Beijing?",
+          "zh": "杭州？不好意思，没听说过。在北京附近吗？",
+          "words": [
+            ["never heard of it", "从没听说过；heard of 是“听说过它的存在”"],
+            ["Is that near", "是在……附近吗？"]
+          ],
+          "grammar": ["present-perfect"],
+          "note": "不少美国人只熟悉北京、上海、香港，没听说过你的城市很正常。"
+        },
+        {
+          "id": "s08-09",
+          "type": "say",
+          "en": "No, it's actually pretty close to Shanghai, about an hour by high-speed train.",
+          "zh": "不是，其实离上海挺近，坐高铁一个小时左右。",
+          "words": [
+            ["pretty close to", "离……挺近；close 后面接 to"],
+            ["about an hour by high-speed train", "坐高铁一小时左右；用路上的时间说远近"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "No, it's very near from Shanghai.", "why": "“离……近”不用 from，说 close to 或 near；far from 才用 from。" }
+          ],
+          "alt": [
+            { "en": "No, it's about an hour from Shanghai on the bullet train.", "note": "bullet train 是美国人对高铁的常见叫法。" }
+          ],
+          "note": "美国人习惯用路上要多久来说远近，说公里数对方没什么概念。"
+        },
+        {
+          "id": "s08-10",
+          "type": "say",
+          "en": "It's known for West Lake and green tea.",
+          "zh": "那里以西湖和绿茶出名。",
+          "words": [
+            ["It's known for", "以……出名；介绍一个地方的特色"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "There has a very famous lake called West Lake.", "why": "“那里有”不说 there has，要说 there's；介绍特色用 It's known for 更顺。" }
+          ],
+          "note": "介绍家乡挑一两样有代表性的东西说，比讲人口、面积好聊。"
+        }
+      ]
+    },
+    {
+      "title": "做什么工作",
+      "intro": "迈克问起你的工作，你用简单的话说清楚。",
+      "sentences": [
+        {
+          "id": "s08-11",
+          "type": "hear",
+          "who": "迈克",
+          "en": "So what do you do?",
+          "zh": "那你是做什么工作的？",
+          "words": [
+            ["what do you do", "你是做什么的？问职业，不是问“你在干什么”"]
+          ],
+          "grammar": ["fixed"],
+          "note": "刚认识时很常问。还在读书可以说 I'm a grad student 再加专业。"
+        },
+        {
+          "id": "s08-12",
+          "type": "say",
+          "en": "I work in marketing for a tech company.",
+          "zh": "我在一家科技公司做市场营销。",
+          "words": [
+            ["work in marketing", "做市场方面的工作；行业、领域前用 in"],
+            ["for a tech company", "给某家公司干活，用 for；tech 是科技的简称"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "I'm engaged in marketing work.", "why": "直译“从事……工作”，太书面；说 I work in marketing。" }
+          ],
+          "alt": [
+            { "en": "I'm in marketing. I work for a tech company.", "note": "I'm in marketing 就是“我是做市场的”，更口语。" }
+          ],
+          "note": "行业前用 in（in sales、in finance），公司前用 for 或 at。"
+        },
+        {
+          "id": "s08-13",
+          "type": "hear",
+          "who": "迈克",
+          "en": "Oh, cool. What kind of stuff do you do?",
+          "zh": "哦，不错。具体都做些什么？",
+          "words": [
+            ["What kind of stuff", "哪些事情；stuff 是口语里的“东西、事情”"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s08-14",
+          "type": "say",
+          "en": "Basically, I figure out how to get more people to use our app.",
+          "zh": "说白了，就是想办法让更多人用我们的应用。",
+          "words": [
+            ["Basically", "说白了、简单来说；用大白话解释时开头"],
+            ["figure out how to", "想办法弄明白怎么……"],
+            ["get more people to", "让更多人去……；get sb. to do 是促使某人做"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "Simply speaking, my job is to let more people use our app.", "why": "simply speaking 是课本腔，口语用 basically；“让人去做”用 get，let 是“允许”。" }
+          ],
+          "alt": [
+            { "en": "Basically, my job is to get more people using our app.", "note": "get people using 也很常见，意思一样。" }
+          ],
+          "note": "解释工作少用术语，说清楚你帮谁做成什么事就行。",
+          "sound": "basically 美国人常念成三个音节：BAY-sik-lee"
+        },
+        {
+          "id": "s08-15",
+          "type": "say",
+          "en": "My company sent me over here for a year to help out at our New York office.",
+          "zh": "公司派我过来一年，到纽约分公司帮忙。",
+          "words": [
+            ["sent me over here", "派我到这边来；over here 强调从远处过来"],
+            ["help out", "帮忙，比单说 help 更口语"],
+            ["our New York office", "我们纽约的办公室；分公司口语常说 office"]
+          ],
+          "grammar": ["past-simple", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "My company dispatched me to the New York branch company.", "why": "dispatch 太正式；分公司口语说 our New York office，不说 branch company。" }
+          ],
+          "note": "来读书可以说 I'm here for grad school。"
+        }
+      ]
+    },
+    {
+      "title": "刚来美国",
+      "intro": "你在公寓的洗衣房和新邻居聊了起来。",
+      "sentences": [
+        {
+          "id": "s08-16",
+          "type": "hear",
+          "who": "邻居",
+          "en": "Your English is really good! How long have you been in the States?",
+          "zh": "你英语说得真好！来美国多久了？",
+          "words": [
+            ["How long have you been", "你……多久了；问从过去到现在的时长"],
+            ["the States", "美国，口语里常这么叫"]
+          ],
+          "grammar": ["present-perfect"],
+          "note": "注意和 How long are you here for（打算待多久）区分。"
+        },
+        {
+          "id": "s08-17",
+          "type": "say",
+          "en": "Thanks! It's not perfect, but I'm working on it.",
+          "zh": "谢谢！还不够好，不过我一直在努力。",
+          "words": [
+            ["It's not perfect", "还不够好；谦虚但不贬低自己"],
+            ["I'm working on it", "我正在努力改进；work on 是“下功夫”"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "No, no, my English is very poor.", "why": "中式谦虚。一口否定夸奖，对方会接不下去；先说 Thanks，再谦虚一句就好。" },
+            { "bad": "Thank you, I'm still studying hardly.", "why": "hardly 是“几乎不”，“努力”是 hard；口语说 I'm working on it。" }
+          ],
+          "note": "被夸时大方说 Thanks 是礼貌，不算自大。"
+        },
+        {
+          "id": "s08-18",
+          "type": "say",
+          "en": "I've only been here about three months, so I'm still getting used to things.",
+          "zh": "我才来了三个月左右，很多事还在适应。",
+          "words": [
+            ["I've only been here", "我才来……；“来了多久”用 have been here"],
+            ["getting used to things", "慢慢适应；get used to 后面接名词或 -ing"]
+          ],
+          "grammar": ["present-perfect"],
+          "chinglish": [
+            { "bad": "I have come to America for three months.", "why": "come 是瞬间动作，不能接一段时间；要说 I've been here for three months。" },
+            { "bad": "I'm still adapting the life here.", "why": "adapt 后面要加 to，而且偏书面；口语说 getting used to things。" }
+          ],
+          "alt": [
+            { "en": "I just got here three months ago, so everything's still pretty new.", "note": "got here 就是“到这儿”，用过去时要加 ago。" }
+          ]
+        },
+        {
+          "id": "s08-19",
+          "type": "hear",
+          "who": "邻居",
+          "en": "Only three months? When I moved to Spain after college, I couldn't even order a coffee for, like, six months.",
+          "zh": "才三个月？我大学毕业搬去西班牙那会儿，差不多半年连杯咖啡都点不好。",
+          "words": [
+            ["couldn't even", "连……都不行；even 加强语气"],
+            ["like, six months", "差不多半年；like 放在数字前表示“大概”，很口语"]
+          ],
+          "grammar": ["past-simple"],
+          "note": "美国人常拿自己学外语的糗事来安慰你。说太快没跟上，就请对方放慢。"
+        },
+        {
+          "id": "s08-20",
+          "type": "say",
+          "en": "Sorry, could you slow down a little? I missed the part about Spain.",
+          "zh": "不好意思，能说慢一点吗？西班牙那段我没跟上。",
+          "words": [
+            ["slow down a little", "放慢一点；请人说慢点最常用的说法"],
+            ["I missed the part about", "关于……的那部分我没听到、没跟上"]
+          ],
+          "grammar": ["polite-request"],
+          "chinglish": [
+            { "bad": "Please speak slowly.", "why": "please 开头的祈使句还是像命令；请人放慢用 Could you slow down a little?" },
+            { "bad": "Sorry, I can't catch up with you.", "why": "catch up with 是追上前面的人；没跟上说 I missed that 或 You lost me。" }
+          ],
+          "alt": [
+            { "en": "Sorry, you lost me there. Could you say that a little slower?", "note": "you lost me 是“我没跟上”，很地道。" }
+          ],
+          "note": "请对方说慢点不丢人，美国人一般都很乐意。",
+          "sound": "could you 口语里常连读成 couldja"
+        }
+      ]
+    },
+    {
+      "title": "家人和春节",
+      "intro": "快到年底了，同事问你放假回不回家。",
+      "sentences": [
+        {
+          "id": "s08-21",
+          "type": "hear",
+          "who": "同事",
+          "en": "Are you going home for the holidays?",
+          "zh": "年底放假你回家吗？",
+          "words": [
+            ["going home for", "回家过（节）；for 后面接节日或假期"],
+            ["the holidays", "年底的节日季，主要指圣诞到新年"]
+          ],
+          "grammar": ["present-continuous-plan"],
+          "note": "美国人常说 the holidays 而不点名圣诞，因为不是人人都过圣诞。"
+        },
+        {
+          "id": "s08-22",
+          "type": "say",
+          "en": "Not for Christmas, but I'm flying back for Chinese New Year.",
+          "zh": "圣诞节不回，不过春节我会飞回去。",
+          "words": [
+            ["flying back for", "坐飞机回去（过……）；已经定好的行程用进行时"],
+            ["Chinese New Year", "春节；美国人也常说 Lunar New Year"]
+          ],
+          "grammar": ["present-continuous-plan"],
+          "chinglish": [
+            { "bad": "I will go back to my country for Spring Festival.", "why": "Spring Festival 不少美国人没听过，说 Chinese New Year；定好的行程用进行时更自然。" }
+          ],
+          "note": "春节日期每年不同，一般在一月下旬到二月中旬之间。"
+        },
+        {
+          "id": "s08-23",
+          "type": "hear",
+          "who": "同事",
+          "en": "Oh, fun! Is that a big deal in China?",
+          "zh": "哦，真好！春节在中国很隆重吗？",
+          "words": [
+            ["Oh, fun", "真好、好玩；对别人的计划表示开心"],
+            ["a big deal", "很重要、很隆重的事"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s08-24",
+          "type": "say",
+          "en": "It's huge. It's kind of like Thanksgiving and Christmas rolled into one.",
+          "zh": "特别隆重，有点像感恩节和圣诞节加在一起。",
+          "words": [
+            ["It's huge", "特别重要、特别隆重；huge 口语里常这么用"],
+            ["kind of like", "有点像……；拿对方熟悉的东西打比方"],
+            ["rolled into one", "合在一起、合而为一"]
+          ],
+          "grammar": ["softener"],
+          "chinglish": [
+            { "bad": "Spring Festival is the most important traditional festival in China.", "why": "像课文开头；聊天时拿对方熟悉的节日打比方，对方马上就懂。" }
+          ],
+          "note": "还可以补一句 Everyone goes home to see their family."
+        },
+        {
+          "id": "s08-25",
+          "type": "say",
+          "en": "I'm an only child, so my parents really want me home for it.",
+          "zh": "我是独生子女，所以爸妈特别盼着我回去过年。",
+          "words": [
+            ["an only child", "独生子女"],
+            ["want me home", "希望我回家；want sb. home 是口语说法"]
+          ],
+          "grammar": ["articles"],
+          "chinglish": [
+            { "bad": "I'm a single child, so my parents hope me to go back.", "why": "独生子女是 only child，single 多指单身；hope 后面也不能接 sb. to do。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "爱好和联系方式",
+      "intro": "朋友的烧烤聚会上，你和新朋友聊得很投机。",
+      "sentences": [
+        {
+          "id": "s08-26",
+          "type": "say",
+          "en": "So what do you like to do for fun?",
+          "zh": "那你平时有空喜欢干什么？",
+          "words": [
+            ["for fun", "为了好玩；问爱好最自然的说法"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "What's your hobby?", "why": "很像填表或课本对话；聊天时问 What do you like to do for fun?" }
+          ],
+          "alt": [
+            { "en": "What do you do in your free time?", "note": "问空闲时间做什么，也很常用。" }
+          ]
+        },
+        {
+          "id": "s08-27",
+          "type": "hear",
+          "who": "新朋友",
+          "en": "Mostly hiking. There are some amazing trails upstate.",
+          "zh": "主要是徒步。纽约州北边有些很棒的步道。",
+          "words": [
+            ["Mostly", "主要是……；回答时常用来开头"],
+            ["amazing trails", "很棒的步道；trail 指野外的小路"],
+            ["upstate", "州的北部；在纽约多指纽约州北边"]
+          ],
+          "grammar": [],
+          "note": "美国人说 hiking 是在野外步道上走，强度可大可小，不一定是登山。"
+        },
+        {
+          "id": "s08-28",
+          "type": "say",
+          "en": "Oh, I love hiking too! Could you send me some of your favorite trails?",
+          "zh": "我也特别喜欢徒步！能把你最喜欢的步道发我几条吗？",
+          "words": [
+            ["send me some of", "发我一些……；send 后面直接接人"],
+            ["your favorite trails", "你最喜欢的步道"]
+          ],
+          "grammar": ["polite-request"],
+          "chinglish": [
+            { "bad": "Me too! I like climbing mountains.", "why": "中文的“爬山”多半是 hiking；climbing 一般指攀岩，mountain climbing 是专业登山。" },
+            { "bad": "Can you share me some good routes?", "why": "share 后面不能直接接人，要说 share with me，或者用 send me。" }
+          ]
+        },
+        {
+          "id": "s08-29",
+          "type": "say",
+          "en": "We should keep in touch. Are you on Instagram?",
+          "zh": "我们保持联系吧。你用 Instagram 吗？",
+          "words": [
+            ["keep in touch", "保持联系"],
+            ["Are you on Instagram", "你用 Instagram 吗？社交软件前用介词 on"]
+          ],
+          "grammar": ["modal-should"],
+          "chinglish": [
+            { "bad": "Let's keep contact.", "why": "“保持联系”的固定说法是 keep in touch，不说 keep contact。" },
+            { "bad": "Do you play Instagram?", "why": "“玩 Instagram”的“玩”不能译成 play；问用不用说 Are you on Instagram?" }
+          ],
+          "alt": [
+            { "en": "Let's stay in touch. Do you have WhatsApp?", "note": "stay in touch 和 keep in touch 一样；有些美国人也用 WhatsApp。" }
+          ],
+          "note": "美国人一般不用微信，多是留电话发短信，或者互相关注 Instagram。"
+        },
+        {
+          "id": "s08-30",
+          "type": "say",
+          "en": "What's your handle? I'll follow you.",
+          "zh": "你的用户名是什么？我关注你。",
+          "words": [
+            ["handle", "社交账号的用户名，口语常这么叫"],
+            ["I'll follow you", "我关注你；follow 就是“关注”"]
+          ],
+          "grammar": ["will-offer"],
+          "chinglish": [
+            { "bad": "What's your account number?", "why": "account number 一般指银行账号；社交软件上的名字叫 handle 或 username。" }
+          ],
+          "alt": [
+            { "en": "What's your Instagram? I'll follow you.", "note": "直接问 What's your Instagram，更随意。" }
+          ],
+          "note": "也可以把手机递给对方，让他自己搜出来点关注。"
+        }
+      ]
+    }
+  ]
+}

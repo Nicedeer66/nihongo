@@ -6,7 +6,7 @@ import { plain, kana, parse, checkMarkup, hasBareKanji, jaSegments, sameAnswer, 
 import { STEPS, schedule, emptyCard, addDays, daysBetween, isDue, isMastered, streak, nextReviewText, markEasy, unmarkEasy } from '../src/shared/srs.mjs';
 import { emptyState, sanitizeState, mergeState } from '../src/shared/merge.mjs';
 import { parseGrade } from '../src/shared/grading.mjs';
-import { sameAnswerEn, normalizeEn, ERROR_TYPES_EN } from '../src/shared/english.mjs';
+import { sameAnswerEn, normalizeEn, ttsTextEn, ERROR_TYPES_EN } from '../src/shared/english.mjs';
 import { getCourse } from '../src/shared/course.mjs';
 
 const REF = 'クレジットカードで{払|はら}えますか。';
@@ -215,6 +215,8 @@ test('英语答案比对：大小写、标点、缩写不影响，意思不同�
   assert.ok(sameAnswerEn('It costs $20, about 10% off.', 'It costs $20 about 10% off'));
   assert.equal(normalizeEn("Where's the gate?"), "where's the gate");
   assert.ok(!sameAnswerEn('', ref));
+  assert.equal(ttsTextEn('Do you want me to call 911?'), 'Do you want me to call nine-one-one?');
+  assert.equal(ttsTextEn('Room 9110 is fine.'), 'Room 9110 is fine.');
 });
 
 test('课程设置：英语课用自己的错误类别和比对方法', () => {

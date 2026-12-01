@@ -1,0 +1,505 @@
+{
+  "id": "s04",
+  "title": "购物",
+  "stage": 1,
+  "groups": [
+    {
+      "title": "随便逛逛",
+      "intro": "你走进一家服装店，店员过来打招呼。",
+      "sentences": [
+        {
+          "id": "s04-01",
+          "type": "hear",
+          "who": "店员",
+          "en": "Hi there! Are you looking for anything in particular today?",
+          "zh": "你好！今天有什么特别想找的吗？",
+          "words": [
+            ["anything in particular", "什么特定的东西；in particular 意思是“具体、特别的”"]
+          ],
+          "grammar": [],
+          "note": "店员打招呼是惯例，不想被打扰就回一句只是看看，对方不会介意。"
+        },
+        {
+          "id": "s04-02",
+          "type": "say",
+          "en": "I'm just looking, thanks.",
+          "zh": "我就随便看看，谢谢。",
+          "words": [
+            ["just looking", "只是看看，逛店时回应店员的固定说法"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "I just look around casually.", "why": "“随便”不用译成 casually，just 已经有这个意思；正在看要用进行时。" },
+            { "bad": "I'm just watching.", "why": "watch 是盯着看会动的东西，比如电视、比赛；看商品用 look。" }
+          ],
+          "alt": [
+            { "en": "Just browsing, thanks.", "note": "browse 指随便逛逛、不一定买，也很常用。" }
+          ]
+        },
+        {
+          "id": "s04-03",
+          "type": "say",
+          "en": "Actually, where can I find the winter jackets?",
+          "zh": "哦对了，请问冬季外套在哪边？",
+          "words": [
+            ["Actually", "对了、其实；改主意或补充一句时放在开头"],
+            ["where can I find", "……在哪儿？在店里问东西放在哪儿的常用说法"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Excuse me, where is the winter jacket sold?", "why": "直译“在哪儿卖”，被动语态太书面；问店里的东西说 where can I find，类别用复数。" }
+          ],
+          "alt": [
+            { "en": "Where are your winter jackets?", "note": "更直接，同样常用；your 指“你们店的”。" }
+          ]
+        },
+        {
+          "id": "s04-04",
+          "type": "hear",
+          "who": "店员",
+          "en": "They're toward the back, on the left. I can walk you over.",
+          "zh": "在靠里面的左手边。我带你过去吧。",
+          "words": [
+            ["toward the back", "靠里面、靠后面的位置"],
+            ["walk you over", "陪你走过去、带你过去"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "note": "不想麻烦对方，可以说 That's okay, I can find it. Thanks!"
+        },
+        {
+          "id": "s04-05",
+          "type": "say",
+          "en": "Does this one come in any other colors?",
+          "zh": "这件还有别的颜色吗？",
+          "words": [
+            ["come in", "（商品）有……颜色、尺码或款式"],
+            ["any other colors", "别的颜色"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "Does this one have other colors?", "why": "听起来像问衣服身上还有没有别的颜色；问有没有别的颜色款用 come in。" }
+          ],
+          "alt": [
+            { "en": "What other colors does it come in?", "note": "直接问都有哪些颜色。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "尺码试穿",
+      "intro": "你看中一件外套，想找合适的尺码试一试。",
+      "sentences": [
+        {
+          "id": "s04-06",
+          "type": "say",
+          "en": "Do you have this in a medium?",
+          "zh": "这件有中号的吗？",
+          "words": [
+            ["in a medium", "中号的；尺码前用 in，medium 当名词用"]
+          ],
+          "grammar": ["articles"],
+          "chinglish": [
+            { "bad": "Do you have M size of this?", "why": "照“M 码”直译；美国人直接说 a medium，小号、大号是 a small、a large。" }
+          ],
+          "alt": [
+            { "en": "Do you have a medium in this?", "note": "把尺码放前面问，意思一样。" }
+          ],
+          "note": "美国衣服的尺码往往比国内偏大，最好试穿一下再买。"
+        },
+        {
+          "id": "s04-07",
+          "type": "hear",
+          "who": "店员",
+          "en": "Let me go check in the back for you.",
+          "zh": "我去后面库房帮你找找。",
+          "words": [
+            ["go check", "去看看；口语里 go 后面常直接接动词"],
+            ["in the back", "在后面库房；店里的库房常叫 the back"]
+          ],
+          "grammar": [],
+          "note": "没货的话会听到 We're all out of mediums，就是中号卖完了。"
+        },
+        {
+          "id": "s04-08",
+          "type": "say",
+          "en": "Thanks. Where can I try it on?",
+          "zh": "谢谢。在哪儿可以试穿？",
+          "words": [
+            ["try it on", "试穿；it、them 这类代词要放在 try 和 on 中间"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "Where can I try on it?", "why": "宾语是 it、them 这类代词时必须放中间：try it on。" },
+            { "bad": "Where can I try it?", "why": "只说 try 是“尝试、尝一尝”；试穿衣服要说 try on。" }
+          ],
+          "alt": [
+            { "en": "Thanks. Where are the fitting rooms?", "note": "直接问试衣间在哪儿；试衣间也叫 dressing rooms。" }
+          ]
+        },
+        {
+          "id": "s04-09",
+          "type": "say",
+          "en": "It's a little tight. Do you have the next size up?",
+          "zh": "有点紧。有大一号的吗？",
+          "words": [
+            ["a little tight", "有点紧；太松是 loose"],
+            ["the next size up", "大一号；小一号是 the next size down"]
+          ],
+          "grammar": ["articles"],
+          "chinglish": [
+            { "bad": "Do you have bigger size?", "why": "漏了冠词：a bigger size；“大一号”最地道的说法是 the next size up。" }
+          ],
+          "alt": [
+            { "en": "It's a little snug. Could I try a large?", "note": "snug 是“贴身、偏紧”，比 tight 委婉；直接说要试的尺码。" }
+          ],
+          "sound": "little 的 tt 美式念成轻轻的 d，像 liddle"
+        },
+        {
+          "id": "s04-10",
+          "type": "say",
+          "en": "This one fits much better. I'll take it.",
+          "zh": "这件合身多了。我就要这件了。",
+          "words": [
+            ["fits much better", "合身多了；fit 说的是尺寸合不合"],
+            ["I'll take it", "我买了；当场决定买时的说法"]
+          ],
+          "grammar": ["will-offer", "comparative"],
+          "chinglish": [
+            { "bad": "This one is more suitable for me.", "why": "suitable 是“适合某个场合或用途”；衣服大小合不合身用 fit。" }
+          ],
+          "note": "夸别人穿着好看说 It looks great on you；fit 只管尺寸。"
+        }
+      ]
+    },
+    {
+      "title": "价格折扣",
+      "intro": "你逛到打折区，想问问价格和优惠。",
+      "sentences": [
+        {
+          "id": "s04-11",
+          "type": "say",
+          "en": "Excuse me, is this on sale too?",
+          "zh": "不好意思，这件也打折吗？",
+          "words": [
+            ["on sale", "在打折；for sale 是“在出售”，别弄混"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Is this for sale too?", "why": "for sale 是“出售中、可以买”；问打不打折要说 on sale。" },
+            { "bad": "Does this have discount too?", "why": "直译“有折扣”，还漏了冠词；商品打折说 be on sale。" }
+          ],
+          "alt": [
+            { "en": "Is this part of the sale too?", "note": "part of the sale 指在这次打折的范围内。" }
+          ]
+        },
+        {
+          "id": "s04-12",
+          "type": "hear",
+          "who": "店员",
+          "en": "Yep, everything on this rack is 30 percent off.",
+          "zh": "对，这个架子上的全部打七折。",
+          "words": [
+            ["on this rack", "这个衣架上的；rack 是挂衣服的架子"],
+            ["30 percent off", "减掉百分之三十，也就是打七折；标牌上写 30% off"]
+          ],
+          "grammar": [],
+          "note": "英语说的是减掉多少：30% off 是打七折，不是三折，别弄反。",
+          "sound": "thirty 重音在前，thirteen 重音在后，听价格时要分清"
+        },
+        {
+          "id": "s04-13",
+          "type": "say",
+          "en": "This one doesn't have a price tag. Do you know how much it is?",
+          "zh": "这件没有价签。你知道多少钱吗？",
+          "words": [
+            ["price tag", "价签"],
+            ["how much it is", "多少钱；放在 do you know 后面用陈述语序"]
+          ],
+          "grammar": ["indirect-question"],
+          "chinglish": [
+            { "bad": "Do you know how much is it?", "why": "do you know 后面要用陈述语序：how much it is。" }
+          ],
+          "alt": [
+            { "en": "There's no tag on this one. Do you know the price?", "note": "直接问价格，也很自然；tag 就是价签。" }
+          ]
+        },
+        {
+          "id": "s04-14",
+          "type": "hear",
+          "who": "店员",
+          "en": "Let me scan it real quick. Oh, that one's actually not part of the sale.",
+          "zh": "我扫一下。哦，这件其实不在打折范围内。",
+          "words": [
+            ["real quick", "很快地；口语里常用 real 代替 really"],
+            ["not part of the sale", "不参加这次打折"]
+          ],
+          "grammar": [],
+          "note": "打折常有例外，到底多少钱以收银台扫出来的为准。"
+        },
+        {
+          "id": "s04-15",
+          "type": "say",
+          "en": "Oh, okay. Do you have anything similar that's a little cheaper?",
+          "zh": "哦，好吧。有没有差不多、但便宜一点的？",
+          "words": [
+            ["anything similar", "类似的东西；形容词放在 anything 后面"],
+            ["a little cheaper", "便宜一点"]
+          ],
+          "grammar": ["comparative"],
+          "chinglish": [
+            { "bad": "Can it be cheaper?", "why": "直译“能便宜点吗”，听着像砍价；连锁店和商场一般按标价卖，不讲价。" },
+            { "bad": "Do you have something similar but more cheap?", "why": "cheap 的比较级是 cheaper，不说 more cheap。" }
+          ],
+          "alt": [
+            { "en": "Is there anything like this that's a little cheaper?", "note": "like this 是“像这样的”，意思一样。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "排队结账",
+      "intro": "你拿着要买的东西去收银台付款。",
+      "sentences": [
+        {
+          "id": "s04-16",
+          "type": "hear",
+          "who": "收银员",
+          "en": "I can help whoever's next!",
+          "zh": "下一位，请到这边来！",
+          "words": [
+            ["whoever's next", "下一位，不管是谁；收银员招呼排队的人时用"]
+          ],
+          "grammar": ["fixed"],
+          "note": "听到这句，排在最前面的人走到喊话的收银台去就行。"
+        },
+        {
+          "id": "s04-17",
+          "type": "say",
+          "en": "Hi, I have a coupon on my phone. Can I use it on this?",
+          "zh": "你好，我手机上有张优惠券。能用在这件上吗？",
+          "words": [
+            ["a coupon on my phone", "手机里的优惠券"],
+            ["use it on", "把（优惠券）用在某样东西上"]
+          ],
+          "grammar": ["can-i"],
+          "chinglish": [
+            { "bad": "Can this use the coupon?", "why": "直译“这个能用券吗”；东西不能当 use 的主语，要说 Can I use it on this?" }
+          ],
+          "sound": "coupon 有 koo-pon 和 kyoo-pon 两种读法，都对"
+        },
+        {
+          "id": "s04-18",
+          "type": "hear",
+          "who": "收银员",
+          "en": "Sure, just pull up the barcode and I'll scan it.",
+          "zh": "可以，把条形码调出来，我扫一下。",
+          "words": [
+            ["pull up the barcode", "把条形码调出来；pull up 是在手机上打开、调出"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "note": "pull up 很常用：pull up the map 打开地图，pull up your ticket 调出电子票。"
+        },
+        {
+          "id": "s04-19",
+          "type": "say",
+          "en": "Wait, the total's higher than I expected. Is that with tax?",
+          "zh": "等一下，总价比我想的高。这是含税的吗？",
+          "words": [
+            ["the total", "总价、合计金额"],
+            ["higher than I expected", "比我预想的高"],
+            ["with tax", "含税"]
+          ],
+          "grammar": ["comparative"],
+          "chinglish": [
+            { "bad": "The total price is more expensive than I thought.", "why": "price 只说 high 或 low，东西才说 expensive；总价就说 the total。" },
+            { "bad": "Is it include tax?", "why": "is 和 include 不能连用；要说 Does that include tax?" }
+          ],
+          "alt": [
+            { "en": "Wait, that's more than I thought. Does that include tax?", "note": "include tax 就是“含税”，同样常用。" }
+          ],
+          "note": "美国的标价一般不含销售税，结账时才加上，各地税率也不一样。"
+        },
+        {
+          "id": "s04-20",
+          "type": "say",
+          "en": "Do you guys take Apple Pay?",
+          "zh": "你们这儿收 Apple Pay 吗？",
+          "words": [
+            ["you guys", "你们；口语里对一群人或一家店说，男女都能用"],
+            ["take Apple Pay", "收 Apple Pay；take 在这里是“接受（某种付款方式）”"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Do you support Apple Pay?", "why": "“支持”直译成 support，对店员很少这么问；收不收某种付款方式用 take 或 accept。" }
+          ],
+          "alt": [
+            { "en": "Can I use Apple Pay?", "note": "从自己的角度问，同样自然。" }
+          ],
+          "note": "也可以问 Do you take cash? 收银台附近常贴着能用的付款方式。"
+        }
+      ]
+    },
+    {
+      "title": "退货换货",
+      "intro": "几天后，你拿着一件不合适的毛衣回到店里。",
+      "sentences": [
+        {
+          "id": "s04-21",
+          "type": "say",
+          "en": "Hi, I'd like to return this sweater. It's too small for my dad.",
+          "zh": "你好，我想退掉这件毛衣。我爸穿太小了。",
+          "words": [
+            ["I'd like to return", "我想退掉……；退货直接用 return"],
+            ["too small for", "对……来说太小"]
+          ],
+          "grammar": ["would-like"],
+          "chinglish": [
+            { "bad": "I want to return back this sweater.", "why": "return 本身就是“退回”，再加 back 就重复了。" },
+            { "bad": "I want to refund this sweater.", "why": "refund 是店家退钱给你；顾客退货说 return，要退款说 get a refund。" }
+          ],
+          "alt": [
+            { "en": "Hi, I need to return this sweater. It doesn't fit my dad.", "note": "need to 像是“得来办这件事”；doesn't fit 就是不合身。" }
+          ]
+        },
+        {
+          "id": "s04-22",
+          "type": "hear",
+          "who": "店员",
+          "en": "Sure. Do you have the receipt with you?",
+          "zh": "可以。收据带来了吗？",
+          "words": [
+            ["with you", "带在身上；Do you have... with you? 问随身带没带"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s04-23",
+          "type": "say",
+          "en": "I lost the receipt, but I paid with this card.",
+          "zh": "收据丢了，不过我是用这张卡付的。",
+          "words": [
+            ["paid with this card", "用这张卡付的钱；付款工具前用 with"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "I lose my receipt, but I pay with this card.", "why": "丢收据、付钱都是已经发生的事，要用过去式 lost、paid。" },
+            { "bad": "I lost the receipt, but I paid by this card.", "why": "by card 可以说，但加了 this 就要用 with：with this card。" }
+          ],
+          "note": "没有收据时，有的店能凭付款的卡查到记录；能不能退以店里说的为准。",
+          "sound": "receipt 的 p 不发音，念 ri-SEET"
+        },
+        {
+          "id": "s04-24",
+          "type": "hear",
+          "who": "店员",
+          "en": "Okay, I can look it up with your card. Do you want a refund, or would you rather exchange it?",
+          "zh": "好的，我可以用你的卡查一下。你是要退款，还是想换一件？",
+          "words": [
+            ["look it up", "查一下（记录、信息）"],
+            ["a refund", "退款"],
+            ["would you rather", "你更想……；让对方二选一时常用"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "note": "有时店里会给 store credit，就是只能在这家店花的余额。"
+        },
+        {
+          "id": "s04-25",
+          "type": "say",
+          "en": "Could I exchange it for a large instead?",
+          "zh": "那我能换成大号的吗？",
+          "words": [
+            ["exchange it for", "把它换成……；换成什么用 for"],
+            ["instead", "改成这样（不退了，换货）"]
+          ],
+          "grammar": ["can-i"],
+          "chinglish": [
+            { "bad": "Can I change a big one?", "why": "直译“换个大的”；换货说 exchange it for，大号说 a large。" }
+          ],
+          "alt": [
+            { "en": "Could I swap it for a large instead?", "note": "swap 也是“换”，更口语。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "逛超市",
+      "intro": "你去超市买东西，最后用自助结账机付款。",
+      "sentences": [
+        {
+          "id": "s04-26",
+          "type": "say",
+          "en": "Excuse me, which aisle is the peanut butter in?",
+          "zh": "不好意思，花生酱在哪条通道？",
+          "words": [
+            ["which aisle", "哪条通道；超市里货架之间的一条条通道叫 aisle"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Excuse me, in which aisle is the peanut butter?", "why": "介词放句首太书面，口语里把 in 留在句尾。" },
+            { "bad": "Where is the peanut butter's shelf?", "why": "超市按通道编号找东西，问 which aisle 最直接；shelf 只是一层架子。" }
+          ],
+          "alt": [
+            { "en": "Do you know where the peanut butter is?", "note": "间接问句，where 后面用陈述语序。" }
+          ],
+          "note": "每条通道上方的牌子写着这一排卖什么，也可以先抬头看看。"
+        },
+        {
+          "id": "s04-27",
+          "type": "hear",
+          "who": "店员",
+          "en": "Aisle 7, about halfway down on the left.",
+          "zh": "七号通道，走到一半左手边就是。",
+          "words": [
+            ["halfway down", "（沿着通道）走到一半的位置"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s04-28",
+          "type": "say",
+          "en": "Sorry, this won't scan. Could you take a look?",
+          "zh": "不好意思，这个扫不上。能帮我看一下吗？",
+          "words": [
+            ["won't scan", "扫不上；won't 可以说东西怎么弄都不行"],
+            ["take a look", "看一看；请人帮忙检查时常用"]
+          ],
+          "grammar": ["polite-request"],
+          "chinglish": [
+            { "bad": "Can you help me see it?", "why": "直译“帮我看看”；英语说 take a look，help me see 像是帮你看清楚。" }
+          ],
+          "note": "自助结账区一般有店员照看，有问题就招手请他们过来。"
+        },
+        {
+          "id": "s04-29",
+          "type": "hear",
+          "who": "店员",
+          "en": "No worries. I'll just key it in for you.",
+          "zh": "没事，我帮你手动输进去。",
+          "words": [
+            ["No worries", "没关系、没事，口语常用"],
+            ["key it in", "手动输入（编号、数字）"]
+          ],
+          "grammar": ["will-offer", "phrasal-verb"],
+          "sound": "key it in 连在一起念，听起来像 kee-yi-din"
+        },
+        {
+          "id": "s04-30",
+          "type": "say",
+          "en": "Thanks. I'm not a member, but can I still get the sale price?",
+          "zh": "谢谢。我不是会员，还能拿到打折价吗？",
+          "words": [
+            ["get the sale price", "拿到打折价；get 在这里是“得到、享受到”"]
+          ],
+          "grammar": ["can-i"],
+          "chinglish": [
+            { "bad": "I'm not a member. Can I also enjoy the discount?", "why": "enjoy the discount 是广告腔，跟店员说用 get；“还能”用 still，不用 also。" }
+          ],
+          "alt": [
+            { "en": "Do I need a membership to get the sale price?", "note": "反过来问要不要会员才有打折价。" }
+          ],
+          "note": "不少超市可以当场用手机号注册会员，以店里说的为准。"
+        }
+      ]
+    }
+  ]
+}

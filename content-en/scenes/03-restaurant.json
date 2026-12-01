@@ -1,0 +1,508 @@
+{
+  "id": "s03",
+  "title": "餐厅吃饭",
+  "stage": 1,
+  "groups": [
+    {
+      "title": "等位入座",
+      "intro": "周五晚上，你和朋友来到一家很火的餐厅。",
+      "sentences": [
+        {
+          "id": "s03-01",
+          "type": "say",
+          "en": "Hi, do you have a table for two?",
+          "zh": "你好，有两个人的位子吗？",
+          "words": [
+            ["a table for two", "两个人的桌子；人数直接放在 for 后面"]
+          ],
+          "grammar": ["articles"],
+          "chinglish": [
+            { "bad": "Hi, we are two people.", "why": "直译“我们是两个人”，不像在要位子；说 a table for two。" },
+            { "bad": "Hi, two persons, please.", "why": "persons 很正式，像公文用语；口语说人数用 people，或直接说 Two。" }
+          ],
+          "alt": [
+            { "en": "Hi, table for two, please.", "note": "省掉主谓，只说要什么，餐厅门口最常听到。" }
+          ],
+          "note": "领位员也常先问 How many? 直接答 Just two. 就行。"
+        },
+        {
+          "id": "s03-02",
+          "type": "hear",
+          "who": "领位员",
+          "en": "Right now it's about a thirty-minute wait. Can I get a name?",
+          "zh": "现在大概要等三十分钟。可以留个名字吗？",
+          "words": [
+            ["about a thirty-minute wait", "大约要等三十分钟；wait 在这里是名词"],
+            ["Can I get a name", "能留个名字吗？登记等位时的固定问法"]
+          ],
+          "grammar": ["articles"],
+          "note": "名字只是叫号用，报个简单好念的就行。"
+        },
+        {
+          "id": "s03-03",
+          "type": "say",
+          "en": "Sure, put us on the list. It's Lin.",
+          "zh": "好的，帮我们排上吧。名字是林。",
+          "words": [
+            ["put us on the list", "把我们加进等位名单；等位名单就叫 the list"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "OK, please help us register.", "why": "直译“帮我们登记”；register 是正式注册，等位说 put us on the list。" }
+          ],
+          "alt": [
+            { "en": "Sounds good. It's Lin.", "note": "直接报名字，对方就知道你愿意等。" }
+          ]
+        },
+        {
+          "id": "s03-04",
+          "type": "hear",
+          "who": "领位员",
+          "en": "Lin, party of two? Your table's ready. Right this way.",
+          "zh": "林，两位是吗？位子准备好了，这边请。",
+          "words": [
+            ["party of two", "两位客人；party 在餐厅指一起来的一拨人"],
+            ["Right this way", "这边请，领位时的固定说法"]
+          ],
+          "grammar": ["fixed"],
+          "note": "有的餐厅会发短信通知你入座，等位时留意手机。"
+        },
+        {
+          "id": "s03-05",
+          "type": "say",
+          "en": "Actually, is it OK if we sit in a booth instead?",
+          "zh": "那个，我们改坐卡座可以吗？",
+          "words": [
+            ["Actually", "其实、那个……；临时改主意或提出不同想法时开头"],
+            ["is it OK if we", "我们……可以吗？征求同意的委婉说法"],
+            ["in a booth", "坐卡座；booth 是靠墙、带软座和高靠背的座位"]
+          ],
+          "grammar": ["can-i"],
+          "chinglish": [
+            { "bad": "Can we sit on the sofa seats?", "why": "餐厅的卡座叫 booth，不叫 sofa；坐在卡座里用 in。" }
+          ],
+          "alt": [
+            { "en": "Actually, could we get a booth instead?", "note": "用 Could we get 直接要，同样客气。" }
+          ],
+          "note": "想坐窗边说 by the window，想坐外面说 outside。"
+        }
+      ]
+    },
+    {
+      "title": "点饮料和主菜",
+      "intro": "服务员过来招呼你们，先问喝什么。",
+      "sentences": [
+        {
+          "id": "s03-06",
+          "type": "hear",
+          "who": "服务员",
+          "en": "Hi guys, I'm Jen, and I'll be taking care of you tonight. Can I start you off with something to drink?",
+          "zh": "嗨，我是珍，今晚由我为你们服务。先给你们来点喝的吗？",
+          "words": [
+            ["taking care of you", "负责招待你们；服务员介绍自己时常说"],
+            ["start you off with", "先给你们上……；常用于先点饮料"]
+          ],
+          "grammar": [],
+          "note": "guys 不分男女，指“你们几位”。记住服务员的名字，之后有事都找这一位。"
+        },
+        {
+          "id": "s03-07",
+          "type": "say",
+          "en": "Could we just get two waters for now?",
+          "zh": "我们先要两杯水就行。",
+          "words": [
+            ["two waters", "两杯水；点餐时 water 可以按杯数说"],
+            ["for now", "暂时、先这样"]
+          ],
+          "grammar": ["would-like", "countable"],
+          "chinglish": [
+            { "bad": "First give us two cups of water.", "why": "“先来”直译成 First give us，像命令；“暂时先”用 for now。" }
+          ],
+          "alt": [
+            { "en": "Just water for now, thanks.", "note": "只说要什么，更随意。" }
+          ],
+          "note": "水通常默认加冰，不要冰就说 No ice, please。"
+        },
+        {
+          "id": "s03-08",
+          "type": "say",
+          "en": "What do you recommend? It's our first time here.",
+          "zh": "你们推荐什么？我们是第一次来。",
+          "words": [
+            ["What do you recommend", "你推荐什么？点菜时最常用的问法"],
+            ["our first time here", "第一次来这儿"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "What do you recommend us to order?", "why": "recommend 后面一般不接“人 + to do”；直接问 What do you recommend? 就行。" },
+            { "bad": "This is our first time to come here.", "why": "first time to come 是中式说法，说 our first time here 就行。" }
+          ],
+          "alt": [
+            { "en": "What's good here?", "note": "更随意的问法，美国人很常说。" }
+          ],
+          "sound": "recommend 重音在最后的 mend"
+        },
+        {
+          "id": "s03-09",
+          "type": "hear",
+          "who": "服务员",
+          "en": "Honestly, you can't go wrong with the ribeye. It comes with a side salad.",
+          "zh": "说真的，点肋眼牛排准没错。配一份小沙拉。",
+          "words": [
+            ["you can't go wrong with", "选……不会错；推荐时常用"],
+            ["comes with", "（菜）配有、附带"]
+          ],
+          "grammar": [],
+          "note": "菜单上看不懂的菜，可以问 What's in it? 或 What comes with it?"
+        },
+        {
+          "id": "s03-10",
+          "type": "say",
+          "en": "Great, I'll go with that, medium rare. Dressing on the side, please.",
+          "zh": "好，那我就点这个，三分熟。沙拉酱另外放，谢谢。",
+          "words": [
+            ["I'll go with that", "那我就选这个；采纳别人推荐时常说"],
+            ["medium rare", "三分熟左右，切开中间还是红的"],
+            ["on the side", "（酱料）另外装，不直接浇在菜上"]
+          ],
+          "grammar": ["will-offer"],
+          "chinglish": [
+            { "bad": "Please put the sauce separately.", "why": "沙拉酱叫 dressing，不叫 sauce；“另外放”美国人说 on the side。" }
+          ],
+          "note": "熟度从生到熟：rare、medium rare、medium、medium well、well done。"
+        }
+      ]
+    },
+    {
+      "title": "过敏和忌口",
+      "intro": "你对坚果过敏，朋友吃素，得跟服务员说清楚。",
+      "sentences": [
+        {
+          "id": "s03-11",
+          "type": "say",
+          "en": "Oh, and I'm allergic to nuts. Does the salad have any nuts in it?",
+          "zh": "对了，我对坚果过敏。沙拉里有坚果吗？",
+          "words": [
+            ["allergic to", "对……过敏；介词用 to"],
+            ["any nuts in it", "里面有没有坚果；in it 指菜里"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "I'm allergic with nuts.", "why": "allergic 后面固定接 to，不用 with 或 for。" },
+            { "bad": "I have allergy to nuts.", "why": "allergy 是可数名词，前面要加 an；更常说 I'm allergic to nuts。" }
+          ],
+          "sound": "allergy 重音在前（AL），allergic 重音在中间（LER）"
+        },
+        {
+          "id": "s03-12",
+          "type": "hear",
+          "who": "服务员",
+          "en": "It does have walnuts, but I'll have the kitchen leave them off.",
+          "zh": "里面确实有核桃，不过我会让厨房别放。",
+          "words": [
+            ["It does have", "确实有；does 放在动词前表示强调"],
+            ["have the kitchen leave them off", "让厨房不放；have 某人做某事，leave off 是去掉"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "note": "过敏严重就说 It's a severe allergy，厨房会更注意交叉污染。"
+        },
+        {
+          "id": "s03-13",
+          "type": "say",
+          "en": "My friend's vegetarian. Do you have any vegetarian options?",
+          "zh": "我朋友吃素。你们有素食可以选吗？",
+          "words": [
+            ["My friend's vegetarian", "我朋友吃素；vegetarian 可以直接当形容词用"],
+            ["vegetarian options", "素食的选择；options 指菜单上可选的菜"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Do you have any dishes for vegetarian?", "why": "vegetarian 作名词要加 s；餐厅里更常说 vegetarian options。" },
+            { "bad": "My friend only eats vegetables.", "why": "“吃素”不等于只吃蔬菜，听着像不吃主食；直接说 She's vegetarian。" }
+          ],
+          "alt": [
+            { "en": "Is there anything vegetarian on the menu?", "note": "问菜单上有没有素的，同样常用。" }
+          ],
+          "note": "连蛋奶都不吃的严格素食叫 vegan。"
+        },
+        {
+          "id": "s03-14",
+          "type": "hear",
+          "who": "服务员",
+          "en": "Yeah, the veggie tacos are really good, and the mushroom pasta is vegetarian too.",
+          "zh": "有的，素塔可很好吃，蘑菇意面也是素的。",
+          "words": [
+            ["veggie tacos", "素塔可；veggie 是“蔬菜、素食”的口语简称"]
+          ],
+          "grammar": [],
+          "sound": "veggie 的 gg 读 j 的音，像 VEH-jee"
+        },
+        {
+          "id": "s03-15",
+          "type": "say",
+          "en": "She'll get the veggie tacos. Could you make them without cilantro?",
+          "zh": "她要素塔可。能做成不放香菜的吗？",
+          "words": [
+            ["She'll get", "她要……；替别人点菜时说"],
+            ["without cilantro", "不放香菜；美国把香菜叶叫 cilantro"]
+          ],
+          "grammar": ["will-offer", "polite-request"],
+          "chinglish": [
+            { "bad": "Don't put coriander in it, please.", "why": "香菜叶美国叫 cilantro，coriander 多是英式说法；Don't 开头也像命令。" }
+          ],
+          "alt": [
+            { "en": "She'll have the veggie tacos, no cilantro.", "note": "菜名后直接加 no……，点菜时最简短常用。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "上菜出问题",
+      "intro": "等了很久，菜上来了却不太对。",
+      "sentences": [
+        {
+          "id": "s03-16",
+          "type": "say",
+          "en": "Excuse me, we ordered a while ago. Any idea how much longer it'll be?",
+          "zh": "不好意思，我们点了有一会儿了。知道大概还要多久吗？",
+          "words": [
+            ["a while ago", "有一阵子之前；不说具体多久"],
+            ["Any idea how much longer", "知不知道还要多久；省略了 Do you have"]
+          ],
+          "grammar": ["indirect-question"],
+          "chinglish": [
+            { "bad": "Our dishes still haven't come. Please hurry up.", "why": "Please hurry up 对服务员像命令，很冲；用问句委婉地催。" }
+          ],
+          "alt": [
+            { "en": "Sorry to bother you, but is our food almost ready?", "note": "先说 Sorry to bother you 道个歉，更客气。" }
+          ],
+          "note": "叫服务员别喊 Waiter，也别打响指；等他经过时招手说 Excuse me。"
+        },
+        {
+          "id": "s03-17",
+          "type": "hear",
+          "who": "服务员",
+          "en": "I'm so sorry about the wait. Let me go check on that for you.",
+          "zh": "真抱歉让你们久等了。我去帮你们看看。",
+          "words": [
+            ["sorry about the wait", "抱歉让你久等；wait 作名词"],
+            ["check on that", "去查看一下（进度、情况）"]
+          ],
+          "grammar": ["phrasal-verb"]
+        },
+        {
+          "id": "s03-18",
+          "type": "say",
+          "en": "Sorry, I think these have chicken in them. She ordered the veggie tacos.",
+          "zh": "不好意思，这个里面好像有鸡肉。她点的是素塔可。",
+          "words": [
+            ["have chicken in them", "里面有鸡肉；them 指这几个塔可"],
+            ["She ordered", "她点的是……"]
+          ],
+          "grammar": ["softener", "past-simple"],
+          "chinglish": [
+            { "bad": "You gave us the wrong dish.", "why": "直接说对方弄错了，有指责的味道；先用 I think 委婉地说出问题。" }
+          ]
+        },
+        {
+          "id": "s03-19",
+          "type": "say",
+          "en": "Also, I asked for medium rare, but this is more like well done.",
+          "zh": "还有，我要的是三分熟，可这个更像全熟。",
+          "words": [
+            ["asked for", "要求的、点的是……"],
+            ["more like well done", "更像是全熟；more like 用来纠正、说实际情况"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "My steak is too cooked.", "why": "“太熟了”直译成 too cooked 不对；做过头说 overcooked。" },
+            { "bad": "I ordered medium rare, but you made it well done.", "why": "you made it 像在指责；说 this is well done 只描述情况，更客气。" }
+          ],
+          "alt": [
+            { "en": "Sorry, this is a little overcooked for me.", "note": "用 overcooked 说“做过头了”，加 a little 和 for me 更委婉。" }
+          ]
+        },
+        {
+          "id": "s03-20",
+          "type": "hear",
+          "who": "服务员",
+          "en": "Oh no, I'm so sorry about that. Let me take these back and get that fixed for you.",
+          "zh": "哎呀，真对不起。我把这些拿回去，给你们重新弄好。",
+          "words": [
+            ["take these back", "把这些拿回去（厨房）"],
+            ["get that fixed", "把问题解决好；服务业常用"]
+          ],
+          "grammar": ["phrasal-verb"]
+        }
+      ]
+    },
+    {
+      "title": "打包结账",
+      "intro": "晚饭吃完了，你们打包剩菜，准备结账。",
+      "sentences": [
+        {
+          "id": "s03-21",
+          "type": "say",
+          "en": "Could I get a box for this?",
+          "zh": "这个能给我个盒子打包吗？",
+          "words": [
+            ["a box for this", "装这个的盒子；餐厅打包就是要个盒子"]
+          ],
+          "grammar": ["would-like"],
+          "chinglish": [
+            { "bad": "Can you help me pack this?", "why": "pack 是收拾行李、装箱，“帮我打包”不能直译；剩菜打包就要个 box。" }
+          ],
+          "alt": [
+            { "en": "Could we get a to-go box?", "note": "to-go box 说明是带走用的盒子，同样常用。" }
+          ],
+          "note": "服务员也常主动问 Do you want a box for that? 答 Yes, please. 就行。"
+        },
+        {
+          "id": "s03-22",
+          "type": "say",
+          "en": "And could we get the check whenever you get a chance?",
+          "zh": "还有，您方便的时候把账单拿来好吗？",
+          "words": [
+            ["the check", "（餐厅的）账单；美国多说 check"],
+            ["whenever you get a chance", "你方便的时候；让请求不显得催"]
+          ],
+          "grammar": ["polite-request", "softener"],
+          "chinglish": [
+            { "bad": "Waiter, the bill, please.", "why": "美国餐厅更常说 check；直接喊 Waiter 也显得不太客气。" }
+          ],
+          "alt": [
+            { "en": "Can we get the check, please?", "note": "简单直接，也完全礼貌。" }
+          ],
+          "note": "美国餐厅一般不会催你结账，要自己开口，或者做个签字的手势。"
+        },
+        {
+          "id": "s03-23",
+          "type": "hear",
+          "who": "服务员",
+          "en": "Sure thing. Will that be together or separate?",
+          "zh": "好的。你们一起付还是分开付？",
+          "words": [
+            ["Sure thing", "好的、没问题；口语应答"],
+            ["together or separate", "一起付还是分开付"]
+          ],
+          "grammar": ["fixed"],
+          "note": "Separate 是各付各点的菜，Together 是一张单一起付。",
+          "sound": "separate 作形容词时结尾读 rit，不读 rate"
+        },
+        {
+          "id": "s03-24",
+          "type": "say",
+          "en": "Could you split it evenly between these two cards?",
+          "zh": "能把钱平摊到这两张卡上吗？",
+          "words": [
+            ["split it evenly", "平均分摊"],
+            ["between these two cards", "分到这两张卡上"]
+          ],
+          "grammar": ["polite-request"],
+          "chinglish": [
+            { "bad": "We want to AA.", "why": "AA 制是中文里的说法，美国人听不懂；平摊说 split it。" },
+            { "bad": "We'll go Dutch.", "why": "课本教的 go Dutch 现在很少用，对服务员说更奇怪；直接说 split it。" }
+          ],
+          "alt": [
+            { "en": "Can you put half on each card?", "note": "直接说“每张卡刷一半”，意思一样。" }
+          ],
+          "note": "很多餐厅服务员会把卡拿去刷，回来再让你在小票上签字、填小费。"
+        },
+        {
+          "id": "s03-25",
+          "type": "say",
+          "en": "Is the tip already included, or do I add it myself?",
+          "zh": "小费已经算进去了吗？还是我自己加？",
+          "words": [
+            ["already included", "已经包含在内"],
+            ["add it myself", "自己加上"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Is the tip already inside?", "why": "“包含在里面”直译成 inside 不对；账单含不含某项用 included。" }
+          ],
+          "alt": [
+            { "en": "Does this include the tip?", "note": "用 include 问账单含不含小费，更简短。" }
+          ],
+          "note": "小费一般按账单比例给，小票上有时印着建议金额；人多时有的店会自动加。"
+        }
+      ]
+    },
+    {
+      "title": "咖啡店点单",
+      "intro": "第二天早上，你去街角的咖啡店买早餐。",
+      "sentences": [
+        {
+          "id": "s03-26",
+          "type": "hear",
+          "who": "店员",
+          "en": "Hi there! What can I get started for you?",
+          "zh": "你好！想点什么？",
+          "words": [
+            ["What can I get started for you", "想点什么？咖啡店常用，意思是“我先帮你做上”"]
+          ],
+          "grammar": ["fixed"],
+          "note": "也常听到 What can I get you? 意思一样。"
+        },
+        {
+          "id": "s03-27",
+          "type": "say",
+          "en": "Can I get a medium iced latte with oat milk?",
+          "zh": "能给我一杯中杯冰拿铁吗？要燕麦奶的。",
+          "words": [
+            ["medium", "中杯；小杯 small，大杯 large"],
+            ["iced latte", "冰拿铁；冰的饮料用 iced"],
+            ["with oat milk", "用燕麦奶（代替牛奶）"]
+          ],
+          "grammar": ["would-like"],
+          "chinglish": [
+            { "bad": "I want a middle cup of ice latte.", "why": "中杯是 medium，不是 middle cup；冰饮是 iced latte，不是 ice latte。" }
+          ],
+          "note": "有的连锁店杯型有自己的叫法，说 small、medium、large 一般也听得懂。",
+          "sound": "iced 的 d 和后面的 latte 连读，几乎听不出来"
+        },
+        {
+          "id": "s03-28",
+          "type": "say",
+          "en": "And a blueberry muffin, please. Could you warm it up?",
+          "zh": "再要一个蓝莓玛芬。能帮我热一下吗？",
+          "words": [
+            ["warm it up", "把它热一下；代词要放在 warm 和 up 中间"]
+          ],
+          "grammar": ["phrasal-verb", "polite-request"],
+          "chinglish": [
+            { "bad": "Could you warm up it?", "why": "宾语是 it、them 这类代词时，要放在中间：warm it up。" }
+          ]
+        },
+        {
+          "id": "s03-29",
+          "type": "hear",
+          "who": "店员",
+          "en": "You got it. Is that for here or to go? And can I get a name for the order?",
+          "zh": "好嘞。在这儿吃还是带走？订单写什么名字？",
+          "words": [
+            ["You got it", "好的、没问题；服务业常用的应答"],
+            ["for here or to go", "在店里吃还是带走"],
+            ["a name for the order", "订单上的名字，做好了叫你"]
+          ],
+          "grammar": ["fixed"]
+        },
+        {
+          "id": "s03-30",
+          "type": "say",
+          "en": "To go, please. The name's Lin.",
+          "zh": "带走，谢谢。名字是林。",
+          "words": [
+            ["To go", "带走；在店里吃说 for here"],
+            ["The name's", "名字是……；报名字时的随意说法"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "Take away, please.", "why": "takeaway 是英式说法；美国说 to go。" }
+          ],
+          "note": "名字容易被写错，可以拼一下：Lin, L-I-N，或者用个好念的英文名。"
+        }
+      ]
+    }
+  ]
+}

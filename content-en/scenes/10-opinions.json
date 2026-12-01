@@ -1,0 +1,511 @@
+{
+  "id": "s10",
+  "title": "表达看法和感受",
+  "stage": 2,
+  "groups": [
+    {
+      "title": "说说看法",
+      "intro": "你和朋友刚看完一部超级英雄电影。",
+      "sentences": [
+        {
+          "id": "s10-01",
+          "type": "hear",
+          "who": "朋友",
+          "en": "So what did you think of the movie?",
+          "zh": "那你觉得这部电影怎么样？",
+          "words": [
+            ["what did you think of", "你觉得……怎么样？问别人看法最常用的说法"]
+          ],
+          "grammar": ["past-simple"],
+          "note": "问看法说 What did you think of，不说 How do you think。",
+          "sound": "what did you 口语里常连读，听起来像 whadja"
+        },
+        {
+          "id": "s10-02",
+          "type": "say",
+          "en": "Honestly, I feel like it was a little too long.",
+          "zh": "说实话，我觉得有点太长了。",
+          "words": [
+            ["Honestly", "说实话；放在句首，引出真实想法"],
+            ["I feel like", "我觉得……，口语里说看法最常用，后面接完整的句子"],
+            ["a little too long", "有点太长；a little too 委婉地说“有点过了”"]
+          ],
+          "grammar": ["softener", "past-simple"],
+          "chinglish": [
+            { "bad": "In my opinion, this movie is too long.", "why": "In my opinion 偏正式，像在会上发言；朋友聊天常说 I feel like 或 I think。" }
+          ],
+          "alt": [
+            { "en": "To be honest, it felt a little long to me.", "note": "felt 是“看着感觉”，to me 强调只是个人感受，更委婉。" }
+          ],
+          "note": "I feel like 在这里不是“感觉像”，而是“我觉得”。"
+        },
+        {
+          "id": "s10-03",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Really? I loved it. The ending totally got me.",
+          "zh": "真的吗？我很喜欢啊。结尾一下子就戳中我了。",
+          "words": [
+            ["totally got me", "一下子打动了我；get 口语里可以指“触动、击中”"]
+          ],
+          "grammar": ["past-simple"]
+        },
+        {
+          "id": "s10-04",
+          "type": "say",
+          "en": "The ending was great, but the first half kind of dragged.",
+          "zh": "结尾是挺好的，但前半段有点拖。",
+          "words": [
+            ["the first half", "前半段；后半段是 the second half"],
+            ["kind of dragged", "有点拖沓；drag 常说电影、会议拖得慢、没劲"]
+          ],
+          "grammar": ["softener", "past-simple"],
+          "chinglish": [
+            { "bad": "The rhythm of the first half was too slow.", "why": "rhythm 多指音乐节拍；说电影节奏慢，口语直接说 dragged 或 slow。" }
+          ],
+          "alt": [
+            { "en": "I liked the ending, but the first half was kind of slow.", "note": "用 slow 说“慢”，意思一样，更简单。" }
+          ],
+          "note": "先肯定对方喜欢的地方，再说自己的意见，聊天更顺。"
+        },
+        {
+          "id": "s10-05",
+          "type": "say",
+          "en": "I guess superhero movies just aren't really my thing.",
+          "zh": "可能超级英雄电影就不太是我的菜吧。",
+          "words": [
+            ["I guess", "我想、大概吧；让结论听起来不那么绝对"],
+            ["aren't really my thing", "不太是我喜欢的类型；委婉地说不喜欢"]
+          ],
+          "grammar": ["softener"],
+          "chinglish": [
+            { "bad": "Superhero movies are not my type.", "why": "my type 一般指喜欢的异性类型；说东西不合口味用 not my thing。" },
+            { "bad": "Superhero movies are not my dish.", "why": "直译“不是我的菜”，英语没有这个说法。" }
+          ],
+          "alt": [
+            { "en": "I guess superhero movies just aren't for me.", "note": "aren't for me 也是“不适合我”，同样委婉常用。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "同意和反对",
+      "intro": "开会时，同事们在讨论每天的例会要不要开。",
+      "sentences": [
+        {
+          "id": "s10-06",
+          "type": "hear",
+          "who": "同事",
+          "en": "I don't know about you guys, but I think our daily meeting is kind of a waste of time.",
+          "zh": "不知道你们怎么看，我觉得每天开例会有点浪费时间。",
+          "words": [
+            ["I don't know about you guys, but", "不知道你们怎么想，但……；先给别人留余地再说看法"],
+            ["a waste of time", "浪费时间；注意有冠词 a"]
+          ],
+          "grammar": ["softener"],
+          "note": "you guys 是口语里的“你们”，男女都可以用。"
+        },
+        {
+          "id": "s10-07",
+          "type": "say",
+          "en": "I see your point, but it's the only time we all actually catch up.",
+          "zh": "我明白你的意思，不过也只有这个时候大家能真正通通气。",
+          "words": [
+            ["I see your point, but", "我明白你的意思，但……；先认可，再提不同看法"],
+            ["catch up", "互相通报近况、聊聊最新进展"]
+          ],
+          "grammar": ["softener", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "I don't agree with you. It's the only time we communicate.", "why": "开口就说 I don't agree 太直接；communicate 偏书面，口语说 talk。" }
+          ],
+          "alt": [
+            { "en": "I'm not so sure. It's kind of the only time we all talk.", "note": "I'm not so sure 是委婉的不同意，比 I disagree 软得多。" }
+          ]
+        },
+        {
+          "id": "s10-08",
+          "type": "hear",
+          "who": "另一位同事",
+          "en": "True, but it's supposed to be fifteen minutes, and it always runs over.",
+          "zh": "是没错，可它本来只该开十五分钟，结果每次都超时。",
+          "words": [
+            ["it's supposed to be", "本来应该是……（实际上不是）"],
+            ["runs over", "超时；会议、节目拖过了预定的时间"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s10-09",
+          "type": "say",
+          "en": "Totally. We always end up getting off track.",
+          "zh": "完全同意。我们老是聊着聊着就跑题了。",
+          "words": [
+            ["Totally", "完全同意；口语里单独用来附和"],
+            ["end up", "最后变成、结果却……，后面接 -ing"],
+            ["getting off track", "跑题、偏离正题"]
+          ],
+          "grammar": ["gerund-infinitive"],
+          "chinglish": [
+            { "bad": "I very agree with you.", "why": "very 不能修饰动词 agree；说 I totally agree，或只说 Totally。" }
+          ],
+          "alt": [
+            { "en": "That's true. We do get sidetracked a lot.", "note": "do 加在动词前表示“确实”；sidetracked 也是跑题。" }
+          ]
+        },
+        {
+          "id": "s10-10",
+          "type": "say",
+          "en": "What if we kept it, but only did it twice a week?",
+          "zh": "要不这样：例会还开，但一周只开两次？",
+          "words": [
+            ["What if we", "要不我们……？讨论时提建议很常用"],
+            ["twice a week", "一周两次"]
+          ],
+          "grammar": ["conditional"],
+          "chinglish": [
+            { "bad": "My suggestion is to change it to two times every week.", "why": "“我的建议是”像正式汇报，讨论时说 What if we；一周两次说 twice a week。" }
+          ],
+          "alt": [
+            { "en": "How about we just do it twice a week?", "note": "How about we 后面直接接动词原形，更随意。" }
+          ],
+          "note": "What if 后面用过去式 kept、did，语气更委婉；用现在时也可以。"
+        }
+      ]
+    },
+    {
+      "title": "说说心情",
+      "intro": "你和朋友喝咖啡，朋友看你状态不太好。",
+      "sentences": [
+        {
+          "id": "s10-11",
+          "type": "hear",
+          "who": "朋友",
+          "en": "You seem kind of out of it today. Everything okay?",
+          "zh": "你今天看着有点心不在焉。没事吧？",
+          "words": [
+            ["out of it", "没精神、心不在焉"],
+            ["Everything okay?", "没事吧？关心别人时的常用问法"]
+          ],
+          "grammar": ["softener"]
+        },
+        {
+          "id": "s10-12",
+          "type": "say",
+          "en": "I'm just really stressed out. I have a big presentation on Friday.",
+          "zh": "就是压力特别大。我周五有个很重要的汇报。",
+          "words": [
+            ["stressed out", "压力大、焦虑；说自己的状态"],
+            ["a big presentation", "重要的汇报或演讲；big 口语里常表示“重要”"]
+          ],
+          "grammar": ["prep-time-place"],
+          "chinglish": [
+            { "bad": "My pressure is very big.", "why": "直译“压力很大”；pressure 不说 big，说自己压力大用 I'm stressed。" },
+            { "bad": "I have an important report on Friday.", "why": "要当众讲的“汇报”是 presentation；report 多指书面报告。" }
+          ],
+          "alt": [
+            { "en": "I'm under a lot of pressure. I've got a big presentation Friday.", "note": "压力大也可以说 under pressure，介词用 under；口语里星期前的 on 常省掉。" }
+          ],
+          "sound": "stressed 的 ed 念 t，和 out 连读成 stres-tout"
+        },
+        {
+          "id": "s10-13",
+          "type": "say",
+          "en": "And to be honest, I've been feeling kind of homesick lately.",
+          "zh": "而且说实话，我最近有点想家。",
+          "words": [
+            ["to be honest", "说实话"],
+            ["homesick", "想家"],
+            ["lately", "最近（一直）；常和完成时连用"]
+          ],
+          "grammar": ["present-perfect-continuous", "softener"],
+          "chinglish": [
+            { "bad": "I miss my home very much recently.", "why": "recently 一般配完成时或过去时，不配一般现在时；说这阵子的状态常用 lately、these days。" }
+          ],
+          "alt": [
+            { "en": "Honestly, I really miss home these days.", "note": "miss home 也是想家，一般不加 my；these days 是“这阵子”。" }
+          ]
+        },
+        {
+          "id": "s10-14",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Aw, that's totally normal. Moving to a new country is a lot.",
+          "zh": "哎，这太正常了。搬到一个新的国家真的不容易。",
+          "words": [
+            ["totally normal", "再正常不过"],
+            ["is a lot", "让人吃不消、压力大；口语常用"]
+          ],
+          "grammar": ["gerund-infinitive"]
+        },
+        {
+          "id": "s10-15",
+          "type": "say",
+          "en": "On the bright side, my parents are visiting next month. I'm so excited!",
+          "zh": "不过往好处想，我爸妈下个月要来看我。我太兴奋了！",
+          "words": [
+            ["On the bright side", "往好处想；说完坏事再说好事"],
+            ["are visiting", "要来看我；进行时表示已经定好的安排"],
+            ["I'm so excited", "我好兴奋、好期待"]
+          ],
+          "grammar": ["present-continuous-plan", "so-such"],
+          "chinglish": [
+            { "bad": "I'm so exciting!", "why": "exciting 是“让人兴奋的”；说自己兴奋用 excited，否则成了“我这人很刺激”。" }
+          ],
+          "alt": [
+            { "en": "The good news is my parents are coming next month. I can't wait!", "note": "I can't wait 是“等不及了”，表达期待特别常用。" }
+          ],
+          "note": "excited 多是“期待、高兴”，不一定很激动。同理，觉得无聊说 I'm bored，不说 I'm boring。"
+        }
+      ]
+    },
+    {
+      "title": "客气地拒绝",
+      "intro": "你去朋友家吃晚饭，主人特别热情。",
+      "sentences": [
+        {
+          "id": "s10-16",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Can I get you a glass of wine? We just opened a really nice bottle.",
+          "zh": "给你倒杯葡萄酒吧？我们刚开了一瓶很不错的。",
+          "words": [
+            ["Can I get you", "要不要给你拿……？主人招待客人常用"],
+            ["a really nice bottle", "一瓶很好的（酒）；nice 口语里常表示“好、不错”"]
+          ],
+          "grammar": ["can-i"],
+          "note": "Can I get you 是在问你要不要，不是在征求许可。"
+        },
+        {
+          "id": "s10-17",
+          "type": "say",
+          "en": "I'll pass on the wine, thanks. I don't really drink.",
+          "zh": "葡萄酒我就不喝了，谢谢。我不怎么喝酒。",
+          "words": [
+            ["I'll pass on", "……我就不要了；婉拒别人给的东西"],
+            ["I don't really drink", "我不怎么喝酒；drink 单用就指喝酒"]
+          ],
+          "grammar": ["will-offer"],
+          "chinglish": [
+            { "bad": "Sorry, I can't drink.", "why": "can't drink 像有原因不能喝，比如要开车；不爱喝说 I don't really drink。" }
+          ],
+          "alt": [
+            { "en": "No thanks, I'm not much of a drinker.", "note": "not much of a drinker 是“不太喝酒的人”，同样委婉。" }
+          ],
+          "note": "想喝点别的，可以接一句 Could I just get some water?"
+        },
+        {
+          "id": "s10-18",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Here, have some more pasta. There's plenty!",
+          "zh": "来，再吃点意面。还多着呢！",
+          "words": [
+            ["have some more", "再吃点；have 口语里就是“吃、喝”"],
+            ["There's plenty", "还多着呢、管够"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s10-19",
+          "type": "say",
+          "en": "I'm good, thanks. I'm stuffed.",
+          "zh": "不用了，谢谢。我已经吃撑了。",
+          "words": [
+            ["I'm good", "不用了；婉拒时用，不是“我很好”"],
+            ["I'm stuffed", "吃撑了、再也吃不下；stuffed 是口语里的“撑”"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "No, thank you. I have eaten enough.", "why": "I have eaten enough 像在汇报，很生硬；吃饱了说 I'm full 或 I'm stuffed。" }
+          ],
+          "alt": [
+            { "en": "Oh, I couldn't eat another bite. It was delicious, though.", "note": "“一口也吃不下了”，顺便夸菜好吃，很得体。" }
+          ],
+          "note": "美国人一般不会再三劝，说了不用就真的不给了；想吃就直接说 Sure, thanks。"
+        },
+        {
+          "id": "s10-20",
+          "type": "say",
+          "en": "That's so nice of you, but I'll be fine. I only live a few blocks away.",
+          "zh": "（朋友说要开车送你回家）你人真好，不过我没事的。我家就隔几个街区。",
+          "words": [
+            ["That's so nice of you", "你真好；先领对方的情，再拒绝"],
+            ["I'll be fine", "我没问题的；让对方放心"],
+            ["a few blocks away", "隔几个街区；美国人说远近常用 block"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "No need, no need. My home is very close.", "why": "连说 No need 很生硬，要先谢对方好意；“我家很近”口语常说 I live really close。" }
+          ],
+          "alt": [
+            { "en": "Aw, thanks, but it's just a short walk. I'll be fine.", "note": "a short walk 是“走几步就到”。" }
+          ],
+          "note": "朋友说要开车送你回家，或要借你外套时，都可以这样婉拒。"
+        }
+      ]
+    },
+    {
+      "title": "跟邻居提意见",
+      "intro": "楼上邻居晚上放音乐很吵，你上门去说一下。",
+      "sentences": [
+        {
+          "id": "s10-21",
+          "type": "say",
+          "en": "Hi, sorry to bother you. I live right downstairs.",
+          "zh": "你好，不好意思打扰一下。我就住你楼下。",
+          "words": [
+            ["sorry to bother you", "不好意思打扰你；敲门、找人帮忙时的开场白"],
+            ["right downstairs", "就在楼下；right 表示“正好、就”"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Hello, I live under you.", "why": "直译“住你楼下”，under you 有点别扭；说 I live downstairs 或 below you。" },
+            { "bad": "Sorry to disturb you.", "why": "disturb 偏正式，像“请勿打扰”的牌子；敲门时说 sorry to bother you。" }
+          ],
+          "note": "先说清自己住哪儿，对方马上就知道你为什么来。"
+        },
+        {
+          "id": "s10-22",
+          "type": "say",
+          "en": "I was wondering if you could keep the music down a little after ten.",
+          "zh": "我想问问，晚上十点以后，音乐能不能稍微小声一点？",
+          "words": [
+            ["I was wondering if you could", "不知道你能不能……；非常委婉的请求"],
+            ["keep the music down", "把音乐声音放小；keep it down 就是“小声点”"]
+          ],
+          "grammar": ["softener", "polite-request"],
+          "chinglish": [
+            { "bad": "Your music is too noisy. Please make it smaller.", "why": "一上来就指责太冲；调小音量说 turn down，smaller 是尺寸变小。" }
+          ],
+          "alt": [
+            { "en": "Would you mind turning the music down a bit at night?", "note": "Would you mind 后面接 -ing，也很客气；turn down 是调小音量。" }
+          ],
+          "note": "I was wondering 虽然是过去时，说的却是现在的请求，过去时让语气更软。"
+        },
+        {
+          "id": "s10-23",
+          "type": "hear",
+          "who": "邻居",
+          "en": "Oh no, I'm so sorry! I didn't realize it was that loud.",
+          "zh": "哎呀，真对不起！我都没意识到有那么吵。",
+          "words": [
+            ["didn't realize", "没意识到"],
+            ["that loud", "那么吵；that 在这里是“那么”"]
+          ],
+          "grammar": ["past-simple"]
+        },
+        {
+          "id": "s10-24",
+          "type": "say",
+          "en": "No worries. I just have to be up early for work.",
+          "zh": "没事。我只是得早起上班。",
+          "words": [
+            ["No worries", "没事、别在意；回应道歉很常用"],
+            ["have to be up early", "得早起；be up 是“起床了、醒着”"]
+          ],
+          "grammar": ["modal-should"],
+          "chinglish": [
+            { "bad": "Never mind.", "why": "never mind 常表示“算了、当我没说”，这里像是收回了请求；回应道歉说 No worries。" }
+          ],
+          "alt": [
+            { "en": "It's okay. I just have an early morning tomorrow.", "note": "have an early morning 是“明天得早起”的常用说法。" }
+          ],
+          "sound": "have to 口语常念成 hafta"
+        },
+        {
+          "id": "s10-25",
+          "type": "hear",
+          "who": "邻居",
+          "en": "Totally get it. We'll keep it down from now on.",
+          "zh": "完全理解。以后我们会小声点的。",
+          "words": [
+            ["Totally get it", "完全理解；get 在这里是“懂”"],
+            ["keep it down", "小声点"],
+            ["from now on", "从现在起、以后"]
+          ],
+          "grammar": ["will-offer"]
+        }
+      ]
+    },
+    {
+      "title": "道歉和道谢",
+      "intro": "朋友来帮你搬家，忙了一整天。",
+      "sentences": [
+        {
+          "id": "s10-26",
+          "type": "say",
+          "en": "Oops, my bad! Did I just step on your foot?",
+          "zh": "哎呀，怪我！我刚才是不是踩到你脚了？",
+          "words": [
+            ["my bad", "我的错、怪我；熟人之间的小失误用"],
+            ["step on", "踩到；介词 on 不能省"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "Sorry, I stepped your foot.", "why": "“踩到”要说 step on，on 不能省。" }
+          ],
+          "note": "my bad 只用于小事，而且很随便；真做错了事要说 I'm so sorry。"
+        },
+        {
+          "id": "s10-27",
+          "type": "say",
+          "en": "I'm so sorry this took all day. I thought it'd be a lot quicker.",
+          "zh": "真不好意思，折腾了一整天。我本来以为会快很多。",
+          "words": [
+            ["took all day", "花了一整天"],
+            ["I thought it'd be", "我本以为会……（结果不是）；it'd 是 it would"]
+          ],
+          "grammar": ["past-simple", "comparative"],
+          "chinglish": [
+            { "bad": "Sorry for wasting your time.", "why": "waste 暗示白忙一场；占用了别人时间说 Sorry this took so long。" },
+            { "bad": "I thought it will be faster.", "why": "过去以为的事要用 would（it'd），不用 will。" }
+          ]
+        },
+        {
+          "id": "s10-28",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Are you kidding? That's what friends are for.",
+          "zh": "说什么呢？朋友不就是干这个的嘛。",
+          "words": [
+            ["Are you kidding?", "开什么玩笑？这里是说“这有什么好道歉的”"],
+            ["That's what friends are for", "朋友不就是互相帮忙的嘛"]
+          ],
+          "grammar": ["fixed"]
+        },
+        {
+          "id": "s10-29",
+          "type": "say",
+          "en": "Seriously, thank you. I really appreciate it.",
+          "zh": "说真的，谢谢你。我真的很感激。",
+          "words": [
+            ["Seriously", "说真的；强调是真心话"],
+            ["I really appreciate it", "真的很感谢；比 thank you 更郑重"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "I'm really appreciate it.", "why": "appreciate 是动词，前面不加 am；或者换成 I'm really grateful。" },
+            { "bad": "You have worked hard today.", "why": "直译“今天辛苦了”，听着像领导夸下属；朋友帮忙就直接道谢。" }
+          ]
+        },
+        {
+          "id": "s10-30",
+          "type": "say",
+          "en": "You're a lifesaver. Dinner's on me tonight.",
+          "zh": "你真是我的救星。今晚的饭我请。",
+          "words": [
+            ["You're a lifesaver", "你真是救了我；夸张地表示感谢"],
+            ["Dinner's on me", "晚饭我请；…is on me 表示我来买单"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "I invite you to eat dinner tonight.", "why": "直译“我请你吃饭”，invite 只是邀请，听不出你买单；说 dinner's on me。" }
+          ],
+          "alt": [
+            { "en": "I owe you one. Let me buy you dinner tonight.", "note": "I owe you one 是“欠你一个人情”；buy you dinner 是请你吃饭。" }
+          ]
+        }
+      ]
+    }
+  ]
+}

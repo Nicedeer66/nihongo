@@ -1,0 +1,517 @@
+{
+  "id": "s02",
+  "title": "酒店住宿",
+  "stage": 1,
+  "groups": [
+    {
+      "title": "前台入住",
+      "intro": "你到了酒店，在前台办理入住。",
+      "sentences": [
+        {
+          "id": "s02-01",
+          "type": "say",
+          "en": "Hi, I'm checking in. The reservation is under Lin.",
+          "zh": "你好，我来办入住，预订的名字是林。",
+          "words": [
+            ["checking in", "办理入住；“我来办入住”就说 I'm checking in"],
+            ["under Lin", "用 Lin 这个名字（订的）；预订人名字用 under 引出"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Hello, I have ordered a room.", "why": "订房说 book 或 have a reservation；order 是点菜、网购下单。" },
+            { "bad": "The name of the reservation is Lin.", "why": "照中文直译，绕了一圈；美国人说 It's under Lin。" }
+          ],
+          "alt": [
+            { "en": "Hi, I have a reservation under Lin.", "note": "先说“我有预订”，前台一听就懂，同样常用。" }
+          ],
+          "note": "一般报姓就能查到。前台没听清的话，就一个字母一个字母拼出来。"
+        },
+        {
+          "id": "s02-02",
+          "type": "hear",
+          "who": "前台",
+          "en": "Welcome! Can I see a photo ID and the card you booked with?",
+          "zh": "欢迎！请出示一下带照片的证件，还有您订房时用的那张卡。",
+          "words": [
+            ["photo ID", "带照片的身份证件；外国游客给护照就行"],
+            ["the card you booked with", "订房时用的那张卡；with 放在句尾"]
+          ],
+          "grammar": ["can-i"]
+        },
+        {
+          "id": "s02-03",
+          "type": "say",
+          "en": "Here's my passport. I already paid for the room online, though.",
+          "zh": "这是我的护照。不过房费我已经在网上付过了。",
+          "words": [
+            ["Here's my passport", "这是我的护照；递东西时用 Here's..."],
+            ["paid for the room", "付了房费；为某样东西付钱用 pay for"],
+            ["though", "放在句末表示“不过”，口语常用"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "I have already paid the room fee on the internet.", "why": "“房费”“在网上”都是直译；口语说 paid for the room online。" },
+            { "bad": "I already paid the room.", "why": "漏了 for：pay the room 像是把钱付给房间，要说 pay for the room。" }
+          ],
+          "alt": [
+            { "en": "Here you go. The room's already paid for, though.", "note": "以房间作主语，be paid for 表示“钱已经付清了”。" }
+          ],
+          "note": "就算提前付过房费，入住时前台往往还要刷卡做预授权，退房后解除。"
+        },
+        {
+          "id": "s02-04",
+          "type": "hear",
+          "who": "前台",
+          "en": "Right, this is just a hold for incidentals. It'll be released after you check out.",
+          "zh": "对，这只是一笔预授权，用来担保杂费，退房后就会解除。",
+          "words": [
+            ["a hold", "预授权：先冻结一笔钱，不是真的扣款"],
+            ["incidentals", "杂费，比如房间里的消费、损坏赔偿"],
+            ["be released", "（冻结的钱）被解除，额度退回"]
+          ],
+          "grammar": [],
+          "note": "冻结多少、多久解冻，各酒店和银行不一样，以前台说的为准。"
+        },
+        {
+          "id": "s02-05",
+          "type": "say",
+          "en": "Got it. I know it's early, but is the room ready by any chance?",
+          "zh": "明白了。我知道来得有点早，不过房间会不会已经好了？",
+          "words": [
+            ["Got it", "明白了；口语里比 I understand 常用"],
+            ["by any chance", "会不会、有没有可能；问问看，不强求"]
+          ],
+          "grammar": ["softener"],
+          "chinglish": [
+            { "bad": "Can I check in in advance?", "why": "in advance 是“事先”，比如提前预订；提前入住说 check in early。" },
+            { "bad": "I come too early. Is my room OK now?", "why": "人已经到了，说 I'm early；房间“好了”用 ready，OK 听不出是打扫好了。" }
+          ],
+          "alt": [
+            { "en": "Any chance I could check in early?", "note": "省掉了 Is there，直接问能不能提前入住，口语很常见。" }
+          ],
+          "note": "官方入住时间之前到，房间不一定准备好，问问不吃亏。",
+          "sound": "Got it 连读成 ga-dit，中间的 t 像轻轻的 d"
+        }
+      ]
+    },
+    {
+      "title": "酒店设施",
+      "intro": "前台说房间好了，你顺便问问酒店的情况。",
+      "sentences": [
+        {
+          "id": "s02-06",
+          "type": "hear",
+          "who": "前台",
+          "en": "You're in luck, it's ready! You're in room fourteen twelve, and the elevators are right around the corner.",
+          "zh": "您运气不错，房间好了！您住1412，电梯拐个弯就到。",
+          "words": [
+            ["You're in luck", "你运气好；说好消息之前常用"],
+            ["You're in room fourteen twelve", "你住1412房间；住哪间用 in"],
+            ["right around the corner", "拐个弯就到，离得很近"]
+          ],
+          "grammar": ["prep-time-place"]
+        },
+        {
+          "id": "s02-07",
+          "type": "say",
+          "en": "Does the room come with breakfast?",
+          "zh": "这个房间含早餐吗？",
+          "words": [
+            ["come with", "附带、含有；房间、套餐“含”什么常用 come with"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "Does my room contain breakfast?", "why": "直译“含早”；contain 指容器里装着东西，房间不会“装着”早餐。" }
+          ],
+          "alt": [
+            { "en": "Is breakfast included?", "note": "问“早餐包含在内吗”，最常见的问法。" }
+          ],
+          "note": "酒店网站上写 complimentary breakfast，就是含免费早餐。"
+        },
+        {
+          "id": "s02-08",
+          "type": "hear",
+          "who": "前台",
+          "en": "It does. It's served in the lobby from 6:30 to 10.",
+          "zh": "含的。早餐在大堂供应，六点半到十点。",
+          "words": [
+            ["It does", "含的。回答 Does... 问句，用 does 简短回答"],
+            ["It's served", "（餐食）供应；serve 是供应、上菜"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s02-09",
+          "type": "say",
+          "en": "How do I get on the Wi-Fi?",
+          "zh": "无线网怎么连？",
+          "words": [
+            ["get on the Wi-Fi", "连上无线网；get on 表示接入（网络）"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "How to connect the Wi-Fi?", "why": "How to... 不是完整问句，要说 How do I...；connect 后面要加 to。" },
+            { "bad": "What is the password of the Wi-Fi?", "why": "用 of 很别扭；名词直接放前面修饰：the Wi-Fi password。" }
+          ],
+          "alt": [
+            { "en": "What's the Wi-Fi password?", "note": "直接问密码，最常见。" }
+          ]
+        },
+        {
+          "id": "s02-10",
+          "type": "say",
+          "en": "Do you have parking here? Is that extra?",
+          "zh": "你们这儿能停车吗？要另外收费吗？",
+          "words": [
+            ["Do you have parking", "有地方停车吗；parking 不可数，泛指停车位"],
+            ["Is that extra", "要另外收钱吗？extra 指额外的费用"]
+          ],
+          "grammar": ["countable"],
+          "chinglish": [
+            { "bad": "Does parking need extra money?", "why": "直译“要额外的钱吗”；问收不收费说 Is that extra?" },
+            { "bad": "Where can I stop my car?", "why": "stop 是让车停下来，把车停放一段时间要说 park。" }
+          ],
+          "note": "市中心的酒店停车常要另外付钱，有的只能代客泊车（valet）。"
+        }
+      ]
+    },
+    {
+      "title": "房间有问题",
+      "intro": "进房间后发现空调不凉，你打电话给前台。",
+      "sentences": [
+        {
+          "id": "s02-11",
+          "type": "say",
+          "en": "Hi, this is room fourteen twelve. The AC doesn't seem to be working.",
+          "zh": "你好，我是1412房间。空调好像坏了。",
+          "words": [
+            ["this is room fourteen twelve", "打电话报身份用 this is，不说 I am"],
+            ["doesn't seem to be working", "好像不工作了；比直接说坏了委婉"]
+          ],
+          "grammar": ["softener"],
+          "chinglish": [
+            { "bad": "Hello, I am room 1412.", "why": "电话里报身份用 This is；I am room 1412 像说自己是个房间。" },
+            { "bad": "The air-condition is broken.", "why": "没有 air-condition 这个说法；空调口语说 AC 或 air conditioning。" }
+          ],
+          "sound": "房号常两位两位地念：1412 读 fourteen twelve"
+        },
+        {
+          "id": "s02-12",
+          "type": "say",
+          "en": "I already tried the thermostat, but it's just blowing warm air.",
+          "zh": "温控器我已经调过了，可它吹的还是热风。",
+          "words": [
+            ["tried the thermostat", "试过调温控器；thermostat 是墙上调温度的面板"],
+            ["blowing warm air", "吹热风；空调吹出来的是 air"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "It still blows hot wind.", "why": "wind 是自然界的风，空调吹的是 air；正在发生的事要用进行时。" }
+          ],
+          "note": "温控器上一般有 Cool、Heat、Off 几挡，先看看是不是开错了。",
+          "sound": "thermostat 重音在第一个音节：THER-mo-stat"
+        },
+        {
+          "id": "s02-13",
+          "type": "hear",
+          "who": "前台",
+          "en": "Sorry about that! I'll send someone up from maintenance to take a look.",
+          "zh": "不好意思！我让维修部的人上去看一下。",
+          "words": [
+            ["send someone up", "派人上楼来"],
+            ["maintenance", "（酒店的）维修部门"],
+            ["take a look", "看一看、检查一下"]
+          ],
+          "grammar": ["will-offer"]
+        },
+        {
+          "id": "s02-14",
+          "type": "say",
+          "en": "Also, the room's right next to the ice machine, so it's pretty noisy.",
+          "zh": "还有，房间就挨着制冰机，挺吵的。",
+          "words": [
+            ["right next to", "就在……旁边；right 强调紧挨着"],
+            ["ice machine", "制冰机，美国酒店很多楼层都有"],
+            ["pretty noisy", "挺吵的；pretty 在口语里是“相当”"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "My room is beside the ice machine, so very noisy.", "why": "so 后面要跟完整的句子：so it's really noisy，不能像中文那样省掉主语。" }
+          ]
+        },
+        {
+          "id": "s02-15",
+          "type": "say",
+          "en": "Is there any way I could switch to a quieter room?",
+          "zh": "有没有可能给我换一间安静点的房间？",
+          "words": [
+            ["Is there any way I could", "有没有办法让我……；很委婉的请求"],
+            ["switch to", "换成、换到（另一个）"]
+          ],
+          "grammar": ["softener", "comparative"],
+          "chinglish": [
+            { "bad": "Can you change a room for me?", "why": "直译“给我换个房间”；换房说 switch rooms 或 change rooms，rooms 用复数。" }
+          ],
+          "alt": [
+            { "en": "Could I switch rooms?", "note": "只说换房，不提安静的要求，更简短。" }
+          ],
+          "note": "能不能换要看当天还有没有空房。"
+        }
+      ]
+    },
+    {
+      "title": "提要求",
+      "intro": "住下以后，你打电话给前台提几个要求。",
+      "sentences": [
+        {
+          "id": "s02-16",
+          "type": "say",
+          "en": "Hi, could I get a couple more towels and a toothbrush?",
+          "zh": "你好，能再给我几条毛巾和一支牙刷吗？",
+          "words": [
+            ["could I get", "我能要……吗？要东西的常用说法"],
+            ["a couple more towels", "再要两三条毛巾；more 放在数量词后面"]
+          ],
+          "grammar": ["would-like", "articles"],
+          "chinglish": [
+            { "bad": "Could I get two more towels and toothbrush?", "why": "toothbrush 是可数名词单数，前面要加 a；中文没有冠词，最容易漏。" },
+            { "bad": "Can you add two towels for me?", "why": "直译“加两条毛巾”；add 是往清单、菜里加东西，要东西说 two more towels。" }
+          ],
+          "note": "美国酒店房间里常常没有牙刷、拖鞋，需要的话问前台。"
+        },
+        {
+          "id": "s02-17",
+          "type": "hear",
+          "who": "前台",
+          "en": "Sure thing. I'll have housekeeping bring those right up.",
+          "zh": "没问题。我让客房部马上给您送上去。",
+          "words": [
+            ["Sure thing", "好的、没问题；比 OK 热情"],
+            ["have housekeeping bring", "让客房部送；have 加人加动词原形，表示安排别人做"],
+            ["right up", "马上送上楼"]
+          ],
+          "grammar": ["will-offer"]
+        },
+        {
+          "id": "s02-18",
+          "type": "say",
+          "en": "Also, would it be possible to get a late checkout tomorrow?",
+          "zh": "另外，明天能不能晚点退房？",
+          "words": [
+            ["would it be possible to", "有没有可能……；比 Can I 更客气"],
+            ["late checkout", "延迟退房；名词常连写成 checkout"]
+          ],
+          "grammar": ["softener"],
+          "chinglish": [
+            { "bad": "Can I delay my check-out time?", "why": "直译“推迟退房时间”，听着像改日期；酒店里固定说 late checkout。" }
+          ],
+          "alt": [
+            { "en": "Could I check out a little later tomorrow, like around one?", "note": "直接说想几点退；like 在这里是“大概、比如”。" }
+          ]
+        },
+        {
+          "id": "s02-19",
+          "type": "hear",
+          "who": "前台",
+          "en": "I can give you until noon. After that, there'd be an extra charge.",
+          "zh": "最晚可以给您到中午十二点。再晚的话就要另外收费了。",
+          "words": [
+            ["give you until noon", "让你待到中午；until 表示截止到"],
+            ["there'd be", "那就会有……；there would 的缩写"],
+            ["an extra charge", "额外收费"]
+          ],
+          "grammar": [],
+          "note": "能晚到几点、加不加钱，各家酒店不一样，以前台说的为准。"
+        },
+        {
+          "id": "s02-20",
+          "type": "say",
+          "en": "That works. And could I leave my bags with you after I check out?",
+          "zh": "可以。另外，退房以后我能把行李寄存在你们这儿吗？",
+          "words": [
+            ["That works", "可以、行；接受对方的安排时说"],
+            ["leave my bags with you", "把行李放你们这儿；寄存就说 leave"],
+            ["after I check out", "退房以后；从句用一般现在时表示将来"]
+          ],
+          "grammar": ["can-i"],
+          "chinglish": [
+            { "bad": "Can I deposit my luggage here?", "why": "deposit 多指存钱、付定金；寄存行李说 leave 或 store。" }
+          ],
+          "note": "前台给的行李牌要收好，取行李时要用。"
+        }
+      ]
+    },
+    {
+      "title": "退房结账",
+      "intro": "最后一天早上，你到前台退房结账。",
+      "sentences": [
+        {
+          "id": "s02-21",
+          "type": "say",
+          "en": "Hi, I'm checking out of room fourteen twelve. Here are the keys.",
+          "zh": "你好，1412房间退房。房卡给你。",
+          "words": [
+            ["checking out of", "从……退房；介词用 of"],
+            ["Here are the keys", "房卡给你；房卡一般也叫 keys"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "I want to return the room.", "why": "直译“退房”，return the room 像要把房子还回去；退房固定说 check out。" }
+          ],
+          "alt": [
+            { "en": "Hi, I'd like to check out, please. Room fourteen twelve.", "note": "先说要退房，再报房号，稍正式一点。" }
+          ],
+          "note": "不少酒店也能把房卡留下直接走，账单发到邮箱。"
+        },
+        {
+          "id": "s02-22",
+          "type": "hear",
+          "who": "前台",
+          "en": "Perfect. Here's your receipt. Everything look good?",
+          "zh": "好的。这是您的收据。您看看都没问题吧？",
+          "words": [
+            ["Here's your receipt", "这是您的收据"],
+            ["Everything look good", "都没问题吧？口语省掉了开头的 Does"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s02-23",
+          "type": "say",
+          "en": "Actually, there's a charge here I don't recognize. What's this for?",
+          "zh": "呃，这里有一笔费用我没印象。这是什么钱？",
+          "words": [
+            ["a charge", "一笔费用、扣款"],
+            ["I don't recognize", "我认不出、没印象；不知道哪来的"],
+            ["What's this for", "这是付什么的？问用途用 for"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "What is this money?", "why": "直译“这是什么钱”；问一笔费用是干什么的，说 What's this for?" },
+            { "bad": "There is a fee I don't know.", "why": "know 多指认识人、了解事；账单上不知道哪来的费用说 I don't recognize。" }
+          ],
+          "alt": [
+            { "en": "Sorry, what's this charge here?", "note": "指着账单直接问，更简短。" }
+          ]
+        },
+        {
+          "id": "s02-24",
+          "type": "hear",
+          "who": "前台",
+          "en": "Let me check. That's from the minibar. Looks like a bottle of water and some chips.",
+          "zh": "我查一下。这是迷你吧的消费，好像是一瓶水和一些薯片。",
+          "words": [
+            ["from the minibar", "迷你吧（房间里收费的小冰箱）的消费"],
+            ["Looks like", "看起来是；省掉了开头的 It"],
+            ["chips", "薯片；薯条叫 fries"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s02-25",
+          "type": "say",
+          "en": "I didn't touch anything in the minibar. Could you take that off the bill?",
+          "zh": "迷你吧里的东西我碰都没碰。能把这笔从账单上去掉吗？",
+          "words": [
+            ["didn't touch anything", "什么都没碰；强调完全没动过"],
+            ["take that off the bill", "把这笔从账单上去掉"]
+          ],
+          "grammar": ["past-simple", "polite-request"],
+          "chinglish": [
+            { "bad": "Please delete this fee from my bill.", "why": "delete 是删除文字、文件；去掉账单上的费用说 take it off。" }
+          ],
+          "alt": [
+            { "en": "I never used the minibar. Can you remove that charge?", "note": "remove the charge 是“撤掉这笔费用”，稍正式一点。" }
+          ],
+          "note": "有的迷你吧带感应器，东西拿起来再放回去也可能被记账。"
+        }
+      ]
+    },
+    {
+      "title": "住民宿",
+      "intro": "下一站你订了 Airbnb 民宿，跟房东联系入住。",
+      "sentences": [
+        {
+          "id": "s02-26",
+          "type": "say",
+          "en": "Hi! Just wanted to let you know we'll probably get in around ten tonight.",
+          "zh": "你好！跟你说一声，我们今晚大概十点到。",
+          "words": [
+            ["Just wanted to let you know", "跟你说一声；发消息常用的开头，省掉了 I"],
+            ["get in", "到达；口语里常代替 arrive"]
+          ],
+          "grammar": ["softener"],
+          "chinglish": [
+            { "bad": "I want to tell you that we will arrive at about 10 o'clock tonight.", "why": "像在发正式通知；给房东发消息说 Just wanted to let you know。" }
+          ],
+          "alt": [
+            { "en": "Hey, just a heads-up, we'll probably get in around ten tonight.", "note": "heads-up 是“提前打个招呼”，更随意。" }
+          ],
+          "note": "给房东发消息可以随意些，不用像写信那样用 Dear 开头。",
+          "sound": "let you 连读，听起来像 letcha"
+        },
+        {
+          "id": "s02-27",
+          "type": "hear",
+          "who": "房东",
+          "en": "Sounds good! It's self check-in. The door code is the last four digits of your phone number.",
+          "zh": "好的！这里是自助入住。门锁密码是你手机号的后四位。",
+          "words": [
+            ["Sounds good", "好的、可以；回应别人的安排时常用"],
+            ["self check-in", "自助入住，不用当面交钥匙"],
+            ["door code", "门锁密码；门锁的不说 password"],
+            ["the last four digits", "最后四位数字"]
+          ],
+          "grammar": [],
+          "note": "房规（几点以后要安静、垃圾怎么扔）一般写在房源页面上，入住前看一遍。"
+        },
+        {
+          "id": "s02-28",
+          "type": "say",
+          "en": "Hi, we're here, but the code isn't working. The lock just keeps beeping.",
+          "zh": "你好，我们到了，可是密码不管用。门锁一直嘀嘀响。",
+          "words": [
+            ["isn't working", "不管用；东西失灵都能说 not working"],
+            ["keeps beeping", "一直嘀嘀响；keep doing 表示反复、一直"]
+          ],
+          "grammar": ["gerund-infinitive"],
+          "chinglish": [
+            { "bad": "The password is wrong. The door can't open.", "why": "门锁密码叫 code，password 指账号密码；门打不开说 won't open。" }
+          ],
+          "alt": [
+            { "en": "Hey, we just got here, but the door code isn't working.", "note": "just got here 是“刚到”，口语很常用。" }
+          ]
+        },
+        {
+          "id": "s02-29",
+          "type": "hear",
+          "who": "房东",
+          "en": "So sorry! Try tapping the screen to wake it up, then put in the code.",
+          "zh": "真抱歉！先点一下屏幕把它唤醒，再输入密码。",
+          "words": [
+            ["Try tapping", "试着点一下；try doing 是试试某个办法"],
+            ["wake it up", "唤醒（屏幕、设备）"],
+            ["put in the code", "输入密码；put in 比 input 口语"]
+          ],
+          "grammar": ["gerund-infinitive", "phrasal-verb"]
+        },
+        {
+          "id": "s02-30",
+          "type": "say",
+          "en": "That worked, thanks! Also, the shower isn't getting hot. Is there a trick to it?",
+          "zh": "好了，谢谢！还有，淋浴的水热不起来。有什么窍门吗？",
+          "words": [
+            ["That worked", "成了、管用了"],
+            ["isn't getting hot", "热不起来；get 表示变得"],
+            ["Is there a trick to it", "有什么窍门吗？东西不好用时常这么问"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "The shower doesn't come out hot water.", "why": "come out 不能带宾语；也可以说 There's no hot water。" }
+          ],
+          "note": "热水有时要多放一两分钟才来，先等等再问。"
+        }
+      ]
+    }
+  ]
+}
