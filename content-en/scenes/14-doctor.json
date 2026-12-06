@@ -29,60 +29,63 @@
           "id": "s14-02",
           "type": "hear",
           "who": "前台",
-          "en": "We are! Is this for a routine physical, or is something bothering you?",
-          "zh": "接收的！您是来做常规体检，还是哪里不舒服？",
+          "en": "We are! Is this for a routine physical, or are you not feeling well?",
+          "zh": "接收的！您是来做常规体检，还是身体不舒服？",
           "words": [
             ["routine physical", "常规体检；physical 作名词就是体检"],
-            ["something bothering you", "有什么让你不舒服；bother 是“困扰”"]
+            ["not feeling well", "身体不舒服"]
           ],
           "grammar": []
         },
         {
           "id": "s14-03",
           "type": "say",
-          "en": "It's nothing urgent, but my stomach's been bothering me, and I'd like to get it checked out.",
-          "zh": "不是什么急事，不过我肚子一直不太舒服，想找医生看看。",
+          "en": "It's nothing urgent, but I've had some stomach trouble, and I'd like to get it checked out.",
+          "zh": "不是什么急事，不过我肠胃一直有点毛病，想找医生看看。",
           "words": [
             ["nothing urgent", "不着急的事"],
-            ["my stomach's been bothering me", "我肚子一直不舒服；bother 也指身体部位让人难受"],
+            ["stomach trouble", "肠胃上的毛病；trouble 在这儿指身体的小毛病"],
             ["get it checked out", "找医生检查一下；get 加过去分词，表示请别人做"]
           ],
-          "grammar": ["present-perfect-continuous", "causative"],
+          "grammar": ["present-perfect", "causative"],
           "chinglish": [
             { "bad": "I want to check my stomach.", "why": "check 听着像你自己去查；请医生检查用 get it checked out，表示让别人做。" }
           ],
           "alt": [
-            { "en": "Nothing urgent. I've just had some stomach trouble, and I want to have it looked at.", "note": "have it looked at 也是“请医生看看”，同样常用。" }
+            { "en": "Nothing urgent. I've just been having some stomach issues, and I want to have it looked at.", "note": "have it looked at 也是“请医生看看”，同样常用。" }
           ]
         },
         {
           "id": "s14-04",
           "type": "hear",
           "who": "前台",
-          "en": "Okay. The earliest I have with Dr. Patel is next Thursday at 10:15. Would that work?",
-          "zh": "好的。帕特尔医生最早能约到下周四十点十五。您看行吗？",
+          "en": "Okay. The earliest Dr. Patel can see you in person is next Thursday, but we could do a video visit tomorrow.",
+          "zh": "好的。帕特尔医生最早要下周四才能当面看，不过明天可以安排视频看诊。",
           "words": [
-            ["The earliest I have", "我这儿最早能约到的（时间）"],
-            ["Would that work", "这个时间行吗？约时间的常用问法"]
+            ["The earliest Dr. Patel can see you", "帕特尔医生最早能给你看病的时间"],
+            ["in person", "当面、本人到场"],
+            ["a video visit", "视频看诊，用手机或电脑看医生"]
           ],
           "grammar": []
         },
         {
           "id": "s14-05",
           "type": "say",
-          "en": "Is there anything sooner? I don't mind seeing a different doctor.",
-          "zh": "有没有更早一点的？换个医生也没关系。",
+          "en": "I'd rather come in, even if I have to wait. Do any of your doctors speak Mandarin?",
+          "zh": "我还是想去诊所当面看，等几天也没关系。你们有会说普通话的医生吗？",
           "words": [
-            ["anything sooner", "更早的（时间）；sooner 是“更快、更早”"],
-            ["I don't mind seeing", "我不介意看……；mind 后面接 -ing"]
+            ["I'd rather come in", "我更想亲自过去；would rather 后面直接接动词原形"],
+            ["even if I have to wait", "就算要等也行"],
+            ["speak Mandarin", "说普通话；在美国说“会中文”常这么问"]
           ],
-          "grammar": ["comparative", "gerund-infinitive"],
+          "grammar": ["would-rather"],
           "chinglish": [
-            { "bad": "Can you arrange me an earlier time?", "why": "arrange 不能直接接人再接时间；问有没有更早的号说 anything sooner。" }
+            { "bad": "Do you have Chinese doctors?", "why": "Chinese doctor 容易听成“中医”或“华裔医生”；找会说中文的要问 speak Mandarin。" }
           ],
           "alt": [
-            { "en": "Do you have anything earlier? I'm fine seeing another doctor.", "note": "earlier 和 sooner 都行；I'm fine seeing 是“我可以看……”。" }
-          ]
+            { "en": "I'd prefer an in-person visit. Is there a doctor there who speaks Mandarin?", "note": "in-person visit 是“当面看诊”；who speaks 是定语从句。" }
+          ],
+          "note": "没有会说中文的医生时，可以问诊所有没有翻译服务。"
         }
       ]
     },

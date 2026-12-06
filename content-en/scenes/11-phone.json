@@ -116,7 +116,7 @@
           ],
           "grammar": [],
           "chinglish": [
-            { "bad": "Manual service, please.", "why": "直译“人工服务”；manual 是“手动的”，人工客服叫 representative。" }
+            { "bad": "I want to talk to a customer service staff.", "why": "staff 指全体员工，不说 a staff；找客服说 a representative。" }
           ],
           "alt": [
             { "en": "Agent, please. I'd like to speak to an actual person.", "note": "agent 也指人工客服；actual person 就是“真人”。" }

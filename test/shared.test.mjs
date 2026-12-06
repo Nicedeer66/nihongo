@@ -274,6 +274,7 @@ test('英语答案比对：大小写、标点、缩写不影响，意思不同�
   // 备用写法：单独的 it 写成 itt，it's 也一样；Italy 这类词不受影响
   assert.equal(ttsTextEn("I'll take it. It's in Italy.", { alt: true }), "I'll take itt. Itt's in Italy.");
   assert.equal(ttsTextEn("I'll take it."), "I'll take it.");
+  assert.equal(ttsTextEn('Call 312-555-0198.'), 'Call three one two, five five five, oh one nine eight.');
 });
 
 test('课程设置：英语课用自己的错误类别和比对方法', () => {

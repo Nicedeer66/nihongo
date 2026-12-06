@@ -62,6 +62,8 @@ function ordinalWords(n) {
 export function ttsTextEn(text, { alt = false } = {}) {
   let t = String(text);
   t = t.replace(/\b911\b/g, 'nine-one-one');
+  // 电话号码、卡号这类用短横线隔开的数字，美国人一位一位地念，0 念 oh
+  t = t.replace(/\b\d{3}-\d{3}-\d{4}\b|\b\d{3}-\d{4}\b/g, m => m.split('-').map(g => [...g].map(d => (d === '0' ? 'oh' : ONES[+d])).join(' ')).join(', '));
   t = t.replace(/\$(\d+)\b/g, (_, n) => `${numberWords(+n)} dollar${+n === 1 ? '' : 's'}`);
   t = t.replace(/\b(\d{1,2}):(\d{2})\b/g, (_, h, m) => `${numberWords(+h)} ${+m === 0 ? "o'clock" : +m < 10 ? 'oh ' + ONES[+m] : numberWords(+m)}`);
   t = t.replace(/\b(\d+)(st|nd|rd|th)\b/g, (_, n) => ordinalWords(+n));

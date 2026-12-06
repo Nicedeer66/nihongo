@@ -177,8 +177,8 @@
         {
           "id": "s13-11",
           "type": "say",
-          "en": "Hi, I just noticed a few charges on my account that I didn't make.",
-          "zh": "你好，我刚发现账户上有几笔扣款不是我本人消费的。",
+          "en": "Hi, there are a few charges on my account that I didn't make.",
+          "zh": "你好，我账户上有几笔扣款不是我本人消费的。",
           "words": [
             ["a few charges", "几笔扣款；charge 指卡上的一笔消费"],
             ["that I didn't make", "不是我本人刷的；make a charge 是“刷了一笔”"]
@@ -344,7 +344,7 @@
       ]
     },
     {
-      "title": "信号不好",
+      "title": "家里没信号",
       "intro": "你家里信号很差，打电话给运营商客服。",
       "sentences": [
         {

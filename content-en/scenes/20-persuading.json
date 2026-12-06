@@ -159,7 +159,7 @@
           ],
           "grammar": ["relative-clause", "will-offer"],
           "chinglish": [
-            { "bad": "I will find a cabin which Wi-Fi is good.", "why": "“网好的小木屋”不能这样接 which；说 a cabin that has good Wi-Fi。" }
+            { "bad": "I will find a cabin which Wi-Fi is good.", "why": "“它的网”要用 whose：a cabin whose Wi-Fi is good；口语更常说 that has。" }
           ]
         }
       ]
@@ -240,7 +240,7 @@
           ],
           "grammar": ["polite-request"],
           "chinglish": [
-            { "bad": "Let's each take a step back. 130 dollars?", "why": "直译“各退一步”，take a step back 是“冷静想想”；讲价说 meet in the middle。" }
+            { "bad": "Let's each take a step back. 130 dollars?", "why": "直译“各退一步”，take a step back 是“冷静想想”；说 meet in the middle。" }
           ],
           "alt": [
             { "en": "Can we split the difference? $130, and I'll pay cash.", "note": "split the difference 是差价对半分，和上句意思一样。" }
