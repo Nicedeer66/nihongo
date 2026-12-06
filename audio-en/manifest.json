@@ -17,7 +17,7 @@
  },
  "s01-04": {
   "hash": "09d2d67d77809d7c",
-  "text": "Go ahead and put it on the scale for me."
+  "text": "Go ahead and put itt on the scale for me."
  },
  "s01-05": {
   "hash": "5aee3a4234e35322",
@@ -116,12 +116,12 @@
   "text": "I missed my connecting flight because my first one was late."
  },
  "s01-22": {
-  "hash": "c46dc2e8d5ae57b5",
-  "text": "Okay, I went ahead and rebooked you on the 6:15 to Denver."
+  "hash": "58066ed4a2aa6054",
+  "text": "Okay, I went ahead and rebooked you on the six fifteen to Denver."
  },
  "s01-23": {
   "hash": "30a0df03e362ce4a",
-  "text": "Do I need to pick up my bag and recheck it?"
+  "text": "Do I need to pick up my bag and recheck itt?"
  },
  "s01-23-a1": {
   "hash": "b7e3ac6745b97af3",
@@ -132,12 +132,12 @@
   "text": "Yeah, you'll need to grab it at baggage claim and drop it off again after customs."
  },
  "s01-25": {
-  "hash": "afea2ca1a70edb42",
-  "text": "How do I get to Terminal 2 from here?"
+  "hash": "958611d436e010b9",
+  "text": "How do I get to Terminal two from here?"
  },
  "s01-25-a1": {
-  "hash": "f490c47dfb51ddfc",
-  "text": "What's the fastest way to get to Terminal 2?"
+  "hash": "6b58e071e2bb7fe0",
+  "text": "What's the fastest way to get to Terminal two?"
  },
  "s01-26": {
   "hash": "70d45ac7dd2eea50",
@@ -212,8 +212,8 @@
   "text": "Is breakfast included?"
  },
  "s02-08": {
-  "hash": "e444a64b843c43d9",
-  "text": "It does. It's served in the lobby from 6:30 to 10."
+  "hash": "0d11e6a47433cc03",
+  "text": "It does. It's served in the lobby from six thirty to ten."
  },
  "s02-09": {
   "hash": "df152167045eb9ea",
@@ -501,7 +501,7 @@
  },
  "s03-29": {
   "hash": "457275aea6e192e3",
-  "text": "You got it. Is that for here or to go? And can I get a name for the order?"
+  "text": "You got itt. Is that for here or to go? And can I get a name for the order?"
  },
  "s03-30": {
   "hash": "900a49010b5b2d59",
@@ -569,7 +569,7 @@
  },
  "s04-10": {
   "hash": "c6e619fdc1042a73",
-  "text": "This one fits much better. I'll take it."
+  "text": "This one fits much better. I'll take itt."
  },
  "s04-11": {
   "hash": "2a204eb8e9440e8a",
@@ -580,8 +580,8 @@
   "text": "Is this part of the sale too?"
  },
  "s04-12": {
-  "hash": "bedb1cbc944ffd65",
-  "text": "Yep, everything on this rack is 30 percent off."
+  "hash": "51badac6b8b8cbbd",
+  "text": "Yep, everything on this rack is thirty percent off."
  },
  "s04-13": {
   "hash": "de1e6b0c2decf077",
@@ -609,11 +609,11 @@
  },
  "s04-17": {
   "hash": "ccec94a8c526a477",
-  "text": "Hi, I have a coupon on my phone. Can I use it on this?"
+  "text": "Hi, I have a coupon on my phone. Can I use itt on this?"
  },
  "s04-18": {
   "hash": "0e679aeae8bb6d1b",
-  "text": "Sure, just pull up the barcode and I'll scan it."
+  "text": "Sure, just pull up the barcode and I'll scan itt."
  },
  "s04-19": {
   "hash": "d73d3dd82d66ad8c",
@@ -668,8 +668,8 @@
   "text": "Do you know where the peanut butter is?"
  },
  "s04-27": {
-  "hash": "c1580d1f70bd512f",
-  "text": "Aisle 7, about halfway down on the left."
+  "hash": "f0b552de8a899dd6",
+  "text": "Aisle seven, about halfway down on the left."
  },
  "s04-28": {
   "hash": "0143559fbc78c767",
@@ -677,7 +677,7 @@
  },
  "s04-29": {
   "hash": "7ca3327a91d1ea96",
-  "text": "No worries. I'll just key it in for you."
+  "text": "No worries. I'll just key itt in for you."
  },
  "s04-30": {
   "hash": "dfa429c5c85e4061",
@@ -736,12 +736,12 @@
   "text": "Which train do I take to get to the Met?"
  },
  "s05-09": {
-  "hash": "3808791f9616d64a",
-  "text": "Take the 7 to Grand Central, then switch to the uptown 4 or 5."
+  "hash": "fb24a7fe9e148b98",
+  "text": "Take the seven to Grand Central, then switch to the uptown four, or five."
  },
  "s05-10": {
-  "hash": "1d9982bd6c1fe0a2",
-  "text": "Does this train stop at 86th Street?"
+  "hash": "ae02ce6d4e43c593",
+  "text": "Does this train stop at eighty-sixth Street?"
  },
  "s05-11": {
   "hash": "fe611746c106465f",
@@ -813,7 +813,7 @@
  },
  "s05-23-a1": {
   "hash": "f16ec610b98a8f37",
-  "text": "I'm not sure. Can you tell me what it covers?"
+  "text": "I'm not sure. Can you tell me what itt covers?"
  },
  "s05-24": {
   "hash": "6a4ba9c52933034f",
@@ -861,7 +861,7 @@
  },
  "s06-02": {
   "hash": "021e099440e7fdf7",
-  "text": "When's the last time you had it?"
+  "text": "When's the last time you had itt?"
  },
  "s06-03": {
   "hash": "2eacd38a5d08adbd",
@@ -869,7 +869,7 @@
  },
  "s06-03-a1": {
   "hash": "bd9d703f6f2fcd11",
-  "text": "I bet I left it at the coffee shop."
+  "text": "I bet I left itt at the coffee shop."
  },
  "s06-04": {
   "hash": "df3d367d142f7d70",
@@ -969,7 +969,7 @@
  },
  "s06-22": {
   "hash": "49e2dbfb6109343c",
-  "text": "Oh no! Can you put any weight on it?"
+  "text": "Oh no! Can you put any weight on itt?"
  },
  "s06-23": {
   "hash": "e9051b0b201af925",
@@ -1097,7 +1097,7 @@
  },
  "s07-16": {
   "hash": "ecc0ddcb45f27e89",
-  "text": "I love your jacket! Where'd you get it?"
+  "text": "I love your jacket! Where'd you get itt?"
  },
  "s07-16-a1": {
   "hash": "9b5707f142cb3e64",
@@ -1129,7 +1129,7 @@
  },
  "s07-21-a1": {
   "hash": "d2f3f802e76fbd01",
-  "text": "Wow, it's packed in here."
+  "text": "Wow, itt's packed in here."
  },
  "s07-22": {
   "hash": "347636929d7cebdc",
@@ -1525,7 +1525,7 @@
  },
  "s10-02-a1": {
   "hash": "e66a6710a58f9065",
-  "text": "To be honest, it felt a little long to me."
+  "text": "To be honest, itt felt a little long to me."
  },
  "s10-03": {
   "hash": "f90853cc18d44ad9",
@@ -1641,7 +1641,7 @@
  },
  "s10-20-a1": {
   "hash": "1f71c11ec67e32bd",
-  "text": "Aw, thanks, but it's just a short walk. I'll be fine."
+  "text": "Aw, thanks, but itt's just a short walk. I'll be fine."
  },
  "s10-21": {
   "hash": "55640e6007f55ed2",

@@ -1,0 +1,476 @@
+{
+  "id": "s17",
+  "title": "聚会和做客",
+  "stage": 3,
+  "groups": [
+    {
+      "title": "受邀聚餐",
+      "intro": "朋友凯文请你周六去他家参加聚餐。",
+      "sentences": [
+        {
+          "id": "s17-01",
+          "type": "hear",
+          "who": "朋友",
+          "en": "We're doing a potluck at our place on Saturday. You should totally come!",
+          "zh": "我们周六在家办个聚餐，每人带一道菜。你一定要来！",
+          "words": [
+            ["potluck", "每人带一道菜来、大家一起分着吃的聚餐"],
+            ["at our place", "在我们家；place 口语里常指住处"]
+          ],
+          "grammar": ["present-continuous-plan"],
+          "note": "potluck 在美国很常见，同事、邻居、朋友之间都常这样聚。"
+        },
+        {
+          "id": "s17-02",
+          "type": "say",
+          "en": "Count me in! What kind of stuff do people usually bring?",
+          "zh": "算我一个！大家一般都带些什么？",
+          "words": [
+            ["Count me in", "算我一个；答应参加活动的常用说法"],
+            ["What kind of stuff", "什么样的东西；stuff 是口语里的“东西”"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "OK, what do I need to prepare?", "why": "prepare 听着郑重，像要准备材料；问聚餐带什么，说 bring 或 make 就行。" }
+          ],
+          "alt": [
+            { "en": "I'm in! What should I bring?", "note": "更简短；I'm in 和 count me in 一样是“算我一个”。" }
+          ],
+          "note": "第一次参加，先问问大家一般带什么，也免得和别人带重了。"
+        },
+        {
+          "id": "s17-03",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Whatever you want! Maybe something from home? People would love that.",
+          "zh": "带什么都行！要不带个你家乡的菜？大家肯定喜欢。",
+          "words": [
+            ["Whatever you want", "随你，想带什么都行"],
+            ["something from home", "家乡的东西；home 这里指老家"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s17-04",
+          "type": "say",
+          "en": "Would homemade dumplings work? I could bring a big batch.",
+          "zh": "自己包的饺子行吗？我可以带一大份。",
+          "words": [
+            ["homemade", "自己在家做的，和店里买的相对"],
+            ["work", "行不行、合不合适；用来问提议可不可行"],
+            ["a big batch", "一大份；batch 指一次做出来的一批"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Can I bring some dumplings made by myself?", "why": "“自己包的”说 homemade 就行；made by myself 放在名词后面又长又绕。" }
+          ],
+          "alt": [
+            { "en": "How about homemade dumplings? I can make a ton.", "note": "How about 直接提建议；a ton 是口语里的“很多”。" }
+          ]
+        },
+        {
+          "id": "s17-05",
+          "type": "say",
+          "en": "Would it be okay if I showed up a little late? My class doesn't end until seven.",
+          "zh": "我晚点到可以吗？我的课七点才结束。",
+          "words": [
+            ["Would it be okay if I", "我……可以吗？后面用过去式，比 Can I 委婉"],
+            ["showed up", "到场、露面；比 arrive 随意"],
+            ["doesn't end until seven", "七点才结束；not ... until 是“到……才”"]
+          ],
+          "grammar": ["can-i", "softener"],
+          "chinglish": [
+            { "bad": "Can I be late a little? My class finishes at seven.", "why": "“晚一点”要说 a little late，a little 放在 late 前面。" }
+          ],
+          "alt": [
+            { "en": "Is it okay if I get there a little late? My class goes until seven.", "note": "用现在时问更随意；go until 表示“一直到几点”。" }
+          ],
+          "note": "朋友家的聚会通常不用卡着点到，会晚到的话提前说一声就好。"
+        }
+      ]
+    },
+    {
+      "title": "进门寒暄",
+      "intro": "周六晚上，你带着饺子到了凯文家。",
+      "sentences": [
+        {
+          "id": "s17-06",
+          "type": "say",
+          "en": "I brought you a little something. It's some tea from my hometown.",
+          "zh": "给你带了点小礼物，是我老家的茶。",
+          "words": [
+            ["a little something", "一点小东西；送礼时随口的说法"],
+            ["from my hometown", "我老家的；hometown 指家乡"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "This is a small gift. It's not much, please accept it.", "why": "中式客套；美国人送礼不贬低礼物，please accept it 也太郑重。" }
+          ]
+        },
+        {
+          "id": "s17-07",
+          "type": "hear",
+          "who": "凯文",
+          "en": "Aw, you didn't have to do that! Thank you. Come on in.",
+          "zh": "哎呀，你太客气了！谢谢。快进来。",
+          "words": [
+            ["you didn't have to do that", "你不用这么客气的；收礼时的客气话"],
+            ["Come on in", "快进来；招呼客人进门"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s17-08",
+          "type": "say",
+          "en": "Do you want me to take my shoes off?",
+          "zh": "要我把鞋脱了吗？",
+          "words": [
+            ["Do you want me to", "要我……吗？主动问对方希望你怎么做"],
+            ["take my shoes off", "把鞋脱掉；穿上是 put on"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "Do I need to change my shoes?", "why": "“换鞋”是中式说法，不少美国家庭不给客人备拖鞋；该问的是要不要脱鞋。" }
+          ],
+          "note": "美国各家习惯不同，有的进门脱鞋，有的不脱，问一句最稳妥。"
+        },
+        {
+          "id": "s17-09",
+          "type": "hear",
+          "who": "凯文",
+          "en": "Either way's fine. Here, let me take your coat. Drinks are in the kitchen, so help yourself.",
+          "zh": "脱不脱都行。来，外套给我吧。饮料在厨房，自己拿。",
+          "words": [
+            ["Either way's fine", "怎样都行"],
+            ["let me take your coat", "外套给我吧；主人帮客人挂外套"],
+            ["help yourself", "自己拿、别客气"]
+          ],
+          "grammar": ["causative"]
+        },
+        {
+          "id": "s17-10",
+          "type": "say",
+          "en": "Wow, this place is so cozy. I love what you've done with it.",
+          "zh": "哇，你家好温馨啊。布置得真好。",
+          "words": [
+            ["cozy", "温馨舒适，多形容屋子、小店"],
+            ["I love what you've done with it", "你布置得真好；夸别人家装修布置的常用说法"]
+          ],
+          "grammar": ["so-such", "present-perfect"],
+          "chinglish": [
+            { "bad": "Your home is very warm.", "why": "warm 说的是温度；“温馨”说 cozy。" },
+            { "bad": "Your house is decorated very beautifully.", "why": "被动句像在点评装修，有点生硬；美国人常说 I love what you've done with it。" }
+          ],
+          "alt": [
+            { "en": "Your place looks amazing! I love how you decorated it.", "note": "直接夸布置，也很常用；place 指对方的住处。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "饭桌上夸菜",
+      "intro": "开饭了，桌上摆满了大家带来的菜。",
+      "sentences": [
+        {
+          "id": "s17-11",
+          "type": "say",
+          "en": "Everything smells amazing. Is there anything I can help with?",
+          "zh": "好香啊。有什么我能帮忙的吗？",
+          "words": [
+            ["smells amazing", "闻着特别香"],
+            ["anything I can help with", "有什么能帮忙的；介词 with 留在句尾"]
+          ],
+          "grammar": ["relative-clause"],
+          "chinglish": [
+            { "bad": "It smells very fragrant.", "why": "fragrant 多形容花香、香水；饭菜香说 smells amazing 或 smells so good。" },
+            { "bad": "Do you need my help?", "why": "语气偏重，像在问对方是不是搞不定；随口问说 Need any help? 就行。" }
+          ]
+        },
+        {
+          "id": "s17-12",
+          "type": "hear",
+          "who": "凯文",
+          "en": "Nope, I've got it all under control. Just grab a plate and dig in!",
+          "zh": "不用，我都搞定了。拿个盘子开吃吧！",
+          "words": [
+            ["got it all under control", "全都搞定了，不用帮忙"],
+            ["grab a plate", "拿个盘子"],
+            ["dig in", "开吃吧，招呼大家动筷子"]
+          ],
+          "grammar": ["phrasal-verb"]
+        },
+        {
+          "id": "s17-13",
+          "type": "say",
+          "en": "This pie is amazing. Did you make it from scratch?",
+          "zh": "这个派太好吃了。是你从零开始自己做的吗？",
+          "words": [
+            ["from scratch", "从零开始做，不用现成的半成品"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "This pie is very delicious.", "why": "delicious 本身就是“特别好吃”，很少再加 very；口语常说 amazing 或 so good。" },
+            { "bad": "Did you make it from the beginning?", "why": "from the beginning 是“从一开始”；不用现成材料自己做，说 from scratch。" }
+          ]
+        },
+        {
+          "id": "s17-14",
+          "type": "hear",
+          "who": "凯文",
+          "en": "Mostly! I cheated a little and used a store-bought crust, though.",
+          "zh": "差不多吧！不过我偷了点懒，派皮是买现成的。",
+          "words": [
+            ["cheated a little", "偷了点懒、走了捷径；这里不是作弊"],
+            ["store-bought", "店里买的现成货，和 homemade 相对"],
+            ["crust", "派皮、饼皮"]
+          ],
+          "grammar": ["although"]
+        },
+        {
+          "id": "s17-15",
+          "type": "say",
+          "en": "I wish I could bake like this. You have to send me the recipe.",
+          "zh": "我要是也能烤得这么好就好了。你一定得把做法发我。",
+          "words": [
+            ["I wish I could", "要是我也能……就好了（可惜做不到）"],
+            ["send me the recipe", "把做法发给我；recipe 是菜谱、做法"]
+          ],
+          "grammar": ["wish"],
+          "chinglish": [
+            { "bad": "I hope I can bake like you.", "why": "只是羡慕、自己做不到，用 I wish I could；I hope I can 是期待将来能做到。" },
+            { "bad": "Please tell me the method of making it.", "why": "菜的做法叫 recipe；method of making it 像在问实验步骤。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "认识新朋友",
+      "intro": "聚会上人很多，除了主人你谁都不认识。",
+      "sentences": [
+        {
+          "id": "s17-16",
+          "type": "say",
+          "en": "Hi, mind if I join you guys? I don't really know anyone here besides Kevin.",
+          "zh": "嗨，我能跟你们一块儿聊吗？这儿除了凯文我谁都不认识。",
+          "words": [
+            ["mind if I join you", "我能加入你们吗？省掉了开头的 Do you"],
+            ["besides Kevin", "除了凯文以外"]
+          ],
+          "grammar": ["can-i"],
+          "chinglish": [
+            { "bad": "Can I participate in your conversation?", "why": "participate in 很正式，像报名参加活动；凑过去一起聊说 Mind if I join you?" }
+          ],
+          "note": "聚会上主动过去搭话很正常，说明一下你只认识主人，对方一般会热情接话。"
+        },
+        {
+          "id": "s17-17",
+          "type": "hear",
+          "who": "客人",
+          "en": "Of course, pull up a chair! I'm Dana. Kevin and I used to work together.",
+          "zh": "当然，拉把椅子坐吧！我叫达娜。我和凯文以前是同事。",
+          "words": [
+            ["pull up a chair", "拉把椅子过来坐，欢迎别人加入"],
+            ["used to work together", "以前一起工作过，现在不了"]
+          ],
+          "grammar": ["used-to"]
+        },
+        {
+          "id": "s17-18",
+          "type": "say",
+          "en": "Oh, you're the Dana who got him into rock climbing! I've heard so much about you.",
+          "zh": "哦，原来你就是带他迷上攀岩的那个达娜！常听他说起你。",
+          "words": [
+            ["the Dana who", "……的那个达娜；人名前加 the 表示特指"],
+            ["got him into", "让他迷上；get someone into 某个爱好"],
+            ["I've heard so much about you", "常听人说起你，初次见面的客气话"]
+          ],
+          "grammar": ["relative-clause", "present-perfect"],
+          "chinglish": [
+            { "bad": "Oh, you are the Dana who let him love rock climbing!", "why": "let 是“允许”；带人迷上某个爱好说 get someone into。" },
+            { "bad": "I have heard your big name for a long time.", "why": "直译“久仰大名”，英语没有这种说法；说 I've heard so much about you。" }
+          ]
+        },
+        {
+          "id": "s17-19",
+          "type": "hear",
+          "who": "达娜",
+          "en": "Guilty! Have you ever tried it? You should come with us sometime.",
+          "zh": "没错，就是我！你攀过岩吗？哪天跟我们一起去吧。",
+          "words": [
+            ["Guilty", "认了，就是我；开玩笑地承认"],
+            ["come with us sometime", "哪天跟我们一起去"]
+          ],
+          "grammar": ["present-perfect"]
+        },
+        {
+          "id": "s17-20",
+          "type": "say",
+          "en": "Never, but I'd be up for it, even though I'm a little scared of heights.",
+          "zh": "从来没有，不过我挺想去的，虽然我有点恐高。",
+          "words": [
+            ["I'd be up for it", "我愿意试试、有兴趣去"],
+            ["even though", "虽然、尽管；后面不再接 but"],
+            ["scared of heights", "恐高"]
+          ],
+          "grammar": ["although"],
+          "chinglish": [
+            { "bad": "Although I'm afraid of high, but I want to try.", "why": "although 和 but 只用一个；“恐高”说 scared of heights 或 afraid of heights。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "道谢告别",
+      "intro": "夜深了，你准备从凯文家告辞。",
+      "sentences": [
+        {
+          "id": "s17-21",
+          "type": "say",
+          "en": "Well, I should probably head out. I've got an early morning tomorrow.",
+          "zh": "嗯，我差不多该走了。明天一早还有事。",
+          "words": [
+            ["head out", "动身离开，比 leave 口语"],
+            ["I've got an early morning", "明天得早起；很常用的告辞理由"]
+          ],
+          "grammar": ["modal-should"],
+          "chinglish": [
+            { "bad": "Time is not early. I should go back.", "why": "英语不说 time is not early；“时间不早了”说 It's getting late。" },
+            { "bad": "Sorry, I go first.", "why": "直译“我先走了”，first 是多余的；说 I'm gonna head out。" }
+          ],
+          "alt": [
+            { "en": "It's getting late, so I'm going to take off.", "note": "take off 也是“走了”，和 head out 一样随意。" }
+          ],
+          "note": "告辞时顺口给个理由（明天早起、要赶车），听着更自然。"
+        },
+        {
+          "id": "s17-22",
+          "type": "say",
+          "en": "Let me at least help you clean up before I go.",
+          "zh": "走之前至少让我帮你收拾一下吧。",
+          "words": [
+            ["Let me at least", "至少让我……吧；主人推辞时坚持一下"],
+            ["clean up", "收拾干净"]
+          ],
+          "grammar": ["causative", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "Let me help you pack up the table.", "why": "pack up 是把东西装起来准备走；饭后收拾桌子、屋子说 clean up。" }
+          ],
+          "sound": "let me 口语里常连读成 lemme"
+        },
+        {
+          "id": "s17-23",
+          "type": "hear",
+          "who": "凯文",
+          "en": "No way, you're a guest! But here, take some leftovers home. We made way too much.",
+          "zh": "那可不行，你是客人！不过来，带点剩菜回去吧。我们做得太多了。",
+          "words": [
+            ["No way", "那可不行，坚决拒绝"],
+            ["take some leftovers home", "带点剩菜回家"],
+            ["way too much", "太多了；way 加强语气"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s17-24",
+          "type": "say",
+          "en": "Thank you so much for having me. I had a really great time.",
+          "zh": "谢谢你请我来。今天玩得特别开心。",
+          "words": [
+            ["for having me", "谢谢你请我来；做客告别时的固定说法"],
+            ["had a really great time", "玩得特别开心"]
+          ],
+          "grammar": ["gerund-infinitive", "past-simple"],
+          "chinglish": [
+            { "bad": "Thank you for your hospitality.", "why": "hospitality 偏正式，像写感谢信；当面道谢说 Thanks for having me。" },
+            { "bad": "Sorry for bothering you today.", "why": "直译“今天打扰了”；做客结束时道歉，像真给人添了麻烦，道谢就好。" }
+          ]
+        },
+        {
+          "id": "s17-25",
+          "type": "say",
+          "en": "Next time it's my turn. You guys have to come over to my place.",
+          "zh": "下次轮到我请了。你们一定要来我家玩。",
+          "words": [
+            ["it's my turn", "轮到我了"],
+            ["come over to my place", "来我家；come over 是到别人家去"]
+          ],
+          "grammar": ["modal-should"],
+          "chinglish": [
+            { "bad": "Next time I invite you to my home to play.", "why": "成年人去别人家不说 play，说 come over 就行；invite 也偏正式。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "在家请客",
+      "intro": "过了两周，轮到你在家请几个朋友吃饭。",
+      "sentences": [
+        {
+          "id": "s17-26",
+          "type": "say",
+          "en": "Come on in! Make yourself at home.",
+          "zh": "快进来！别客气，就当自己家。",
+          "words": [
+            ["Make yourself at home", "别客气，当自己家一样"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "Don't be polite! Treat here as your home.", "why": "直译“别客气”，don't be polite 像叫人别讲礼貌；固定说 Make yourself at home。" }
+          ]
+        },
+        {
+          "id": "s17-27",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Wow, what smells so good in here?",
+          "zh": "哇，屋里什么东西这么香？",
+          "words": [
+            ["smells so good", "这么香"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s17-28",
+          "type": "say",
+          "en": "I made my mom's braised pork. I hope it turned out okay.",
+          "zh": "我做了我妈拿手的红烧肉。希望做出来还行。",
+          "words": [
+            ["braised pork", "红烧肉；braise 是先煎再加汁慢炖"],
+            ["turned out okay", "做出来还行；turn out 指最后的结果"]
+          ],
+          "grammar": ["phrasal-verb", "past-simple"],
+          "chinglish": [
+            { "bad": "I cooked some simple dishes. They're not delicious, please forgive me.", "why": "中式谦虚；先说不好吃，客人不知道怎么接，说 I hope it turned out okay 就好。" },
+            { "bad": "I hope it's successful.", "why": "菜做得怎么样说 turn out；successful 用在一道菜上很别扭。" }
+          ]
+        },
+        {
+          "id": "s17-29",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Oh, quick heads-up, Jess is vegetarian. Sorry, I should've mentioned that earlier.",
+          "zh": "哦，先跟你说一声，杰斯吃素。抱歉，我该早点说的。",
+          "words": [
+            ["quick heads-up", "先提醒一声"],
+            ["should've mentioned", "本该提一下（但没提）"]
+          ],
+          "grammar": ["should-have"]
+        },
+        {
+          "id": "s17-30",
+          "type": "say",
+          "en": "No worries, there's plenty of other food. I'll whip up a quick veggie stir-fry for her.",
+          "zh": "没事，还有好多别的菜。我给她快炒个素菜。",
+          "words": [
+            ["whip up", "很快地做出（一道菜）"],
+            ["veggie stir-fry", "素炒菜；veggie 是 vegetable 的口语"]
+          ],
+          "grammar": ["will-offer", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "No problem, I'll fry some vegetables for her.", "why": "“炒”是 stir-fry；fry 多指油煎、油炸，听着像要炸蔬菜。" }
+          ]
+        }
+      ]
+    }
+  ]
+}

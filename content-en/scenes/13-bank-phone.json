@@ -1,0 +1,515 @@
+{
+  "id": "s13",
+  "title": "银行和手机套餐",
+  "stage": 3,
+  "groups": [
+    {
+      "title": "银行开户",
+      "intro": "你刚搬到美国，去银行开一个账户。",
+      "sentences": [
+        {
+          "id": "s13-01",
+          "type": "say",
+          "en": "Hi, I just moved here, and I'd like to open a checking account.",
+          "zh": "你好，我刚搬来这边，想开一个支票账户。",
+          "words": [
+            ["just moved here", "刚搬来这儿；说明自己是新来的"],
+            ["open a checking account", "开一个支票账户，就是日常收付款用的活期账户"]
+          ],
+          "grammar": ["would-like"],
+          "chinglish": [
+            { "bad": "Hi, I want to open a bank card.", "why": "卡不能 open。“办卡”其实是开户：open an account，借记卡是开户后给的。" }
+          ],
+          "alt": [
+            { "en": "Hi, I'm new in town, and I'm looking to open an account.", "note": "I'm looking to 是“我打算”，口语常用；new in town 是“刚来这儿”。" }
+          ],
+          "note": "常见两种账户：checking 用来日常收付款、绑借记卡，savings 用来存钱。"
+        },
+        {
+          "id": "s13-02",
+          "type": "hear",
+          "who": "银行职员",
+          "en": "Great, have a seat. Did you want to open a savings account as well?",
+          "zh": "好的，请坐。您要不要也开一个储蓄账户？",
+          "words": [
+            ["have a seat", "请坐，比 sit down 客气"],
+            ["Did you want to", "您是想……吗？用过去时问，语气更客气"],
+            ["savings account", "储蓄账户，用来存钱"]
+          ],
+          "grammar": ["softener"]
+        },
+        {
+          "id": "s13-03",
+          "type": "say",
+          "en": "Maybe later. Are there any monthly fees I should know about?",
+          "zh": "以后再说吧。有没有什么我该知道的月费？",
+          "words": [
+            ["Maybe later", "以后再说；婉拒推销的轻松说法"],
+            ["monthly fees", "每个月收的账户费用"],
+            ["I should know about", "我该知道的；前面省略了 that 的定语从句"]
+          ],
+          "grammar": ["relative-clause"],
+          "chinglish": [
+            { "bad": "Does this account need to pay management fee every month?", "why": "账户自己不会付钱，主语不对；“账户管理费”口语说 monthly fee 或 service fee。" }
+          ],
+          "alt": [
+            { "en": "Not right now. Is there a monthly fee?", "note": "直接问有没有月费，更简短。" }
+          ]
+        },
+        {
+          "id": "s13-04",
+          "type": "hear",
+          "who": "银行职员",
+          "en": "There's a monthly service fee, but you can get it waived if you set up direct deposit.",
+          "zh": "每个月有一笔服务费，不过设置了工资直接入账，就可以免掉。",
+          "words": [
+            ["get it waived", "让这笔费用免掉；waive 是“免除（费用、规定）”"],
+            ["set up direct deposit", "设置工资直接打进这个账户"]
+          ],
+          "grammar": ["causative", "conditional"],
+          "note": "免月费的条件各家银行不一样，可以请职员写下来，或者上官网查。"
+        },
+        {
+          "id": "s13-05",
+          "type": "say",
+          "en": "Also, can I use my lease as proof of address? I don't have any bills in my name yet.",
+          "zh": "另外，我能用租房合同当地址证明吗？我名下还没有任何账单。",
+          "words": [
+            ["my lease", "我的租房合同；美国人一般就叫 lease"],
+            ["proof of address", "地址证明，比如水电账单、银行对账单"],
+            ["in my name", "在我名下"]
+          ],
+          "grammar": ["can-i"],
+          "chinglish": [
+            { "bad": "Can I use my rental contract to prove my address?", "why": "rental contract 美国人很少说，租房合同一般叫 lease；地址证明说 proof of address。" }
+          ],
+          "note": "开户要带哪些材料各家银行不一样，去之前最好打电话或上网问清楚。"
+        }
+      ]
+    },
+    {
+      "title": "卡被冻结",
+      "intro": "你的借记卡突然刷不了，你打电话问银行。",
+      "sentences": [
+        {
+          "id": "s13-06",
+          "type": "say",
+          "en": "Hi, my debit card got declined twice today, and I'm not sure why.",
+          "zh": "你好，我的借记卡今天被拒了两次，不知道是怎么回事。",
+          "words": [
+            ["debit card", "借记卡，刷的是账户里的钱"],
+            ["got declined", "被拒了；口语里被动常用 get"],
+            ["I'm not sure why", "我不知道为什么"]
+          ],
+          "grammar": ["passive"],
+          "chinglish": [
+            { "bad": "My card can't swipe, I don't know what happened.", "why": "卡不会自己刷，can't swipe 主语不对；刷卡被拒说 it got declined。" }
+          ],
+          "alt": [
+            { "en": "Hi, my debit card isn't working, and I can't figure out why.", "note": "isn't working 更笼统，不确定是被拒还是别的问题时也能用。" }
+          ],
+          "sound": "debit 的 e 读短音：DEB-it，不念 dee-bit"
+        },
+        {
+          "id": "s13-07",
+          "type": "hear",
+          "who": "银行客服",
+          "en": "I can look into that for you. Can you verify your full name and date of birth?",
+          "zh": "我帮您查一下。请核对一下您的全名和出生日期。",
+          "words": [
+            ["look into that", "调查、查一下（问题）"],
+            ["verify", "核对（身份信息）"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "note": "银行电话客服一般先核对身份，可能还会问地址或卡号后四位。"
+        },
+        {
+          "id": "s13-08",
+          "type": "hear",
+          "who": "银行客服",
+          "en": "Thanks. It looks like our fraud team put a hold on your card after a large purchase yesterday. Was that you?",
+          "zh": "谢谢。看起来您昨天有一笔大额消费，我们的反诈骗部门就把卡暂时冻结了。那笔是您本人刷的吗？",
+          "words": [
+            ["fraud team", "银行的反诈骗部门"],
+            ["put a hold on", "暂时冻结、限制使用"],
+            ["Was that you", "那是您本人（刷的）吗？"]
+          ],
+          "grammar": ["past-simple"]
+        },
+        {
+          "id": "s13-09",
+          "type": "say",
+          "en": "Yes, that was me. I was buying furniture for my new apartment.",
+          "zh": "对，是我。我当时在给新公寓买家具。",
+          "words": [
+            ["that was me", "那是我本人；确认交易是自己做的"],
+            ["buying furniture", "买家具；furniture 不可数"]
+          ],
+          "grammar": ["past-continuous"],
+          "chinglish": [
+            { "bad": "Yes, it's me.", "why": "问的是昨天那笔消费，要用过去时 that was me；it's me 像在电话里报身份。" },
+            { "bad": "I bought some furnitures for my new apartment.", "why": "furniture 不可数，不加 s；说几件用 a few pieces of furniture。" }
+          ]
+        },
+        {
+          "id": "s13-10",
+          "type": "say",
+          "en": "Could you take the hold off? I need to pay rent tomorrow.",
+          "zh": "能帮我把冻结解除吗？我明天要交房租。",
+          "words": [
+            ["take the hold off", "解除冻结；hold 指对卡的临时限制"],
+            ["pay rent", "交房租"]
+          ],
+          "grammar": ["polite-request", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "I need to hand in my rent tomorrow.", "why": "“交房租”的“交”不是 hand in，那是交作业、交材料；付钱说 pay rent。" }
+          ],
+          "alt": [
+            { "en": "Can you unlock it? My rent's due tomorrow.", "note": "unlock 是“解锁”；rent's due 是“房租到期该交了”。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "陌生扣款",
+      "intro": "你查账时发现几笔不是你本人的消费。",
+      "sentences": [
+        {
+          "id": "s13-11",
+          "type": "say",
+          "en": "Hi, I just noticed a few charges on my account that I didn't make.",
+          "zh": "你好，我刚发现账户上有几笔扣款不是我本人消费的。",
+          "words": [
+            ["a few charges", "几笔扣款；charge 指卡上的一笔消费"],
+            ["that I didn't make", "不是我本人刷的；make a charge 是“刷了一笔”"]
+          ],
+          "grammar": ["relative-clause"],
+          "chinglish": [
+            { "bad": "I found some consumption records that are not mine.", "why": "“消费记录”直译成 consumption records 很别扭；账户上的一笔笔消费叫 charges。" }
+          ],
+          "alt": [
+            { "en": "Hi, I'm seeing some charges on my account that weren't me.", "note": "that weren't me 是口语说法，意思是“不是我刷的”。" }
+          ]
+        },
+        {
+          "id": "s13-12",
+          "type": "hear",
+          "who": "银行客服",
+          "en": "I'm sorry to hear that. Is the card still in your possession?",
+          "zh": "很遗憾听到这个情况。卡现在还在您手上吗？",
+          "words": [
+            ["I'm sorry to hear that", "听到这事很遗憾；客服表示同情的常用语"],
+            ["in your possession", "在您手上；正式说法，银行和警察常用"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s13-13",
+          "type": "say",
+          "en": "Yeah, I've had it with me the whole time, so I have no idea how this happened.",
+          "zh": "在，卡一直在我身上，所以我完全不知道这是怎么回事。",
+          "words": [
+            ["I've had it with me", "一直带在身上；with me 表示随身"],
+            ["the whole time", "一直、自始至终"],
+            ["have no idea", "完全不知道"]
+          ],
+          "grammar": ["present-perfect", "indirect-question"],
+          "chinglish": [
+            { "bad": "The card is always on my body.", "why": "“在我身上”直译成 on my body，像卡贴在皮肤上；随身带着说 with me 或 on me。" }
+          ],
+          "alt": [
+            { "en": "Yeah, it's right here in my wallet. I don't know how this happened.", "note": "直接说卡就在钱包里，更具体。" }
+          ]
+        },
+        {
+          "id": "s13-14",
+          "type": "hear",
+          "who": "银行客服",
+          "en": "Okay, I'm going to cancel this card and send you a new one. I'll also dispute those charges for you.",
+          "zh": "好的，我会注销这张卡，再给您寄一张新的。那几笔扣款我也会帮您提出异议。",
+          "words": [
+            ["cancel this card", "注销这张卡"],
+            ["send you a new one", "给你寄一张新的"],
+            ["dispute those charges", "对这几笔扣款提出异议，银行会去调查"]
+          ],
+          "grammar": ["going-to"],
+          "note": "钱能不能退回、多久退回，要看银行调查的结果。"
+        },
+        {
+          "id": "s13-15",
+          "type": "say",
+          "en": "Thanks. So will I get that money back, or is it just gone?",
+          "zh": "谢谢。那这笔钱我能拿回来吗，还是就这么没了？",
+          "words": [
+            ["get that money back", "把钱拿回来；get something back 是“要回、拿回”"],
+            ["is it just gone", "就这么没了吗？"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "Will you compensate my loss?", "why": "compensate 后面要加 for，而且像在谈赔偿官司；拿回被盗刷的钱说 get my money back。" }
+          ],
+          "alt": [
+            { "en": "Thanks. Will that money go back into my account?", "note": "go back into my account 是“退回账户”，同样常用。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "办手机卡",
+      "intro": "你去运营商的门店办手机卡和套餐。",
+      "sentences": [
+        {
+          "id": "s13-16",
+          "type": "say",
+          "en": "Hi, I need a SIM card and a monthly plan for this phone.",
+          "zh": "你好，我想给这部手机办张手机卡，再办个月付套餐。",
+          "words": [
+            ["SIM card", "手机卡；口语里也常只说 SIM"],
+            ["monthly plan", "按月付费的套餐"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "I want to handle a phone card.", "why": "“办”不能译成 handle；phone card 是打长途用的电话卡，手机卡叫 SIM card。" }
+          ],
+          "alt": [
+            { "en": "Hi, I'd like to get a SIM card and a plan for my phone.", "note": "I'd like to get 更客气一些。" }
+          ],
+          "note": "现在很多手机也支持 eSIM，不用插卡，店员可以直接帮你开通。",
+          "sound": "SIM 当一个词念，和 him 押韵，不逐个念字母"
+        },
+        {
+          "id": "s13-17",
+          "type": "hear",
+          "who": "店员",
+          "en": "Sure thing. Is your phone unlocked, or is it tied to another carrier?",
+          "zh": "没问题。您的手机没锁网吧？还是绑定了别的运营商？",
+          "words": [
+            ["unlocked", "（手机）没锁网，哪家运营商的卡都能用"],
+            ["tied to another carrier", "绑定了别的运营商；carrier 就是运营商"]
+          ],
+          "grammar": [],
+          "note": "在国内买的手机一般不锁网，但支持的网络频段不一定齐全，最好让店员确认。"
+        },
+        {
+          "id": "s13-18",
+          "type": "say",
+          "en": "I think so. I bought it in China. Could you make sure it'll work here?",
+          "zh": "应该没锁，是在中国买的。你能帮我确认一下它在这边能用吗？",
+          "words": [
+            ["I think so", "应该是吧；对上一个问题表示肯定但不完全确定"],
+            ["make sure", "确认、确保"],
+            ["it'll work here", "在这边能用；东西好不好使用 work"]
+          ],
+          "grammar": ["polite-request"],
+          "chinglish": [
+            { "bad": "Can you help me check whether it can use here?", "why": "手机不能当 use 的主语；东西能用说 it works，以人为主语才说 I can use it。" }
+          ],
+          "alt": [
+            { "en": "I think so. Can you double-check that it'll work on your network?", "note": "double-check 是“再核实一下”；network 指运营商的网络。" }
+          ]
+        },
+        {
+          "id": "s13-19",
+          "type": "hear",
+          "who": "店员",
+          "en": "Yep, it's compatible. Most people go with this plan. It's unlimited talk, text, and data.",
+          "zh": "可以，是兼容的。大部分人都选这个套餐：电话、短信、流量都不限量。",
+          "words": [
+            ["compatible", "兼容的，能配合使用"],
+            ["go with", "选、要（某个选项）"],
+            ["unlimited talk, text, and data", "电话、短信、流量都不限量"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "note": "“不限量”的套餐有时用到一定流量后会降速，办之前可以问清楚。"
+        },
+        {
+          "id": "s13-20",
+          "type": "say",
+          "en": "Does it include international calls? I'll be calling home to China a lot.",
+          "zh": "包括国际电话吗？我会经常往国内家里打电话。",
+          "words": [
+            ["international calls", "国际电话"],
+            ["I'll be calling home", "我会（经常）往家里打电话；将来进行时说预计的常态"]
+          ],
+          "grammar": ["future-continuous"],
+          "chinglish": [
+            { "bad": "I will often call domestic.", "why": "人在美国说 domestic 指美国国内；打回中国说 call home 或 call China。" },
+            { "bad": "Can I call to China with this plan?", "why": "call 后面直接接人或地方，不加 to：call China、call my parents。" }
+          ],
+          "alt": [
+            { "en": "Are calls to China included? I call my family back home a lot.", "note": "名词 calls 后面才用 to；back home 指“老家、国内”。" }
+          ],
+          "note": "也可以只办本地套餐，打回国用微信这类软件。"
+        }
+      ]
+    },
+    {
+      "title": "信号不好",
+      "intro": "你家里信号很差，打电话给运营商客服。",
+      "sentences": [
+        {
+          "id": "s13-21",
+          "type": "say",
+          "en": "Hi, my calls keep dropping, and I barely get any bars at home.",
+          "zh": "你好，我的电话老是断，在家信号几乎一格都没有。",
+          "words": [
+            ["my calls keep dropping", "电话老是断；drop 指通话中途断掉"],
+            ["barely get any bars", "几乎没有信号格；bars 是手机上的信号格"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "My phone always drops line.", "why": "“掉线”直译成 drop line 不通；通话断掉说 my calls keep dropping。" },
+            { "bad": "The signal in my home is very weak, only one grid.", "why": "信号格不叫 grid，美国人说 bars：I only have one bar。" }
+          ]
+        },
+        {
+          "id": "s13-22",
+          "type": "hear",
+          "who": "客服",
+          "en": "Sorry about that. Have you tried restarting your phone or resetting your network settings?",
+          "zh": "不好意思。您试过重启手机，或者重置网络设置吗？",
+          "words": [
+            ["Have you tried restarting", "你试过重启吗？try doing 是“试着做做看”"],
+            ["resetting your network settings", "重置网络设置"]
+          ],
+          "grammar": ["present-perfect", "gerund-infinitive"]
+        },
+        {
+          "id": "s13-23",
+          "type": "say",
+          "en": "Yeah, I've tried both. It's only a problem at my apartment, though.",
+          "zh": "试了，两个都试过。不过只有在我公寓里才这样。",
+          "words": [
+            ["I've tried both", "两个都试过了"],
+            ["only a problem at my apartment", "只在我公寓才有这个问题"],
+            ["though", "不过；放在句尾，口语常用"]
+          ],
+          "grammar": ["present-perfect", "although"],
+          "chinglish": [
+            { "bad": "I tried both, but only my home has this problem.", "why": "照“只有我家有这问题”直译，像房子本身出了毛病；说 it only happens at my place。" }
+          ],
+          "alt": [
+            { "en": "Yep, did both. It only happens when I'm at home.", "note": "省掉主语的 did both 很口语；when I'm at home 说得更具体。" }
+          ]
+        },
+        {
+          "id": "s13-24",
+          "type": "hear",
+          "who": "客服",
+          "en": "Okay. It sounds like your building might be in a bit of a dead zone. Wi-Fi calling is probably your best bet at home.",
+          "zh": "好的。听起来您那栋楼可能刚好在信号盲区。在家的话，用无线网打电话可能是最好的办法。",
+          "words": [
+            ["dead zone", "信号盲区，手机几乎没信号的地方"],
+            ["Wi-Fi calling", "无线网通话，用家里的网络打电话"],
+            ["your best bet", "最好的办法、最稳妥的选择"]
+          ],
+          "grammar": [],
+          "note": "无线网通话一般在手机设置里就能打开。"
+        },
+        {
+          "id": "s13-25",
+          "type": "say",
+          "en": "Honestly, I wish I'd checked the coverage map before I signed up.",
+          "zh": "说真的，我要是办之前先看看信号覆盖图就好了。",
+          "words": [
+            ["I wish I'd checked", "要是当初查过就好了；I wish 加过去完成时表示后悔"],
+            ["coverage map", "运营商的信号覆盖地图"],
+            ["signed up", "办理、注册（服务）"]
+          ],
+          "grammar": ["wish", "past-perfect"],
+          "chinglish": [
+            { "bad": "If I knew earlier, I would check the map.", "why": "假设过去的事要用 If I'd known, I would have checked；口语常说 I wish I'd checked。" }
+          ],
+          "alt": [
+            { "en": "I really should've checked the coverage map before I signed up.", "note": "should've done 是“本该……”，和 I wish I'd 一样表示后悔。" }
+          ],
+          "sound": "I'd checked 里的 'd 很轻，听着几乎像 I checked"
+        }
+      ]
+    },
+    {
+      "title": "账单不对",
+      "intro": "这个月手机账单比平时多，你打电话问。",
+      "sentences": [
+        {
+          "id": "s13-26",
+          "type": "say",
+          "en": "Hi, I have a question about my bill. Why is it so much higher this month?",
+          "zh": "你好，我想问一下账单的事。这个月怎么高了这么多？",
+          "words": [
+            ["a question about my bill", "关于账单的问题"],
+            ["so much higher", "高出很多；金额多说 higher"]
+          ],
+          "grammar": ["comparative"],
+          "chinglish": [
+            { "bad": "Why my bill is so high this month?", "why": "直接问句要把 is 提前：Why is my bill so high? 只有间接问句才用陈述语序。" }
+          ],
+          "alt": [
+            { "en": "Hi, my bill looks a lot higher than usual. Can you tell me why?", "note": "先描述情况再问原因，语气更缓和。" }
+          ]
+        },
+        {
+          "id": "s13-27",
+          "type": "hear",
+          "who": "客服",
+          "en": "Let me take a look. Okay, it looks like you were charged a one-time activation fee.",
+          "zh": "我看一下。好的，看起来是收了您一笔一次性的开通费。",
+          "words": [
+            ["were charged", "被收了（费用）；charge 作动词是“收费”"],
+            ["one-time", "一次性的"],
+            ["activation fee", "开通费、激活费"]
+          ],
+          "grammar": ["passive"]
+        },
+        {
+          "id": "s13-28",
+          "type": "say",
+          "en": "Really? The guy at the store told me there wouldn't be an activation fee.",
+          "zh": "真的吗？店里那个人跟我说不会收开通费的。",
+          "words": [
+            ["The guy at the store", "店里那个人；口语里不用特意说 salesman"],
+            ["there wouldn't be", "不会有；转述时 will 退成 would"]
+          ],
+          "grammar": ["reported-speech"],
+          "chinglish": [
+            { "bad": "The salesman said there will be no activation fee.", "why": "转述过去说的话，时态一般往前退一步：will 变成 would。" }
+          ],
+          "alt": [
+            { "en": "Really? I was told at the store that there'd be no activation fee.", "note": "I was told 是“有人告诉我”，不点名是谁说的。" }
+          ]
+        },
+        {
+          "id": "s13-29",
+          "type": "hear",
+          "who": "客服",
+          "en": "I'm sorry for the confusion. I can't remove it, but I can give you a credit on next month's bill.",
+          "zh": "抱歉造成了误会。这笔费用我去不掉，但可以在您下个月的账单里给您抵扣。",
+          "words": [
+            ["sorry for the confusion", "抱歉造成了误会；客服常用"],
+            ["give you a credit", "给你一笔抵扣额，在之后的账单里减掉"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s13-30",
+          "type": "say",
+          "en": "Okay, that works. I was also supposed to get an autopay discount. Is that on there?",
+          "zh": "好吧，可以。另外，设置自动扣款本来应该有优惠的，账单上有吗？",
+          "words": [
+            ["that works", "这样可以；接受对方给的方案"],
+            ["was also supposed to get", "本来还应该拿到"],
+            ["autopay discount", "设置自动扣款的优惠"],
+            ["on there", "在（账单）上面"]
+          ],
+          "grammar": ["supposed-to"],
+          "chinglish": [
+            { "bad": "There should be a preferential price for automatic payment.", "why": "“优惠”直译成 preferential，像政策用语；省钱的优惠说 discount，自动扣款叫 autopay。" }
+          ],
+          "alt": [
+            { "en": "Okay. I also thought I'd get an autopay discount. Can you check?", "note": "I thought I'd get 是“我以为会有”，语气更软。" }
+          ]
+        }
+      ]
+    }
+  ]
+}
