@@ -13,28 +13,13 @@
           "en": "Hi, the tracking says my package was delivered yesterday, but there's nothing at my door.",
           "zh": "你好，物流信息显示我的包裹昨天就送到了，可我门口什么都没有。",
           "words": [
-            [
-              "the tracking says",
-              "物流信息显示……；tracking 就是快递的追踪记录"
-            ],
-            [
-              "was delivered",
-              "被送到了；说包裹送达常用被动"
-            ]
+            ["the tracking says", "物流信息显示……；tracking 就是快递的追踪记录"],
+            ["was delivered", "被送到了；说包裹送达常用被动"]
           ],
-          "grammar": [
-            "passive",
-            "past-simple"
-          ],
+          "grammar": ["passive", "past-simple"],
           "chinglish": [
-            {
-              "bad": "The logistics information shows my express has arrived.",
-              "why": "“物流信息”“快递”都是直译；美国人说 the tracking 和 my package。"
-            },
-            {
-              "bad": "My package has been delivered yesterday.",
-              "why": "有 yesterday 这类过去的时间，要用一般过去时 was delivered。"
-            }
+            { "bad": "The logistics information shows my express has arrived.", "why": "“物流信息”“快递”都是直译；美国人说 the tracking 和 my package。" },
+            { "bad": "My package has been delivered yesterday.", "why": "有 yesterday 这类过去的时间，要用一般过去时 was delivered。" }
           ],
           "note": "很多快递送达时会拍照，可以先在物流页面上看看照片。"
         },
@@ -45,18 +30,10 @@
           "en": "Hmm, nothing down here. Did they send you a delivery photo?",
           "zh": "嗯，楼下这儿没有。快递有没有发送达照片给你？",
           "words": [
-            [
-              "nothing down here",
-              "楼下这儿没有；down here 指说话人所在的楼下"
-            ],
-            [
-              "delivery photo",
-              "送达照片，快递员放下包裹时拍的"
-            ]
+            ["nothing down here", "楼下这儿没有；down here 指说话人所在的楼下"],
+            ["delivery photo", "送达照片，快递员放下包裹时拍的"]
           ],
-          "grammar": [
-            "past-simple"
-          ]
+          "grammar": ["past-simple"]
         },
         {
           "id": "s15-03",
@@ -64,27 +41,15 @@
           "en": "Yeah. In the photo, it's sitting outside someone else's door.",
           "zh": "发了。照片上，包裹放在别人家门口。",
           "words": [
-            [
-              "it's sitting",
-              "（东西）搁在那儿；sit 说物品放着，很口语"
-            ],
-            [
-              "someone else's door",
-              "别人家门口；someone else's 是“另一个人的”"
-            ]
+            ["it's sitting", "（东西）搁在那儿；sit 说物品放着，很口语"],
+            ["someone else's door", "别人家门口；someone else's 是“另一个人的”"]
           ],
           "grammar": [],
           "chinglish": [
-            {
-              "bad": "Yes, the photo shows it's at other people's door.",
-              "why": "“别人的”指某一个人时用 someone else's；other people's 是泛指别人。"
-            }
+            { "bad": "Yes, the photo shows it's at other people's door.", "why": "“别人的”指某一个人时用 someone else's；other people's 是泛指别人。" }
           ],
           "alt": [
-            {
-              "en": "Yeah, and it looks like they left it at the wrong door.",
-              "note": "直接说“放错门了”；leave 在这里是“放下、留下”。"
-            }
+            { "en": "Yeah, and it looks like they left it at the wrong door.", "note": "直接说“放错门了”；leave 在这里是“放下、留下”。" }
           ]
         },
         {
@@ -94,18 +59,10 @@
           "en": "Then I'd ask around on your floor first. It happens all the time.",
           "zh": "那我建议你先在你那层楼问问。这种事经常有。",
           "words": [
-            [
-              "I'd ask around",
-              "要是我就去问问；I'd 开头是委婉的建议"
-            ],
-            [
-              "It happens all the time",
-              "这种事很常见，安慰人的话"
-            ]
+            ["I'd ask around", "要是我就去问问；I'd 开头是委婉的建议"],
+            ["It happens all the time", "这种事很常见，安慰人的话"]
           ],
-          "grammar": [
-            "phrasal-verb"
-          ]
+          "grammar": ["phrasal-verb"]
         },
         {
           "id": "s15-05",
@@ -113,34 +70,16 @@
           "en": "Hi, I live down the hall. Did you happen to get my package by mistake?",
           "zh": "你好，我就住在走廊那头。你会不会碰巧误收了我的包裹？",
           "words": [
-            [
-              "down the hall",
-              "走廊那头；同一层的邻居常这么说"
-            ],
-            [
-              "Did you happen to",
-              "你会不会碰巧……；问话很委婉，不像怀疑"
-            ],
-            [
-              "by mistake",
-              "弄错了、误……"
-            ]
+            ["down the hall", "走廊那头；同一层的邻居常这么说"],
+            ["Did you happen to", "你会不会碰巧……；问话很委婉，不像怀疑"],
+            ["by mistake", "弄错了、误……"]
           ],
-          "grammar": [
-            "softener",
-            "past-simple"
-          ],
+          "grammar": ["softener", "past-simple"],
           "chinglish": [
-            {
-              "bad": "Hello, did you take my package?",
-              "why": "take 是“拿走”，像在怀疑对方；问邻居用 Did you happen to get。"
-            }
+            { "bad": "Hello, did you take my package?", "why": "take 是“拿走”，像在怀疑对方；问邻居用 Did you happen to get。" }
           ],
           "alt": [
-            {
-              "en": "Hi, I'm your neighbor down the hall. Did a package for me end up here?",
-              "note": "end up here 是“最后跑到你这儿来了”，同样委婉。"
-            }
+            { "en": "Hi, I'm your neighbor down the hall. Did a package for me end up here?", "note": "end up here 是“最后跑到你这儿来了”，同样委婉。" }
           ]
         }
       ]
@@ -155,30 +94,15 @@
           "en": "Hi, I'm calling about an order that was supposed to arrive last week.",
           "zh": "你好，我打电话是想问一个订单，本来上周就该到的。",
           "words": [
-            [
-              "I'm calling about",
-              "我打电话是为了……；电话里说明来意的开头"
-            ],
-            [
-              "was supposed to arrive",
-              "本来应该到（言下之意是没到）"
-            ]
+            ["I'm calling about", "我打电话是为了……；电话里说明来意的开头"],
+            ["was supposed to arrive", "本来应该到（言下之意是没到）"]
           ],
-          "grammar": [
-            "supposed-to",
-            "relative-clause"
-          ],
+          "grammar": ["supposed-to", "relative-clause"],
           "chinglish": [
-            {
-              "bad": "Hello, I want to ask about my order. It should arrive last week.",
-              "why": "说过去“本该到”要用 should have arrived 或 was supposed to。"
-            }
+            { "bad": "Hello, I want to ask about my order. It should arrive last week.", "why": "说过去“本该到”要用 should have arrived 或 was supposed to。" }
           ],
           "alt": [
-            {
-              "en": "Hi, I have an order that should've been here last week.",
-              "note": "should have been 也是“本该”，和 was supposed to 一样常用。"
-            }
+            { "en": "Hi, I have an order that should've been here last week.", "note": "should have been 也是“本该”，和 was supposed to 一样常用。" }
           ]
         },
         {
@@ -188,18 +112,9 @@
           "en": "Sorry to hear that! I've got your order pulled up. Looks like it's still in transit?",
           "zh": "很抱歉！您的订单我已经调出来了。看起来还在运输途中？",
           "words": [
-            [
-              "Sorry to hear that",
-              "听到这个很抱歉；客服听到问题时常说"
-            ],
-            [
-              "pulled up",
-              "（在电脑上）调出来了"
-            ],
-            [
-              "in transit",
-              "运输途中；物流状态的常用说法"
-            ]
+            ["Sorry to hear that", "听到这个很抱歉；客服听到问题时常说"],
+            ["pulled up", "（在电脑上）调出来了"],
+            ["in transit", "运输途中；物流状态的常用说法"]
           ],
           "grammar": []
         },
@@ -209,32 +124,14 @@
           "en": "Yeah, and it hasn't moved in over a week. Could you double-check the shipping address?",
           "zh": "对，而且已经一个多星期没动了。能帮我再核对一下收货地址吗？",
           "words": [
-            [
-              "hasn't moved in over a week",
-              "一个多星期没动；否定的完成时里用 in 加一段时间"
-            ],
-            [
-              "double-check",
-              "再核对一遍"
-            ],
-            [
-              "shipping address",
-              "收货地址；美国购物网站都这么叫"
-            ]
+            ["hasn't moved in over a week", "一个多星期没动；否定的完成时里用 in 加一段时间"],
+            ["double-check", "再核对一遍"],
+            ["shipping address", "收货地址；美国购物网站都这么叫"]
           ],
-          "grammar": [
-            "present-perfect",
-            "polite-request"
-          ],
+          "grammar": ["present-perfect", "polite-request"],
           "chinglish": [
-            {
-              "bad": "It has not moved since one week.",
-              "why": "since 后面接时间点，比如 since Monday；一段时间用 in 或 for。"
-            },
-            {
-              "bad": "Can you check my receiving address again?",
-              "why": "“收货地址”美国网站都叫 shipping address，不说 receiving address。"
-            }
+            { "bad": "It has not moved since one week.", "why": "since 后面接时间点，比如 since Monday；一段时间用 in 或 for。" },
+            { "bad": "Can you check my receiving address again?", "why": "“收货地址”美国网站都叫 shipping address，不说 receiving address。" }
           ]
         },
         {
@@ -244,23 +141,11 @@
           "en": "The address looks right, so it might've gotten lost. I can send you a replacement or refund you.",
           "zh": "地址没问题，那可能是丢件了。我可以给您补寄一件，或者给您退款。",
           "words": [
-            [
-              "might've gotten lost",
-              "可能弄丢了；might have done 推测过去的事"
-            ],
-            [
-              "send you a replacement",
-              "给你补寄一件新的"
-            ],
-            [
-              "refund you",
-              "给你退款；refund 作动词，直接接人"
-            ]
+            ["might've gotten lost", "可能弄丢了；might have done 推测过去的事"],
+            ["send you a replacement", "给你补寄一件新的"],
+            ["refund you", "给你退款；refund 作动词，直接接人"]
           ],
-          "grammar": [
-            "modal-might",
-            "passive"
-          ]
+          "grammar": ["modal-might", "passive"]
         },
         {
           "id": "s15-10",
@@ -268,34 +153,16 @@
           "en": "I'd rather just get a refund. I ended up buying one at a store nearby.",
           "zh": "我还是直接退款吧。后来我已经在附近的店里买了一个。",
           "words": [
-            [
-              "I'd rather just",
-              "我还是……吧；would rather 后面直接跟动词原形"
-            ],
-            [
-              "ended up buying",
-              "最后还是买了；end up 加 -ing 说最后的结果"
-            ]
+            ["I'd rather just", "我还是……吧；would rather 后面直接跟动词原形"],
+            ["ended up buying", "最后还是买了；end up 加 -ing 说最后的结果"]
           ],
-          "grammar": [
-            "would-rather",
-            "past-simple"
-          ],
+          "grammar": ["would-rather", "past-simple"],
           "chinglish": [
-            {
-              "bad": "I would rather to get a refund.",
-              "why": "would rather 后面直接跟动词原形，不加 to。"
-            },
-            {
-              "bad": "I choose refund.",
-              "why": "像在点选项，还漏了冠词；说 I'd rather get a refund 就好。"
-            }
+            { "bad": "I would rather to get a refund.", "why": "would rather 后面直接跟动词原形，不加 to。" },
+            { "bad": "I choose refund.", "why": "像在点选项，还漏了冠词；说 I'd rather get a refund 就好。" }
           ],
           "alt": [
-            {
-              "en": "A refund would be great. I already bought one somewhere else.",
-              "note": "用 would be great 接受对方给的选项，也很常用。"
-            }
+            { "en": "A refund would be great. I already bought one somewhere else.", "note": "用 would be great 接受对方给的选项，也很常用。" }
           ]
         }
       ]
@@ -310,34 +177,16 @@
           "en": "Hi, I got the wrong item. I ordered a desk lamp and got a hair dryer instead.",
           "zh": "你好，我收到的东西不对。我订的是台灯，收到的却是吹风机。",
           "words": [
-            [
-              "got the wrong item",
-              "收到的东西不对；item 指订单里的一件商品"
-            ],
-            [
-              "hair dryer",
-              "吹风机"
-            ],
-            [
-              "instead",
-              "取而代之；这里是“收到的却是……”"
-            ]
+            ["got the wrong item", "收到的东西不对；item 指订单里的一件商品"],
+            ["hair dryer", "吹风机"],
+            ["instead", "取而代之；这里是“收到的却是……”"]
           ],
-          "grammar": [
-            "articles",
-            "past-simple"
-          ],
+          "grammar": ["articles", "past-simple"],
           "chinglish": [
-            {
-              "bad": "I received the wrong goods.",
-              "why": "goods 偏书面，多用于贸易、运输；网购收到的一件东西说 item。"
-            }
+            { "bad": "I received the wrong goods.", "why": "goods 偏书面，多用于贸易、运输；网购收到的一件东西说 item。" }
           ],
           "alt": [
-            {
-              "en": "Hi, this isn't what I ordered. I got a hair dryer instead of a desk lamp.",
-              "note": "this isn't what I ordered 是投诉送错时最常说的一句。"
-            }
+            { "en": "Hi, this isn't what I ordered. I got a hair dryer instead of a desk lamp.", "note": "this isn't what I ordered 是投诉送错时最常说的一句。" }
           ]
         },
         {
@@ -347,22 +196,11 @@
           "en": "I'm so sorry about that! Could you upload a photo of what you got, along with the packing slip?",
           "zh": "非常抱歉！能请您把收到的东西拍张照片传上来吗？装箱单也一起。",
           "words": [
-            [
-              "upload a photo of",
-              "上传……的照片"
-            ],
-            [
-              "along with",
-              "连同……一起"
-            ],
-            [
-              "packing slip",
-              "装箱单，包裹里列出商品的那张单子"
-            ]
+            ["upload a photo of", "上传……的照片"],
+            ["along with", "连同……一起"],
+            ["packing slip", "装箱单，包裹里列出商品的那张单子"]
           ],
-          "grammar": [
-            "polite-request"
-          ]
+          "grammar": ["polite-request"]
         },
         {
           "id": "s15-13",
@@ -370,27 +208,13 @@
           "en": "Just uploaded both. Do I need to mail the hair dryer back?",
           "zh": "两张都传好了。吹风机需要我寄回去吗？",
           "words": [
-            [
-              "Just uploaded both",
-              "两张都传好了；聊天时常省掉主语 I"
-            ],
-            [
-              "mail the hair dryer back",
-              "把吹风机寄回去；mail 是美式的“邮寄”"
-            ]
+            ["Just uploaded both", "两张都传好了；聊天时常省掉主语 I"],
+            ["mail the hair dryer back", "把吹风机寄回去；mail 是美式的“邮寄”"]
           ],
-          "grammar": [
-            "phrasal-verb"
-          ],
+          "grammar": ["phrasal-verb"],
           "chinglish": [
-            {
-              "bad": "Need I send the hair dryer back?",
-              "why": "Need I…? 是老派的英式书面说法；美国人口语说 Do I need to…?"
-            },
-            {
-              "bad": "Do I need to post it back to you?",
-              "why": "post 当“邮寄”是英式说法；美国人说 mail 或 send it back。"
-            }
+            { "bad": "Need I send the hair dryer back?", "why": "Need I…? 是老派的英式书面说法；美国人口语说 Do I need to…?" },
+            { "bad": "Do I need to post it back to you?", "why": "post 当“邮寄”是英式说法；美国人说 mail 或 send it back。" }
           ]
         },
         {
@@ -400,19 +224,10 @@
           "en": "Nope, you can keep it! I'll have the right lamp shipped out to you today.",
           "zh": "不用，您留着就行！我今天就安排把对的台灯给您寄出。",
           "words": [
-            [
-              "you can keep it",
-              "你留着吧；发错的东西不用退回"
-            ],
-            [
-              "have the right lamp shipped out",
-              "安排把对的台灯寄出；have 加物加过去分词，是让别人去做"
-            ]
+            ["you can keep it", "你留着吧；发错的东西不用退回"],
+            ["have the right lamp shipped out", "安排把对的台灯寄出；have 加物加过去分词，是让别人去做"]
           ],
-          "grammar": [
-            "causative",
-            "will-offer"
-          ],
+          "grammar": ["causative", "will-offer"],
           "note": "发错的货是留下还是寄回，各家做法不同，以客服说的为准。"
         },
         {
@@ -421,23 +236,12 @@
           "en": "Thanks! Could you send me the tracking number once it ships?",
           "zh": "谢谢！发货以后能把快递单号发给我吗？",
           "words": [
-            [
-              "tracking number",
-              "快递单号"
-            ],
-            [
-              "once it ships",
-              "一发货就……；ship 作不及物动词，指货发出"
-            ]
+            ["tracking number", "快递单号"],
+            ["once it ships", "一发货就……；ship 作不及物动词，指货发出"]
           ],
-          "grammar": [
-            "polite-request"
-          ],
+          "grammar": ["polite-request"],
           "chinglish": [
-            {
-              "bad": "Can you give me the express number after you send it out?",
-              "why": "“快递单号”叫 tracking number；express number 是直译。"
-            }
+            { "bad": "Can you give me the express number after you send it out?", "why": "“快递单号”叫 tracking number；express number 是直译。" }
           ]
         }
       ]
@@ -452,25 +256,13 @@
           "en": "Hi, how do I start a return? These sneakers run kind of small.",
           "zh": "你好，退货要怎么办？这双运动鞋尺码有点偏小。",
           "words": [
-            [
-              "start a return",
-              "发起退货；网上退货的第一步"
-            ],
-            [
-              "run kind of small",
-              "尺码有点偏小；run small/large 说鞋码衣码偏小偏大"
-            ]
+            ["start a return", "发起退货；网上退货的第一步"],
+            ["run kind of small", "尺码有点偏小；run small/large 说鞋码衣码偏小偏大"]
           ],
           "grammar": [],
           "chinglish": [
-            {
-              "bad": "How can I apply for a return?",
-              "why": "apply for 像在填申请表，太正式；网上退货说 start a return。"
-            },
-            {
-              "bad": "The size of these sneakers is small.",
-              "why": "说鞋码“偏小”用 run small；the size is small 像是说你买的是小号。"
-            }
+            { "bad": "How can I apply for a return?", "why": "apply for 像在填申请表，太正式；网上退货说 start a return。" },
+            { "bad": "The size of these sneakers is small.", "why": "说鞋码“偏小”用 run small；the size is small 像是说你买的是小号。" }
           ]
         },
         {
@@ -480,18 +272,9 @@
           "en": "Happy to help! Are they unworn and still in the original box?",
           "zh": "很乐意帮您！鞋是没穿过的吗？还装在原来的盒子里吗？",
           "words": [
-            [
-              "Happy to help",
-              "很乐意帮忙；客服常用的应答"
-            ],
-            [
-              "unworn",
-              "没穿过的"
-            ],
-            [
-              "in the original box",
-              "在原包装盒里"
-            ]
+            ["Happy to help", "很乐意帮忙；客服常用的应答"],
+            ["unworn", "没穿过的"],
+            ["in the original box", "在原包装盒里"]
           ],
           "grammar": [],
           "note": "能不能退、要满足什么条件，各家规定不一样，以商家写的为准。"
@@ -502,28 +285,13 @@
           "en": "Yeah, I only tried them on at home. I should've gone up a size.",
           "zh": "对，我只在家试穿过。早知道该买大一码的。",
           "words": [
-            [
-              "tried them on",
-              "试穿过；只是试一下，没穿出门"
-            ],
-            [
-              "should've gone up a size",
-              "本该买大一码（可惜没有）"
-            ]
+            ["tried them on", "试穿过；只是试一下，没穿出门"],
+            ["should've gone up a size", "本该买大一码（可惜没有）"]
           ],
-          "grammar": [
-            "should-have",
-            "phrasal-verb"
-          ],
+          "grammar": ["should-have", "phrasal-verb"],
           "chinglish": [
-            {
-              "bad": "I only wore them one time at home.",
-              "why": "wore 像是穿着用过了；只是试一下说 tried them on，退货时这个区别很要紧。"
-            },
-            {
-              "bad": "I should buy a bigger size.",
-              "why": "should 加原形说的是现在或以后；后悔过去没做的事用 should have done。"
-            }
+            { "bad": "I only wore them one time at home.", "why": "wore 像是穿着用过了；只是试一下说 tried them on，退货时这个区别很要紧。" },
+            { "bad": "I should buy a bigger size.", "why": "should 加原形说的是现在或以后；后悔过去没做的事用 should have done。" }
           ],
           "sound": "should've 口语里常弱读成 shoulda，have 几乎听不出来"
         },
@@ -534,23 +302,11 @@
           "en": "Perfect. I'll email you a prepaid return label, and you can drop the box off at any UPS location.",
           "zh": "好的。我会给您发一张邮费已付的退货面单，您把箱子送到任意一家 UPS 网点就行。",
           "words": [
-            [
-              "prepaid return label",
-              "邮费已付的退货面单，打印后贴在箱子上"
-            ],
-            [
-              "drop the box off",
-              "把箱子送去交掉"
-            ],
-            [
-              "UPS location",
-              "UPS 的一家门店；location 指连锁店的某一家"
-            ]
+            ["prepaid return label", "邮费已付的退货面单，打印后贴在箱子上"],
+            ["drop the box off", "把箱子送去交掉"],
+            ["UPS location", "UPS 的一家门店；location 指连锁店的某一家"]
           ],
-          "grammar": [
-            "will-offer",
-            "phrasal-verb"
-          ]
+          "grammar": ["will-offer", "phrasal-verb"]
         },
         {
           "id": "s15-20",
@@ -558,31 +314,14 @@
           "en": "Got it. Once you get them back, how long does it take for the refund to go through?",
           "zh": "明白了。你们收到退货以后，退款一般要多久才能到账？",
           "words": [
-            [
-              "Once you get them back",
-              "等你们收到退回的东西以后"
-            ],
-            [
-              "how long does it take for",
-              "……要多久；问需要多少时间的常用句型"
-            ],
-            [
-              "go through",
-              "（款项、申请）办成、到账"
-            ]
+            ["Once you get them back", "等你们收到退回的东西以后"],
+            ["how long does it take for", "……要多久；问需要多少时间的常用句型"],
+            ["go through", "（款项、申请）办成、到账"]
           ],
-          "grammar": [
-            "phrasal-verb"
-          ],
+          "grammar": ["phrasal-verb"],
           "chinglish": [
-            {
-              "bad": "When can I receive my refund money?",
-              "why": "refund 本身就是退回的钱，后面不用再加 money。"
-            },
-            {
-              "bad": "How many days can the refund arrive?",
-              "why": "照“几天能到账”直译，结构不对；问要多久用 How long does it take。"
-            }
+            { "bad": "When can I receive my refund money?", "why": "refund 本身就是退回的钱，后面不用再加 money。" },
+            { "bad": "How many days can the refund arrive?", "why": "照“几天能到账”直译，结构不对；问要多久用 How long does it take。" }
           ],
           "note": "到账时间要看商家和银行，客服一般会说个大概的工作日数。"
         }
@@ -598,30 +337,15 @@
           "en": "Hi, I just noticed I got charged twice for the same order.",
           "zh": "你好，我刚发现同一个订单被扣了两次钱。",
           "words": [
-            [
-              "got charged twice",
-              "被扣了两次钱；get 加过去分词是口语里的被动"
-            ],
-            [
-              "for the same order",
-              "为同一个订单"
-            ]
+            ["got charged twice", "被扣了两次钱；get 加过去分词是口语里的被动"],
+            ["for the same order", "为同一个订单"]
           ],
-          "grammar": [
-            "passive",
-            "past-simple"
-          ],
+          "grammar": ["passive", "past-simple"],
           "chinglish": [
-            {
-              "bad": "You deducted my money two times.",
-              "why": "deduct 偏书面，多指从工资里扣，还像在指责对方；被收了钱说 I got charged。"
-            }
+            { "bad": "You deducted my money two times.", "why": "deduct 偏书面，多指从工资里扣，还像在指责对方；被收了钱说 I got charged。" }
           ],
           "alt": [
-            {
-              "en": "Hi, it looks like I was charged twice for one order.",
-              "note": "开头加 it looks like 更委婉；was charged 略正式一点。"
-            }
+            { "en": "Hi, it looks like I was charged twice for one order.", "note": "开头加 it looks like 更委婉；was charged 略正式一点。" }
           ]
         },
         {
@@ -631,18 +355,10 @@
           "en": "I see two charges here. One of them might just be a temporary hold, and those usually drop off on their own.",
           "zh": "我这边看到两笔扣款。其中一笔可能只是临时冻结的金额，这种一般会自己消掉。",
           "words": [
-            [
-              "a temporary hold",
-              "临时冻结的金额，还不是真正的扣款"
-            ],
-            [
-              "drop off on their own",
-              "自己消掉；drop off 在这里是从账上消失"
-            ]
+            ["a temporary hold", "临时冻结的金额，还不是真正的扣款"],
+            ["drop off on their own", "自己消掉；drop off 在这里是从账上消失"]
           ],
-          "grammar": [
-            "modal-might"
-          ]
+          "grammar": ["modal-might"]
         },
         {
           "id": "s15-23",
@@ -650,32 +366,14 @@
           "en": "The last person I talked to said the same thing, but it's been ten days.",
           "zh": "上次跟我通话的人也是这么说的，可是已经过了十天了。",
           "words": [
-            [
-              "The last person I talked to",
-              "上次跟我说话的那个人；person 后面省了 that"
-            ],
-            [
-              "said the same thing",
-              "也是这么说的"
-            ],
-            [
-              "it's been ten days",
-              "已经过了十天；It's been 加一段时间"
-            ]
+            ["The last person I talked to", "上次跟我说话的那个人；person 后面省了 that"],
+            ["said the same thing", "也是这么说的"],
+            ["it's been ten days", "已经过了十天；It's been 加一段时间"]
           ],
-          "grammar": [
-            "relative-clause",
-            "present-perfect"
-          ],
+          "grammar": ["relative-clause", "present-perfect"],
           "chinglish": [
-            {
-              "bad": "Last time your colleague also said like this.",
-              "why": "“这么说”不是 said like this；说 said the same thing。"
-            },
-            {
-              "bad": "It has passed ten days.",
-              "why": "“过了十天”说 It's been ten days；It has passed 不能接一段时间。"
-            }
+            { "bad": "Last time your colleague also said like this.", "why": "“这么说”不是 said like this；说 said the same thing。" },
+            { "bad": "It has passed ten days.", "why": "“过了十天”说 It's been ten days；It has passed 不能接一段时间。" }
           ]
         },
         {
@@ -685,18 +383,10 @@
           "en": "You're right, I'm sorry. That one's on us. I just refunded the duplicate charge.",
           "zh": "您说得对，很抱歉。那是我们的问题。我刚把重复的那笔扣款退给您了。",
           "words": [
-            [
-              "That one's on us",
-              "那是我们的责任；on 表示责任算在谁头上"
-            ],
-            [
-              "the duplicate charge",
-              "重复的那笔扣款"
-            ]
+            ["That one's on us", "那是我们的责任；on 表示责任算在谁头上"],
+            ["the duplicate charge", "重复的那笔扣款"]
           ],
-          "grammar": [
-            "past-simple"
-          ],
+          "grammar": ["past-simple"],
           "note": "That's on me 是“怪我”，Dinner's on me 是“我请客”，要看上下文。"
         },
         {
@@ -705,23 +395,12 @@
           "en": "Thanks. Could you email me a confirmation, just in case?",
           "zh": "谢谢。能给我发一封确认邮件吗？以防万一。",
           "words": [
-            [
-              "email me a confirmation",
-              "给我发一封确认邮件；email 直接作动词"
-            ],
-            [
-              "just in case",
-              "以防万一，常放在句尾"
-            ]
+            ["email me a confirmation", "给我发一封确认邮件；email 直接作动词"],
+            ["just in case", "以防万一，常放在句尾"]
           ],
-          "grammar": [
-            "polite-request"
-          ],
+          "grammar": ["polite-request"],
           "chinglish": [
-            {
-              "bad": "In case, can you send me a confirmation email?",
-              "why": "“以防万一”说 just in case，一般放句尾；in case 单用时后面要接句子。"
-            }
+            { "bad": "In case, can you send me a confirmation email?", "why": "“以防万一”说 just in case，一般放句尾；in case 单用时后面要接句子。" }
           ]
         }
       ]
@@ -736,37 +415,17 @@
           "en": "None of these options apply to me. Can I chat with a live agent?",
           "zh": "这些选项都不符合我的情况。能转真人客服吗？",
           "words": [
-            [
-              "None of these options",
-              "这些选项都不……；none of 后面接复数名词"
-            ],
-            [
-              "apply to me",
-              "适用于我、跟我的情况对得上"
-            ],
-            [
-              "a live agent",
-              "真人客服；live 表示真人实时在线"
-            ]
+            ["None of these options", "这些选项都不……；none of 后面接复数名词"],
+            ["apply to me", "适用于我、跟我的情况对得上"],
+            ["a live agent", "真人客服；live 表示真人实时在线"]
           ],
-          "grammar": [
-            "can-i"
-          ],
+          "grammar": ["can-i"],
           "chinglish": [
-            {
-              "bad": "I want artificial customer service.",
-              "why": "artificial 是“人造的”，就是人工智能那个“人工”，正好说反了。"
-            },
-            {
-              "bad": "Please transfer me to manual service.",
-              "why": "manual 是“手动的”；转人工说 a real person 或 a live agent。"
-            }
+            { "bad": "I want artificial customer service.", "why": "artificial 是“人造的”，就是人工智能那个“人工”，正好说反了。" },
+            { "bad": "Please transfer me to manual service.", "why": "manual 是“手动的”；转人工说 a real person 或 a live agent。" }
           ],
           "alt": [
-            {
-              "en": "None of these work for me. Can I talk to a person?",
-              "note": "work for me 是“对我有用”；a person 就是真人，更随意。"
-            }
+            { "en": "None of these work for me. Can I talk to a person?", "note": "work for me 是“对我有用”；a person 就是真人，更随意。" }
           ],
           "note": "有的机器人客服要你打 agent 或 representative 才会转人工。",
           "sound": "live 这里是形容词，和 five 押韵，不念“住”的 live"
@@ -778,18 +437,10 @@
           "en": "Hi, this is Marcus. Thanks for waiting! What can I help you with today?",
           "zh": "您好，我是马库斯。让您久等了！今天有什么可以帮您？",
           "words": [
-            [
-              "this is Marcus",
-              "我是马库斯；电话和在线客服自我介绍用 this is"
-            ],
-            [
-              "What can I help you with",
-              "有什么可以帮您的；with 留在句尾"
-            ]
+            ["this is Marcus", "我是马库斯；电话和在线客服自我介绍用 this is"],
+            ["What can I help you with", "有什么可以帮您的；with 留在句尾"]
           ],
-          "grammar": [
-            "fixed"
-          ]
+          "grammar": ["fixed"]
         },
         {
           "id": "s15-28",
@@ -797,28 +448,13 @@
           "en": "Can I still cancel an order I placed this morning? I changed my mind.",
           "zh": "我今天早上下的订单还能取消吗？我改主意了。",
           "words": [
-            [
-              "Can I still",
-              "还能……吗；still 问现在来不来得及"
-            ],
-            [
-              "an order I placed",
-              "我下的订单；下单的固定说法是 place an order"
-            ],
-            [
-              "changed my mind",
-              "改主意了"
-            ]
+            ["Can I still", "还能……吗；still 问现在来不来得及"],
+            ["an order I placed", "我下的订单；下单的固定说法是 place an order"],
+            ["changed my mind", "改主意了"]
           ],
-          "grammar": [
-            "can-i",
-            "relative-clause"
-          ],
+          "grammar": ["can-i", "relative-clause"],
           "chinglish": [
-            {
-              "bad": "I want to cancel my order. I regret it.",
-              "why": "regret 语气很重，像做错了大事；只是不想要了说 I changed my mind。"
-            }
+            { "bad": "I want to cancel my order. I regret it.", "why": "regret 语气很重，像做错了大事；只是不想要了说 I changed my mind。" }
           ]
         },
         {
@@ -828,23 +464,11 @@
           "en": "Let me check. Good news, it hadn't shipped yet, so I was able to cancel it. You won't be charged.",
           "zh": "我查一下。好消息，订单还没发货，所以我已经帮您取消了。不会扣您的钱。",
           "words": [
-            [
-              "hadn't shipped yet",
-              "（取消时）还没发货；过去完成时说“在那之前还没”"
-            ],
-            [
-              "was able to",
-              "办成了、做到了；比 could 更强调结果"
-            ],
-            [
-              "You won't be charged",
-              "不会向你收费"
-            ]
+            ["hadn't shipped yet", "（取消时）还没发货；过去完成时说“在那之前还没”"],
+            ["was able to", "办成了、做到了；比 could 更强调结果"],
+            ["You won't be charged", "不会向你收费"]
           ],
-          "grammar": [
-            "past-perfect",
-            "passive"
-          ]
+          "grammar": ["past-perfect", "passive"]
         },
         {
           "id": "s15-30",
@@ -852,25 +476,14 @@
           "en": "Perfect, that's all I needed. Thanks so much for your help!",
           "zh": "太好了，我要办的就这些。非常感谢你的帮助！",
           "words": [
-            [
-              "that's all I needed",
-              "我要办的就这些；结束对话的客气说法"
-            ]
+            ["that's all I needed", "我要办的就这些；结束对话的客气说法"]
           ],
-          "grammar": [
-            "fixed"
-          ],
+          "grammar": ["fixed"],
           "chinglish": [
-            {
-              "bad": "Thank you for your service.",
-              "why": "在美国这句多用来感谢军人和退伍军人；谢客服说 Thanks for your help。"
-            }
+            { "bad": "Thank you for your service.", "why": "在美国这句多用来感谢军人和退伍军人；谢客服说 Thanks for your help。" }
           ],
           "alt": [
-            {
-              "en": "That's it for me. Thanks for your help, Marcus!",
-              "note": "That's it for me 也是“我就这些了”；带上对方的名字更亲切。"
-            }
+            { "en": "That's it for me. Thanks for your help, Marcus!", "note": "That's it for me 也是“我就这些了”；带上对方的名字更亲切。" }
           ]
         }
       ]

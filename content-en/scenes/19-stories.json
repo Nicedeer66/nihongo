@@ -405,10 +405,10 @@
           "id": "s19-26",
           "type": "hear",
           "who": "朋友",
-          "en": "This is your first winter in New York, right? How are you holding up?",
-          "zh": "这是你在纽约过的第一个冬天吧？还扛得住吗？",
+          "en": "This is your first winter in New York, right? How are you handling the cold?",
+          "zh": "这是你在纽约过的第一个冬天吧？这么冷，受得了吗？",
           "words": [
-            ["How are you holding up", "你还撑得住吗？关心对方处境时用"]
+            ["How are you handling the cold", "天这么冷你还受得了吗？handle 是“应付、承受”"]
           ],
           "grammar": ["tag-question"]
         },

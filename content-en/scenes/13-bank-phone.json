@@ -293,10 +293,9 @@
         {
           "id": "s13-18",
           "type": "say",
-          "en": "I think so. I bought it in China. Could you make sure it'll work here?",
+          "en": "I think it's unlocked. I bought it in China. Could you make sure it'll work here?",
           "zh": "应该没锁，是在中国买的。你能帮我确认一下它在这边能用吗？",
           "words": [
-            ["I think so", "应该是吧；对上一个问题表示肯定但不完全确定"],
             ["make sure", "确认、确保"],
             ["it'll work here", "在这边能用；东西好不好使用 work"]
           ],
@@ -305,7 +304,7 @@
             { "bad": "Can you help me check whether it can use here?", "why": "手机不能当 use 的主语；东西能用说 it works，以人为主语才说 I can use it。" }
           ],
           "alt": [
-            { "en": "I think so. Can you double-check that it'll work on your network?", "note": "double-check 是“再核实一下”；network 指运营商的网络。" }
+            { "en": "I think it's unlocked. Can you double-check that it'll work on your network?", "note": "double-check 是“再核实一下”；network 指运营商的网络。" }
           ]
         },
         {
