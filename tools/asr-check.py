@@ -1,4 +1,4 @@
-"""用语音识别检查英语音频有没有念错：把每段音频转回文字，和原句逐词对比。
+"""用语音识别检查音频有没有念错：把每段音频转回文字，和原句对比。默认检查英语课，加 --course ja 检查日语课。
 
 tools/audio-check.py 只能发现“句尾多了一段声音”，听不出念错了字。DeepSeek 的语音合成主要是为中文
 训练的，碰到短的、看不出语言的写法会自己猜：it 念成字母 I T，数字念成中文（Terminal 2 念成“二”）。
@@ -13,6 +13,8 @@ tools/audio-check.py 只能发现“句尾多了一段声音”，听不出念�
 用法（第一次运行会下载约 500MB 的识别模型，要能访问 huggingface.co）：
   pip install faster-whisper librosa
   HF_HUB_DISABLE_XET=1 python3 tools/asr-check.py          检查全部，列出对不上的
+  加 --course ja                                            检查日语课：识别结果用 SudachiPy 转成假名读音，和注音逐字对比
+                                                            （需要 pip install sudachipy sudachidict_core，模型用多语言的 small）
   加 --ids                                                  只输出可疑的编号（一行一个）
   加 --accept s02-01 s03-03-a1                              确认这几段没问题（核对过识别结果之后）
 注意：识别程序自己也会听错，列出来的要看一眼识别结果再决定要不要重做。
@@ -23,11 +25,35 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-AUDIO = ROOT / "audio-en"
-CONTENT = ROOT / "content-en" / "scenes"
+JA = "--course" in sys.argv and sys.argv[sys.argv.index("--course") + 1] == "ja"
+AUDIO = ROOT / ("audio" if JA else "audio-en")
+CONTENT = ROOT / ("content" if JA else "content-en") / "scenes"
+FIELD = "ja" if JA else "en"
 CACHE = AUDIO / "asr.json"
 ACCEPTED = AUDIO / "asr-ok.json"
-METHOD = "small.en+pad0.3"   # 识别方法变了就重新识别
+MODEL = "small" if JA else "small.en"
+METHOD = MODEL + "+pad0.3"   # 识别方法变了就重新识别
+RUBY = re.compile(r"\{([^{}|]+)\|([^{}|]+)\}")
+
+
+def hira(text: str) -> str:
+    return "".join(chr(ord(c) - 0x60) if "ァ" <= c <= "ヶ" else c for c in text)
+
+
+_tok = None
+
+
+def reading(text: str) -> str:
+    """日语句子的假名读音：带注音标记的取标好的读音，识别结果用 SudachiPy 标读音。只留假名和长音符号。"""
+    global _tok
+    if RUBY.search(text) or not re.search(r"[一-鿿々]", text):
+        t = RUBY.sub(r"\2", text)
+    else:
+        if _tok is None:
+            from sudachipy import dictionary
+            _tok = dictionary.Dictionary().create()
+        t = "".join(m.reading_form() for m in _tok.tokenize(text))
+    return re.sub(r"[^ぁ-ゖー]", "", hira(t))
 
 UNITS = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
 TENS = "twenty thirty forty fifty sixty seventy eighty ninety".split()
@@ -71,9 +97,9 @@ def load_items():
         scene = json.loads(path.read_text(encoding="utf8"))
         for g in scene["groups"]:
             for s in g["sentences"]:
-                items[s["id"]] = s["en"]
+                items[s["id"]] = s[FIELD]
                 for i, a in enumerate(s.get("alt", [])):
-                    items[f"{s['id']}-a{i + 1}"] = a["en"]
+                    items[f"{s['id']}-a{i + 1}"] = a[FIELD]
     return items
 
 
@@ -87,12 +113,12 @@ def transcribe_all(ids, manifest):
         import librosa
         from faster_whisper import WhisperModel
         import numpy as np
-        model = WhisperModel("small.en", device="cpu", compute_type="int8")
+        model = WhisperModel(MODEL, device="cpu", compute_type="int8")
         for n, cid in enumerate(todo, 1):
             y, _ = librosa.load(AUDIO / f"{cid}.mp3", sr=16000)
             # 音频开头的静音剪掉了，识别程序会漏掉第一个词，前面补 0.3 秒静音
             y = np.concatenate([np.zeros(4800, dtype=y.dtype), y])
-            segs, _ = model.transcribe(y, beam_size=5, language="en", condition_on_previous_text=False)
+            segs, _ = model.transcribe(y, beam_size=5, language="ja" if JA else "en", condition_on_previous_text=False)
             cache[cid] = {"hash": key(cid), "heard": "".join(s.text for s in segs).strip()}
             if n % 20 == 0 or n == len(todo):
                 CACHE.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=1) + "\n", encoding="utf8")
@@ -126,6 +152,16 @@ def main() -> None:
             continue
         heard = cache[cid]["heard"]
         reasons = []
+        if JA:
+            import difflib
+            a, b = reading(ref), reading(heard)
+            sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
+            for op, i1, i2, j1, j2 in sm.get_opcodes():
+                if op != "equal":
+                    reasons.append(f"{a[i1:i2] or '（无）'} → {b[j1:j2] or '（无）'}")
+            if reasons:
+                flagged.append((cid, RUBY.sub(r"\1", ref) + "（" + a + "）", heard + "（" + b + "）", "；".join(reasons)))
+            continue
         # 原句是小写的词，识别出来却是全大写：多半是被念成了一个个字母（it → I T）
         ref_upper = set(re.findall(r"\b[A-Z]{2,}\b", ref))
         for w in re.findall(r"\b[A-Z]{2,}\b|\b(?:[A-Z]\.){2,}", heard):
