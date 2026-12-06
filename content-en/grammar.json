@@ -23,5 +23,17 @@
   {"id": "so-such", "title": "so / such / really", "explain": "加强语气：It's so good. / That's such a nice place. 口语里比 very 更常用。"},
   {"id": "softener", "title": "缓和语气的说法", "explain": "I was wondering if...、I'm afraid...、a little、kind of 让请求和拒绝不那么生硬。"},
   {"id": "used-to", "title": "used to", "explain": "过去常常、现在不了：I used to live in Shanghai."},
-  {"id": "fixed", "title": "固定说法", "explain": "整句记住的寒暄、应答，不需要拆开分析，比如 You're all set. / No worries."}
+  {"id": "fixed", "title": "固定说法", "explain": "整句记住的寒暄、应答，不需要拆开分析，比如 You're all set. / No worries."},
+  {"id": "past-perfect", "title": "过去完成时 had done", "explain": "讲故事时说“在那之前已经……”：By the time we got there, the show had already started. 口语里能看出先后时，也常直接用过去时。"},
+  {"id": "passive", "title": "被动 be / get + done", "explain": "不知道或不重要是谁做的时候用：My package was delivered to the wrong address. 口语里常用 get：I got charged twice."},
+  {"id": "reported-speech", "title": "转述别人的话", "explain": "He said (that) it would be ready by Friday. / She told me to call back later. 转述时时态往往往前退一步（will → would）。"},
+  {"id": "causative", "title": "have / get something done", "explain": "请别人替你做：I need to get my phone fixed. / I had my hair cut. 也说 let（让、允许）和 make（逼着）：Let me check."},
+  {"id": "should-have", "title": "should have / could have", "explain": "说过去的事：should have done 是“本该……（但没做）”，could have done 是“本来可以……”：I should have called first."},
+  {"id": "wish", "title": "I wish...", "explain": "说和现实相反的愿望：I wish I could stay longer.（可惜不能）/ I wish I had known earlier.（早知道就好了）"},
+  {"id": "relative-clause", "title": "定语从句 who / that / where", "explain": "用一句话修饰名词：the guy who fixed my sink / the app that I use / the place where we met. 口语里宾语位置的 that 常省掉：the app I use."},
+  {"id": "supposed-to", "title": "be supposed to", "explain": "“按说应该……”“本来应该……”：It's supposed to rain tomorrow. / I was supposed to get a refund, but I didn't."},
+  {"id": "would-rather", "title": "would rather / prefer", "explain": "说更想怎样：I'd rather stay in tonight. / I'd prefer a window seat. would rather 后面直接接动词原形。"},
+  {"id": "although", "title": "even though / although / though", "explain": "“虽然……但……”：Even though it was raining, we went anyway. 英语里不说 although…but…，二者只用一个。口语常把 though 放句尾：It was fun, though."},
+  {"id": "future-continuous", "title": "将来进行时 will be doing", "explain": "说将来某个时候正在做的事，也用来客气地问安排：I'll be working from home on Friday. / Will you be using the car tonight?"},
+  {"id": "so-that", "title": "so (that) / to 表示目的", "explain": "I left early so I wouldn't miss the bus. / I called to check on my order. 中文“为了……”多数时候用 to 就够了，不用 in order to。"}
 ]

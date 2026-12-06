@@ -8,7 +8,7 @@ tools/audio-check.py 只能发现“句尾多了一段声音”，听不出念�
 对比前两边都统一成小写、去掉标点、缩写展开、数字和英文数字词统一，所以 two 和 2、OK 和 okay 不算错。
 识别结果缓存在 audio-en/asr.json 里（按音频的版本号），句子没改就不重新识别。
 识别程序自己也会听错（比如把 weight 写成 wait、把人名 Lin 写成 Ling）。人工核对过、确认音频没问题的，
-用 --accept 记进 audio-en/asr-ok.json，以后不再列出；音频重新生成后这条确认自动失效。
+用 --accept 记进 audio-en/asr-ok.json，以后不再列出；音频重新生成后这条确认自动失效（按音频文件的内容判断）。
 
 用法（第一次运行会下载约 500MB 的识别模型，要能访问 huggingface.co）：
   pip install faster-whisper librosa
@@ -36,7 +36,7 @@ WORD2NUM.update({w: str((i + 2) * 10) for i, w in enumerate(TENS)})
 CONTRACT = [
     (r"\bcan't\b", "can not"), (r"\bcannot\b", "can not"), (r"\bwon't\b", "will not"), (r"n't\b", " not"),
     (r"'m\b", " am"), (r"'re\b", " are"), (r"'ve\b", " have"), (r"'ll\b", " will"), (r"'d\b", " would"),
-    (r"\blet's\b", "let us"), (r"\bokay\b", "ok"), (r"\bo\.k\.", "ok"), (r"'s\b", " s"),
+    (r"\blet's\b", "let us"), (r"\bokay\b", "ok"), (r"\bo\.k\.", "ok"), (r"'s\b", " is"),
     (r"\bgonna\b", "going to"), (r"\bwanna\b", "want to"), (r"\bgotta\b", "got to"),
 ]
 DECADES = {w + "ies": str((i + 2) * 10) + "s" for i, w in enumerate(["twent", "thirt", "fort", "fift", "sixt", "sevent", "eight", "ninet"])}
@@ -79,7 +79,9 @@ def load_items():
 
 def transcribe_all(ids, manifest):
     cache = json.loads(CACHE.read_text(encoding="utf8")) if CACHE.exists() else {}
-    key = lambda i: manifest[i]["hash"] + "|" + METHOD
+    import hashlib
+    # 按音频文件本身的内容记缓存：同一句话重新生成（或用了备用写法）后会重新识别
+    key = lambda i: hashlib.sha1((AUDIO / f"{i}.mp3").read_bytes()).hexdigest()[:16] + "|" + METHOD
     todo = [i for i in ids if i in manifest and cache.get(i, {}).get("hash") != key(i)]
     if todo:
         import librosa
@@ -107,11 +109,11 @@ def main() -> None:
     items = load_items()
     cache = transcribe_all(sorted(items), manifest)
     accepted = json.loads(ACCEPTED.read_text(encoding="utf8")) if ACCEPTED.exists() else {}
-    accepted = {k: v for k, v in accepted.items() if k in manifest and v.get("hash") == manifest[k]["hash"]}
+    accepted = {k: v for k, v in accepted.items() if k in cache and v.get("hash") == cache[k]["hash"]}
     if "--accept" in sys.argv:
         for cid in sys.argv[sys.argv.index("--accept") + 1:]:
             if cid in cache:
-                accepted[cid] = {"hash": manifest[cid]["hash"], "heard": cache[cid]["heard"]}
+                accepted[cid] = {"hash": cache[cid]["hash"], "heard": cache[cid]["heard"]}
                 print(f"已确认 {cid}：{cache[cid]['heard']}")
         ACCEPTED.write_text(json.dumps(dict(sorted(accepted.items())), ensure_ascii=False, indent=1) + "\n", encoding="utf8")
         return
