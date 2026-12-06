@@ -3,7 +3,7 @@
 // 所以页面、复习、同步的代码不用分两份。
 import { sameAnswer as sameAnswerJa, speechText as speechJa, ttsText as ttsJa, normalize, plain } from './ruby.mjs';
 import { ERROR_TYPES, SYSTEM_PROMPT, userPrompt } from './grading.mjs';
-import { sameAnswerEn, normalizeEn, ttsTextEn, ERROR_TYPES_EN, SYSTEM_PROMPT_EN, userPromptEn } from './english.mjs';
+import { sameAnswerEn, normalizeEn, ttsTextEn, speechTextEn, ERROR_TYPES_EN, SYSTEM_PROMPT_EN, userPromptEn } from './english.mjs';
 
 const JA = {
   id: 'ja',
@@ -51,7 +51,7 @@ const EN = {
   userPrompt: userPromptEn,
   sameAnswer: sameAnswerEn,
   norm: normalizeEn,
-  speechText: ttsTextEn,
+  speechText: speechTextEn,
   ttsText: ttsTextEn,
 };
 

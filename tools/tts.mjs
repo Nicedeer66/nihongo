@@ -8,6 +8,9 @@
 //   node tools/tts.mjs            生成缺少的和改过的
 //   node tools/tts.mjs s06-24     只重做这一句（包括它的备选说法）
 //   加 --course en                英语课：读 content-en/，存到 audio-en/
+//   node tools/tts.mjs --course en s01-23 s06-02-a1   英语课重做这几段（编号要写全，备选说法写 -a1）
+//   再加 --alt                     用备用写法（it 写成 itt），重做几次还念成字母 I T 时用
+// 英语课生成后要跑 tools/asr-check.py（语音识别检查），念错的按上面的方法重做。
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, unlinkSync, rmSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -21,6 +24,9 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
 const ci = args.indexOf('--course');
 const course = getCourse(ci >= 0 ? args.splice(ci, 2)[1] : 'ja');
+const ai = args.indexOf('--alt');
+const ALT = ai >= 0;
+if (ALT) args.splice(ai, 1);
 const EN = course.id === 'en';
 const contentDir = join(root, EN ? 'content-en' : 'content', 'scenes');
 const audioDir = join(root, EN ? 'audio-en' : 'audio');
@@ -35,7 +41,7 @@ if (!key) {
   console.error('没有密钥。请在 .env 里填 AI_API_KEY，或者设置环境变量 TTS_API_KEY。');
   process.exit(1);
 }
-const only = args[0];
+const only = args;
 
 // 要生成的全部条目：编号 → 朗读文字
 const items = new Map();
@@ -43,8 +49,8 @@ for (const file of readdirSync(contentDir).filter(f => f.endsWith('.json')).sort
   const scene = JSON.parse(readFileSync(join(contentDir, file), 'utf8'));
   for (const group of scene.groups) {
     for (const s of group.sentences) {
-      items.set(s.id, course.ttsText(EN ? s.en : s.ja));
-      (s.alt || []).forEach((a, i) => items.set(`${s.id}-a${i + 1}`, course.ttsText(EN ? a.en : a.ja)));
+      items.set(s.id, EN ? s.en : s.ja);
+      (s.alt || []).forEach((a, i) => items.set(`${s.id}-a${i + 1}`, EN ? a.en : a.ja));
     }
   }
 }
@@ -62,10 +68,13 @@ for (const id of Object.keys(manifest)) {
   }
 }
 
-const todo = [...items].filter(([id, text]) => {
-  if (only) return id === only || id.startsWith(only + '-a');
-  return !manifest[id] || manifest[id].hash !== hash(text) || !existsSync(join(audioDir, `${id}.mp3`));
+// 版本号按平常的朗读文字算；用了备用写法的，实际交给语音合成的文字另外记在 text 里
+const spoken = (src, alt) => course.ttsText(src, { alt });
+const todo = [...items].filter(([id, src]) => {
+  if (only.length) return EN ? only.includes(id) : only.some(o => id === o || id.startsWith(o + '-a'));
+  return !manifest[id] || manifest[id].hash !== hash(spoken(src, false)) || !existsSync(join(audioDir, `${id}.mp3`));
 });
+if (only.length && !todo.length) console.error(`没找到这些编号：${only.join(' ')}`);
 console.log(`共 ${items.size} 段，要生成 ${todo.length} 段`);
 
 const work = join(tmpdir(), `nihongo-tts-${process.pid}`);
@@ -75,7 +84,8 @@ function save() {
   writeFileSync(manifestFile, JSON.stringify(sorted, null, 1) + '\n');
 }
 
-async function synth(id, text) {
+async function synth(id, src) {
+  const text = spoken(src, ALT);
   for (let attempt = 1; ; attempt++) {
     const res = await fetch(`${base}/v1/tools/tts`, {
       method: 'POST',
@@ -91,7 +101,7 @@ async function synth(id, text) {
         '-af', 'silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,apad=pad_dur=0.15',
         '-ac', '1', '-c:a', 'libmp3lame', '-b:a', '48k', join(audioDir, `${id}.mp3`)]);
       unlinkSync(wav);
-      manifest[id] = { hash: hash(text), text };
+      manifest[id] = { hash: hash(spoken(src, false)), text };
       return;
     }
     const detail = (await res.text().catch(() => '')).slice(0, 200);

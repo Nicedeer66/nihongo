@@ -33,14 +33,48 @@ export function normalizeEn(text) {
     .trim();
 }
 
-// 交给语音合成的文字。页面上照常显示，只有容易念错的写法换成念法：
-// 911 美国人一位一位地念 nine-one-one，语音合成可能念成 nine eleven。
-const SPOKEN_EN = [[/\b911\b/g, 'nine-one-one']];
-export function ttsTextEn(text) {
+// 交给语音合成的文字。页面上照常显示，只把容易念错的写法换成念法。
+// DeepSeek 的语音合成主要是为中文训练的，碰到短的、看不出语言的写法会自己猜：
+// 数字会念成中文（Terminal 2 念成“二”），所以数字一律写成英语单词；911 美国人一位一位地念。
+// alt 为 true 时把单独的 it 写成 itt：it 偶尔会被念成字母 I T，重新生成几次还不对时用这个写法再试
+// （tools/tts.mjs --alt）。itt 不是每次都比 it 好，所以只在需要时用。
+const ONES = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve',
+  'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
+const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
+const ORDINAL = { one: 'first', two: 'second', three: 'third', five: 'fifth', eight: 'eighth', nine: 'ninth', twelve: 'twelfth' };
+
+export function numberWords(n) {
+  if (n < 20) return ONES[n];
+  if (n < 100) return TENS[Math.floor(n / 10)] + (n % 10 ? '-' + ONES[n % 10] : '');
+  if (n < 1000) return ONES[Math.floor(n / 100)] + ' hundred' + (n % 100 ? ' ' + numberWords(n % 100) : '');
+  // 四位数像房间号、年份一样两位两位地念：1412 → fourteen twelve
+  if (n < 10000 && n % 100 !== 0) return numberWords(Math.floor(n / 100)) + ' ' + (n % 100 < 10 ? 'oh ' + ONES[n % 100] : numberWords(n % 100));
+  return String(n);
+}
+
+function ordinalWords(n) {
+  const w = numberWords(n);
+  const last = w.match(/([a-z]+)$/)[1];
+  const ord = ORDINAL[last] || (last.endsWith('y') ? last.slice(0, -1) + 'ieth' : last + 'th');
+  return w.slice(0, -last.length) + ord;
+}
+
+export function ttsTextEn(text, { alt = false } = {}) {
   let t = String(text);
-  for (const [re, spoken] of SPOKEN_EN) t = t.replace(re, spoken);
+  t = t.replace(/\b911\b/g, 'nine-one-one');
+  t = t.replace(/\$(\d+)\b/g, (_, n) => `${numberWords(+n)} dollar${+n === 1 ? '' : 's'}`);
+  t = t.replace(/\b(\d{1,2}):(\d{2})\b/g, (_, h, m) => `${numberWords(+h)} ${+m === 0 ? "o'clock" : +m < 10 ? 'oh ' + ONES[+m] : numberWords(+m)}`);
+  t = t.replace(/\b(\d+)(st|nd|rd|th)\b/g, (_, n) => ordinalWords(+n));
+  t = t.replace(/(\d+)%/g, (_, n) => `${numberWords(+n)} percent`);
+  t = t.replace(/\b\d+\b/g, n => numberWords(+n));
+  // “four or five”念快了像 four-oh-five，中间加个逗号停一下
+  t = t.replace(/\b(one|two|three|four|five|six|seven|eight|nine|ten) or (one|two|three|four|five|six|seven|eight|nine|ten)\b/g, '$1, or $2');
+  if (alt) t = t.replace(/\b([Ii])t\b/g, '$1tt');
   return t;
 }
+
+// 设备自带的语音朗读用：只换数字等写法，不用 itt
+export const speechTextEn = text => ttsTextEn(text);
 
 export function sameAnswerEn(answer, reference) {
   return normalizeEn(answer) === normalizeEn(reference);

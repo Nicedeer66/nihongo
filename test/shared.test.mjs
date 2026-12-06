@@ -263,7 +263,17 @@ test('英语答案比对：大小写、标点、缩写不影响，意思不同�
   assert.equal(normalizeEn("Where's the gate?"), "where's the gate");
   assert.ok(!sameAnswerEn('', ref));
   assert.equal(ttsTextEn('Do you want me to call 911?'), 'Do you want me to call nine-one-one?');
-  assert.equal(ttsTextEn('Room 9110 is fine.'), 'Room 9110 is fine.');
+  assert.equal(ttsTextEn('Room 1412 is fine.'), 'Room fourteen twelve is fine.');
+  // 数字一律写成英语单词，不然语音合成会念成中文（Terminal 2 念成“二”）
+  assert.equal(ttsTextEn('How do I get to Terminal 2 from here?'), 'How do I get to Terminal two from here?');
+  assert.equal(ttsTextEn('Take the 7 to Grand Central, then switch to the uptown 4 or 5.'),
+    'Take the seven to Grand Central, then switch to the uptown four, or five.');
+  assert.equal(ttsTextEn("From 6:30 to 10, or 7:05, or 9:00."), "From six thirty to ten, or seven oh five, or nine o'clock.");
+  assert.equal(ttsTextEn('Stop at 86th Street, 21st, 3rd. It is $20, 30% off, 100 people.'),
+    'Stop at eighty-sixth Street, twenty-first, third. It is twenty dollars, thirty percent off, one hundred people.');
+  // 备用写法：单独的 it 写成 itt，it's 也一样；Italy 这类词不受影响
+  assert.equal(ttsTextEn("I'll take it. It's in Italy.", { alt: true }), "I'll take itt. Itt's in Italy.");
+  assert.equal(ttsTextEn("I'll take it."), "I'll take it.");
 });
 
 test('课程设置：英语课用自己的错误类别和比对方法', () => {
