@@ -384,7 +384,7 @@
             { "bad": "I'm not sure. What is the range of your insurance?", "why": "直译“保险范围”，range 不这么用；问保什么直接用动词 cover。" }
           ],
           "alt": [
-            { "en": "I'm not sure. Can you tell me what it covers?", "note": "用间接问句，语气更软；what it covers 是陈述语序。" }
+            { "en": "I'm not sure. Can you tell me what's covered?", "note": "用间接问句，语气更软；what's covered 是陈述语序。" }
           ],
           "note": "条款听不懂，可以请对方说慢一点，或者要一份书面说明。"
         },

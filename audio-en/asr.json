@@ -568,8 +568,8 @@
   "heard": "It's a little snug, could I try a large?"
  },
  "s04-10": {
-  "hash": "67154e4375f55ab4|small.en+pad0.3",
-  "heard": "This one fits much better. I'll take 8."
+  "hash": "c13cfb7b39e92c96|small.en+pad0.3",
+  "heard": "This one fits much better, I'll take it."
  },
  "s04-11": {
   "hash": "e7de3b3227585498|small.en+pad0.3",
@@ -608,8 +608,8 @@
   "heard": "I can help whoever's next."
  },
  "s04-17": {
-  "hash": "892f2df745a478b7|small.en+pad0.3",
-  "heard": "Hi, I have a coupon on my phone. Can I use AT on this?"
+  "hash": "6d589163b33adedd|small.en+pad0.3",
+  "heard": "Hi, I have a coupon on my phone. Can I use it on this?"
  },
  "s04-18": {
   "hash": "23aaf94770cb9962|small.en+pad0.3",
@@ -676,7 +676,7 @@
   "heard": "Sorry, this won't scan. Could you take a look?"
  },
  "s04-29": {
-  "hash": "aaff8e0b311f6450|small.en+pad0.3",
+  "hash": "5126fa3f21be2834|small.en+pad0.3",
   "heard": "No worries, I'll just keep eating for you."
  },
  "s04-30": {
@@ -812,8 +812,8 @@
   "heard": "I am not sure. What exactly does your insurance cover?"
  },
  "s05-23-a1": {
-  "hash": "a51f9366d3724675|small.en+pad0.3",
-  "heard": "I'm not sure. Can you tell me what E-E-T-R?"
+  "hash": "1062a5daa45a4144|small.en+pad0.3",
+  "heard": "I'm not sure. Can you tell me what's covered?"
  },
  "s05-24": {
   "hash": "6a5b32a554179106|small.en+pad0.3",
@@ -968,8 +968,8 @@
   "heard": "Sorry, could you give me a hand? I think I twisted my angle"
  },
  "s06-22": {
-  "hash": "17583ad63762e45f|small.en+pad0.3",
-  "heard": "Oh no, can you put any weight on the-"
+  "hash": "ddf54a89d15224a1|small.en+pad0.3",
+  "heard": "Oh no, can you put any weight on it?"
  },
  "s06-23": {
   "hash": "2f25c8944dfed72d|small.en+pad0.3",
@@ -1228,8 +1228,8 @@
   "heard": "No, it's actually pretty close to Shanghai, about an hour by high-speed train."
  },
  "s08-09-a1": {
-  "hash": "fa3b8455c38ae3dc|small.en+pad0.3",
-  "heard": "No ITs, about an hour from Shanghai on the bullet train."
+  "hash": "9150d79f0f98b393|small.en+pad0.3",
+  "heard": "No, it's about an hour from Shanghai on the bullet train."
  },
  "s08-10": {
   "hash": "c30b44c918e49fa0|small.en+pad0.3",
@@ -1524,8 +1524,8 @@
   "heard": "Honestly, I feel like it was a little too long."
  },
  "s10-02-a1": {
-  "hash": "c8d907221860ba89|small.en+pad0.3",
-  "heard": "To be honest, Eddie felt a little long to me."
+  "hash": "63b9ef9e1fb828f9|small.en+pad0.3",
+  "heard": "To be honest, it felt a little long to me."
  },
  "s10-03": {
   "hash": "e316837b38c5980d|small.en+pad0.3",
