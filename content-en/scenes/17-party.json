@@ -10,7 +10,7 @@
         {
           "id": "s17-01",
           "type": "hear",
-          "who": "朋友",
+          "who": "凯文",
           "en": "We're doing a potluck at our place on Saturday. You should totally come!",
           "zh": "我们周六在家办个聚餐，每人带一道菜。你一定要来！",
           "words": [
@@ -41,7 +41,7 @@
         {
           "id": "s17-03",
           "type": "hear",
-          "who": "朋友",
+          "who": "凯文",
           "en": "Whatever you want! Maybe something from home? People would love that.",
           "zh": "带什么都行！要不带个你家乡的菜？大家肯定喜欢。",
           "words": [
@@ -159,7 +159,7 @@
           "grammar": ["so-such", "present-perfect"],
           "chinglish": [
             { "bad": "Your home is very warm.", "why": "warm 说的是温度；“温馨”说 cozy。" },
-            { "bad": "Your house is decorated very beautifully.", "why": "被动句像在点评装修，有点生硬；美国人常说 I love what you've done with it。" }
+            { "bad": "Your house is decorated very beautifully.", "why": "被动句像在点评装修；夸人家布置说 I love what you've done with it。" }
           ],
           "alt": [
             { "en": "Your place looks amazing! I love how you decorated it.", "note": "直接夸布置，也很常用；place 指对方的住处。" }
@@ -182,7 +182,7 @@
           ],
           "grammar": ["relative-clause"],
           "chinglish": [
-            { "bad": "It smells very fragrant.", "why": "fragrant 多形容花香、香水；饭菜香说 smells amazing 或 smells so good。" },
+            { "bad": "It smells very fragrant.", "why": "fragrant 多形容花香、香水；饭菜香说 smells amazing。" },
             { "bad": "Do you need my help?", "why": "语气偏重，像在问对方是不是搞不定；随口问说 Need any help? 就行。" }
           ]
         },
@@ -209,8 +209,8 @@
           ],
           "grammar": ["past-simple"],
           "chinglish": [
-            { "bad": "This pie is very delicious.", "why": "delicious 本身就是“特别好吃”，很少再加 very；口语常说 amazing 或 so good。" },
-            { "bad": "Did you make it from the beginning?", "why": "from the beginning 是“从一开始”；不用现成材料自己做，说 from scratch。" }
+            { "bad": "This pie is very delicious.", "why": "delicious 已经是“特别好吃”，很少再加 very；口语说 so good。" },
+            { "bad": "Did you make it from the beginning?", "why": "from the beginning 是“从一开始”；自己从零做说 from scratch。" }
           ]
         },
         {
@@ -258,7 +258,7 @@
           ],
           "grammar": ["can-i"],
           "chinglish": [
-            { "bad": "Can I participate in your conversation?", "why": "participate in 很正式，像报名参加活动；凑过去一起聊说 Mind if I join you?" }
+            { "bad": "Can I participate in your conversation?", "why": "participate in 太正式，像报名参加活动；凑过去聊说 Mind if I join?" }
           ],
           "note": "聚会上主动过去搭话很正常，说明一下你只认识主人，对方一般会热情接话。"
         },
@@ -314,7 +314,7 @@
           ],
           "grammar": ["although"],
           "chinglish": [
-            { "bad": "Although I'm afraid of high, but I want to try.", "why": "although 和 but 只用一个；“恐高”说 scared of heights 或 afraid of heights。" }
+            { "bad": "Although I'm afraid of high, but I want to try.", "why": "although 和 but 只能用一个；“恐高”说 scared of heights。" }
           ]
         }
       ]
@@ -415,7 +415,7 @@
           ],
           "grammar": ["fixed"],
           "chinglish": [
-            { "bad": "Don't be polite! Treat here as your home.", "why": "直译“别客气”，don't be polite 像叫人别讲礼貌；固定说 Make yourself at home。" }
+            { "bad": "Don't be polite! Treat here as your home.", "why": "don't be polite 像叫人别讲礼貌；该说 Make yourself at home。" }
           ]
         },
         {
@@ -425,7 +425,7 @@
           "en": "Wow, what smells so good in here?",
           "zh": "哇，屋里什么东西这么香？",
           "words": [
-            ["smells so good", "这么香"]
+            ["what smells so good", "什么东西这么香？what 直接作主语来问"]
           ],
           "grammar": []
         },
@@ -440,7 +440,7 @@
           ],
           "grammar": ["phrasal-verb", "past-simple"],
           "chinglish": [
-            { "bad": "I cooked some simple dishes. They're not delicious, please forgive me.", "why": "中式谦虚；先说不好吃，客人不知道怎么接，说 I hope it turned out okay 就好。" },
+            { "bad": "I cooked some simple dishes. They're not delicious, please forgive me.", "why": "中式谦虚；先说不好吃，客人没法接，说 I hope it turned out okay。" },
             { "bad": "I hope it's successful.", "why": "菜做得怎么样说 turn out；successful 用在一道菜上很别扭。" }
           ]
         },

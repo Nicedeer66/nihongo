@@ -50,7 +50,7 @@
           ],
           "grammar": ["relative-clause"],
           "chinglish": [
-            { "bad": "Does this account need to pay management fee every month?", "why": "账户自己不会付钱，主语不对；“账户管理费”口语说 monthly fee 或 service fee。" }
+            { "bad": "Does this account need to pay management fee every month?", "why": "账户不会自己付钱，主语不对；“账户管理费”说 monthly fee 或 service fee。" }
           ],
           "alt": [
             { "en": "Not right now. Is there a monthly fee?", "note": "直接问有没有月费，更简短。" }
@@ -81,7 +81,7 @@
           ],
           "grammar": ["can-i"],
           "chinglish": [
-            { "bad": "Can I use my rental contract to prove my address?", "why": "rental contract 美国人很少说，租房合同一般叫 lease；地址证明说 proof of address。" }
+            { "bad": "Can I use my rental contract to prove my address?", "why": "美国人很少说 rental contract，租房合同一般就叫 lease。" }
           ],
           "note": "开户要带哪些材料各家银行不一样，去之前最好打电话或上网问清楚。"
         }
@@ -115,7 +115,7 @@
           "type": "hear",
           "who": "银行客服",
           "en": "I can look into that for you. Can you verify your full name and date of birth?",
-          "zh": "我帮您查一下。请核对一下您的全名和出生日期。",
+          "zh": "我帮您查一下。麻烦您核实一下全名和出生日期。",
           "words": [
             ["look into that", "调查、查一下（问题）"],
             ["verify", "核对（身份信息）"]
@@ -185,7 +185,7 @@
           ],
           "grammar": ["relative-clause"],
           "chinglish": [
-            { "bad": "I found some consumption records that are not mine.", "why": "“消费记录”直译成 consumption records 很别扭；账户上的一笔笔消费叫 charges。" }
+            { "bad": "I found some consumption records that are not mine.", "why": "“消费记录”直译成 consumption records 很别扭；一笔笔消费叫 charges。" }
           ],
           "alt": [
             { "en": "Hi, I'm seeing some charges on my account that weren't me.", "note": "that weren't me 是口语说法，意思是“不是我刷的”。" }
@@ -196,7 +196,7 @@
           "type": "hear",
           "who": "银行客服",
           "en": "I'm sorry to hear that. Is the card still in your possession?",
-          "zh": "很遗憾听到这个情况。卡现在还在您手上吗？",
+          "zh": "真抱歉您遇到这种事。卡现在还在您手上吗？",
           "words": [
             ["I'm sorry to hear that", "听到这事很遗憾；客服表示同情的常用语"],
             ["in your possession", "在您手上；正式说法，银行和警察常用"]
@@ -215,7 +215,7 @@
           ],
           "grammar": ["present-perfect", "indirect-question"],
           "chinglish": [
-            { "bad": "The card is always on my body.", "why": "“在我身上”直译成 on my body，像卡贴在皮肤上；随身带着说 with me 或 on me。" }
+            { "bad": "The card is always on my body.", "why": "“在我身上”直译 on my body，像贴在皮肤上；随身带着说 with me 或 on me。" }
           ],
           "alt": [
             { "en": "Yeah, it's right here in my wallet. I don't know how this happened.", "note": "直接说卡就在钱包里，更具体。" }
@@ -246,7 +246,7 @@
           ],
           "grammar": ["phrasal-verb"],
           "chinglish": [
-            { "bad": "Will you compensate my loss?", "why": "compensate 后面要加 for，而且像在谈赔偿官司；拿回被盗刷的钱说 get my money back。" }
+            { "bad": "Will you compensate my loss?", "why": "compensate 像在谈赔偿官司，还漏了 for；拿回钱说 get my money back。" }
           ],
           "alt": [
             { "en": "Thanks. Will that money go back into my account?", "note": "go back into my account 是“退回账户”，同样常用。" }
@@ -386,7 +386,7 @@
           ],
           "grammar": ["present-perfect", "although"],
           "chinglish": [
-            { "bad": "I tried both, but only my home has this problem.", "why": "照“只有我家有这问题”直译，像房子本身出了毛病；说 it only happens at my place。" }
+            { "bad": "I tried both, but only my home has this problem.", "why": "照“只有我家有这问题”直译，像房子出了毛病；说 it only happens at my place。" }
           ],
           "alt": [
             { "en": "Yep, did both. It only happens when I'm at home.", "note": "省掉主语的 did both 很口语；when I'm at home 说得更具体。" }
@@ -418,7 +418,7 @@
           ],
           "grammar": ["wish", "past-perfect"],
           "chinglish": [
-            { "bad": "If I knew earlier, I would check the map.", "why": "假设过去的事要用 If I'd known, I would have checked；口语常说 I wish I'd checked。" }
+            { "bad": "If I knew earlier, I would check the map.", "why": "后悔过去的事，时态要退一步：If I'd known, I would have checked。" }
           ],
           "alt": [
             { "en": "I really should've checked the coverage map before I signed up.", "note": "should've done 是“本该……”，和 I wish I'd 一样表示后悔。" }
@@ -503,7 +503,7 @@
           ],
           "grammar": ["supposed-to"],
           "chinglish": [
-            { "bad": "There should be a preferential price for automatic payment.", "why": "“优惠”直译成 preferential，像政策用语；省钱的优惠说 discount，自动扣款叫 autopay。" }
+            { "bad": "There should be a preferential price for automatic payment.", "why": "“优惠”直译成 preferential 像政策用语；省钱的优惠说 discount。" }
           ],
           "alt": [
             { "en": "Okay. I also thought I'd get an autopay discount. Can you check?", "note": "I thought I'd get 是“我以为会有”，语气更软。" }

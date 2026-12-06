@@ -1,0 +1,470 @@
+{
+  "id": "s18",
+  "title": "运动和兴趣班",
+  "stage": 3,
+  "groups": [
+    {
+      "title": "健身房办卡",
+      "intro": "你刚搬家，去附近的健身房问办卡的事。",
+      "sentences": [
+        {
+          "id": "s18-01",
+          "type": "say",
+          "en": "Hi, I just moved to the area, and I'm thinking about getting a membership here.",
+          "zh": "你好，我刚搬到这附近，想在这儿办张会员卡。",
+          "words": [
+            ["moved to the area", "搬到这一带"],
+            ["thinking about getting a membership", "考虑办会员；think about 后面接 -ing"]
+          ],
+          "grammar": ["gerund-infinitive"],
+          "chinglish": [
+            { "bad": "I want to get a fitness card here.", "why": "“健身卡”是直译；美国健身房说 membership，卡只是会员凭证。" },
+            { "bad": "I just moved to here.", "why": "here 是副词，前面不加 to，说 moved here；“这一带”说 the area。" }
+          ]
+        },
+        {
+          "id": "s18-02",
+          "type": "hear",
+          "who": "前台",
+          "en": "Awesome! Want me to give you a quick tour first?",
+          "zh": "太好了！要不要我先带你转一圈看看？",
+          "words": [
+            ["give you a quick tour", "带你快速参观一圈"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s18-03",
+          "type": "say",
+          "en": "Sure. Do I have to sign a contract, or can I cancel anytime?",
+          "zh": "好啊。必须签合同吗，还是随时都能退？",
+          "words": [
+            ["sign a contract", "签合同"],
+            ["cancel anytime", "随时取消"]
+          ],
+          "grammar": ["modal-should"],
+          "chinglish": [
+            { "bad": "Can I return the card at any time?", "why": "“退卡”不是把卡还回去；不想续了说 cancel my membership 或 cancel。" }
+          ],
+          "note": "各家健身房的合同和取消规定差别很大，签之前一定问清楚。"
+        },
+        {
+          "id": "s18-04",
+          "type": "hear",
+          "who": "前台",
+          "en": "It's month-to-month, so you can cancel whenever. There's just a one-time sign-up fee.",
+          "zh": "是按月付的，所以随时可以取消。只是要交一笔一次性的入会费。",
+          "words": [
+            ["month-to-month", "按月续，不签长期合同"],
+            ["cancel whenever", "什么时候取消都行"],
+            ["one-time sign-up fee", "一次性的入会费"]
+          ],
+          "grammar": [],
+          "note": "这只是这一家的规定，别家可能完全不同。"
+        },
+        {
+          "id": "s18-05",
+          "type": "say",
+          "en": "Do you guys do free trials? I'd like to try it out before I commit.",
+          "zh": "你们有免费体验吗？我想先试试再决定。",
+          "words": [
+            ["do free trials", "提供免费试用；do 在这里是“提供、有”"],
+            ["try it out", "试一试、试用一下"],
+            ["commit", "下决心、正式答应；这里指交钱办卡"]
+          ],
+          "grammar": ["would-like", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "Can I experience it for free first?", "why": "“体验”不直译成 experience；先试用说 try it out 或问 free trial。" }
+          ],
+          "alt": [
+            { "en": "Can I get a day pass and try it out first?", "note": "day pass 是只能用一天的单次票，不少健身房都有。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "用器械",
+      "intro": "第一次来健身，你还不太会用器械。",
+      "sentences": [
+        {
+          "id": "s18-06",
+          "type": "say",
+          "en": "Excuse me, are you still using this machine?",
+          "zh": "不好意思，这台器械你还在用吗？",
+          "words": [
+            ["still using", "还在用；问眼下的情况用进行时"],
+            ["machine", "健身器械，比如腿举机、推胸机"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Excuse me, have you used up this machine?", "why": "use up 是把东西用光、耗尽；问别人用完没有，说 Are you done with it?" }
+          ],
+          "alt": [
+            { "en": "Hey, mind if I work in with you?", "note": "健身房用语：趁对方组间休息，轮流用同一台器械。" }
+          ]
+        },
+        {
+          "id": "s18-07",
+          "type": "hear",
+          "who": "健身的人",
+          "en": "I've got one more set, and then it's all yours.",
+          "zh": "我还有一组，做完就归你了。",
+          "words": [
+            ["one more set", "再做一组；set 是健身里的“组”"],
+            ["it's all yours", "归你了、你用吧"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s18-08",
+          "type": "say",
+          "en": "Sorry, could you show me how this machine works? I've never used one before.",
+          "zh": "不好意思，能教我一下这台器械怎么用吗？我从来没用过。",
+          "words": [
+            ["show me how this machine works", "给我演示一下这台器械怎么用"]
+          ],
+          "grammar": ["polite-request", "indirect-question", "present-perfect"],
+          "chinglish": [
+            { "bad": "Can you teach me how to use this instrument?", "why": "instrument 多指乐器或精密仪器；健身器械说 machine 或 equipment。" }
+          ]
+        },
+        {
+          "id": "s18-09",
+          "type": "hear",
+          "who": "教练",
+          "en": "Sure. Keep your back flat against the pad, and don't lock your knees at the top.",
+          "zh": "好的。背要贴紧靠垫，蹬到最上面的时候膝盖别锁死。",
+          "words": [
+            ["flat against the pad", "平贴在靠垫上"],
+            ["lock your knees", "把膝盖完全伸直、锁死"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s18-10",
+          "type": "say",
+          "en": "Got it. How many reps should I be doing?",
+          "zh": "明白了。那每组该做几下？",
+          "words": [
+            ["reps", "每组做的次数，repetitions 的简称"],
+            ["should I be doing", "我该做……；用进行时问，语气更随意"]
+          ],
+          "grammar": ["modal-should"],
+          "chinglish": [
+            { "bad": "How many times should I do for each group?", "why": "健身的“一组”叫 a set，每组“几下”说 reps；group 不这么用。" }
+          ],
+          "alt": [
+            { "en": "And how many sets and reps should I do?", "note": "sets 是做几组，reps 是每组几下，常放在一起问。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "报游泳课",
+      "intro": "你想报社区活动中心的成人游泳课。",
+      "sentences": [
+        {
+          "id": "s18-11",
+          "type": "say",
+          "en": "Hi, I'd like to sign up for adult swim lessons. Is there still room in the beginner class?",
+          "zh": "你好，我想报成人游泳课。初级班还有名额吗？",
+          "words": [
+            ["sign up for", "报名参加；后面接课程或活动"],
+            ["still room in", "还有空位、还有名额"],
+            ["beginner class", "初级班、零基础班"]
+          ],
+          "grammar": ["would-like"],
+          "chinglish": [
+            { "bad": "I want to sign up the swimming class.", "why": "sign up 后面要先加 for 再接课程：sign up for。" },
+            { "bad": "Are there still places in the primary class?", "why": "初级班是 beginner class，primary 多指小学；名额说 room 或 spots。" }
+          ]
+        },
+        {
+          "id": "s18-12",
+          "type": "hear",
+          "who": "前台",
+          "en": "Let me check. Yep, there are a couple of spots left in the Tuesday and Thursday evening class.",
+          "zh": "我查一下。有，周二周四晚上那个班还剩几个名额。",
+          "words": [
+            ["a couple of spots left", "还剩几个名额；spot 指位置、名额"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s18-13",
+          "type": "say",
+          "en": "Great. Just so you know, I can't swim at all. Is that okay?",
+          "zh": "太好了。先跟你说一声，我完全不会游泳。这样没问题吧？",
+          "words": [
+            ["Just so you know", "先跟你说一声，让对方心里有数"],
+            ["can't swim at all", "完全不会游泳；not ... at all 是“一点也不”"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "I completely can't swim.", "why": "completely 不放在 can't 前面；“完全不会”说 can't swim at all。" }
+          ]
+        },
+        {
+          "id": "s18-14",
+          "type": "hear",
+          "who": "前台",
+          "en": "That's exactly who it's for. Just bring a swimsuit, a towel, and goggles if you have them.",
+          "zh": "这个班就是给你这样的人开的。带上泳衣、毛巾，有泳镜的话也带上。",
+          "words": [
+            ["exactly who it's for", "正是为这样的人准备的"],
+            ["goggles", "泳镜"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s18-15",
+          "type": "say",
+          "en": "If I have to miss a class, is there any way to make it up?",
+          "zh": "要是我有一节课来不了，有办法补上吗？",
+          "words": [
+            ["miss a class", "缺一节课"],
+            ["make it up", "补上；make up a class 就是补课"]
+          ],
+          "grammar": ["conditional", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "If I ask for leave, can I have a supplementary class?", "why": "ask for leave 是向单位请假；补课说 make it up，supplementary 太书面。" }
+          ],
+          "note": "能不能补课、怎么补，各家规定不同，报名时问清楚。"
+        }
+      ]
+    },
+    {
+      "title": "跑步小组",
+      "intro": "周六早上，你第一次去附近的跑步俱乐部。",
+      "sentences": [
+        {
+          "id": "s18-16",
+          "type": "say",
+          "en": "Hi, is this where the Saturday run club meets? I signed up online.",
+          "zh": "你好，周六跑步俱乐部是在这儿集合吗？我在网上报了名。",
+          "words": [
+            ["run club", "跑步俱乐部、跑团"],
+            ["meets", "（团体）碰头、集合"],
+            ["signed up online", "在网上报了名"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "Is this the gathering place of the running club?", "why": "gathering place 直译“集合地点”，很生硬；说 Is this where we meet?" }
+          ]
+        },
+        {
+          "id": "s18-17",
+          "type": "hear",
+          "who": "领跑的人",
+          "en": "Welcome! We usually split into two groups. The faster group does six miles, and the rest of us do three.",
+          "zh": "欢迎！我们一般分成两组。快的那组跑六英里，其他人跑三英里。",
+          "words": [
+            ["split into two groups", "分成两组"],
+            ["does six miles", "跑六英里；do 加距离表示跑完这一段"],
+            ["the rest of us", "我们其他人"]
+          ],
+          "grammar": [],
+          "note": "一英里约一点六公里，六英里差不多十公里。"
+        },
+        {
+          "id": "s18-18",
+          "type": "say",
+          "en": "I'll stick with the three-mile group. I haven't run in a while.",
+          "zh": "我还是跟三英里那组吧。我有一阵子没跑了。",
+          "words": [
+            ["stick with", "选定、跟着（某个选项）不变"],
+            ["haven't run in a while", "有一阵子没跑了"]
+          ],
+          "grammar": ["will-offer", "present-perfect"],
+          "chinglish": [
+            { "bad": "I will follow the three-mile group.", "why": "follow 是跟在后面走；说选哪一组，用 stick with 或 go with 更自然。" },
+            { "bad": "Long time no run.", "why": "long time no see 是固定说法，不能换个动词套用。" }
+          ]
+        },
+        {
+          "id": "s18-19",
+          "type": "hear",
+          "who": "跑友",
+          "en": "How are you holding up? We can slow it down if you need to.",
+          "zh": "你还撑得住吗？需要的话我们可以放慢点。",
+          "words": [
+            ["holding up", "撑得住、坚持得住"],
+            ["slow it down", "放慢速度"]
+          ],
+          "grammar": ["conditional"]
+        },
+        {
+          "id": "s18-20",
+          "type": "say",
+          "en": "I'm okay, just really out of shape. I'll keep going, though.",
+          "zh": "我还行，就是体能太差了。不过我会坚持跑下去的。",
+          "words": [
+            ["out of shape", "身体不在状态、体能差"],
+            ["keep going", "坚持下去、接着来"]
+          ],
+          "grammar": ["although"],
+          "chinglish": [
+            { "bad": "My physical strength is too bad, but I will insist.", "why": "“体力差”说 out of shape；insist 是坚持主张，坚持下去说 keep going。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "看球聊球",
+      "intro": "周日下午，你和同事在酒吧看橄榄球赛。",
+      "sentences": [
+        {
+          "id": "s18-21",
+          "type": "say",
+          "en": "I'm still figuring out the rules. Which team are we rooting for?",
+          "zh": "我还在摸索规则呢。咱们支持哪个队？",
+          "words": [
+            ["figuring out the rules", "弄懂规则"],
+            ["rooting for", "给……加油、支持（某队）"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "Which team do we support?", "why": "support 某个队偏英式说法；美国人看比赛常说 root for 或 cheer for。" }
+          ],
+          "note": "不懂规则就直接问，美国球迷一般很乐意解释。"
+        },
+        {
+          "id": "s18-22",
+          "type": "hear",
+          "who": "同事",
+          "en": "The home team, obviously! Just cheer when everybody else does.",
+          "zh": "当然是主队啦！大家欢呼的时候你跟着欢呼就行。",
+          "words": [
+            ["home team", "主队"],
+            ["cheer", "欢呼、喝彩"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s18-23",
+          "type": "say",
+          "en": "Wait, what just happened? Why is everyone booing?",
+          "zh": "等等，刚才怎么了？大家怎么都在喝倒彩？",
+          "words": [
+            ["what just happened", "刚才怎么了"],
+            ["booing", "喝倒彩、发出嘘声"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "What's the situation?", "why": "直译“什么情况”，像在问严肃的局势；口语说 What just happened?" },
+            { "bad": "Why everyone is booing?", "why": "直接问句要把 is 提前：Why is everyone booing?" }
+          ]
+        },
+        {
+          "id": "s18-24",
+          "type": "hear",
+          "who": "同事",
+          "en": "That's a penalty. One of our guys jumped early, so we got pushed back five yards.",
+          "zh": "那是犯规。我们队有人抢跑了，所以被罚退了五码。",
+          "words": [
+            ["penalty", "犯规、罚则"],
+            ["jumped early", "抢跑、提前动了"],
+            ["got pushed back five yards", "被往后罚了五码；get 加过去分词表示被动"]
+          ],
+          "grammar": ["passive"]
+        },
+        {
+          "id": "s18-25",
+          "type": "say",
+          "en": "What a game! I can't believe they came back in the last two minutes.",
+          "zh": "这场太精彩了！真不敢相信他们在最后两分钟翻盘了。",
+          "words": [
+            ["What a game", "这比赛太精彩了"],
+            ["came back", "反超、翻盘"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "This match is so exciting! They reversed the score at last.", "why": "橄榄球、篮球比赛美国人说 game；“翻盘”说 come back，不说 reverse。" }
+          ],
+          "alt": [
+            { "en": "Unbelievable! What a comeback in the last two minutes!", "note": "comeback 是名词“翻盘”；看球时常这样感叹。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "受伤休息",
+      "intro": "你跑步时伤了膝盖，在跑团群里说一声。",
+      "sentences": [
+        {
+          "id": "s18-26",
+          "type": "say",
+          "en": "Hey, I'm going to have to sit out this week. I tweaked my knee on Saturday.",
+          "zh": "嘿，这周我得歇一次了。周六我把膝盖扭了一下。",
+          "words": [
+            ["going to have to", "只好、不得不"],
+            ["sit out", "不参加（某次活动或比赛）"],
+            ["tweaked my knee", "膝盖轻微扭伤；tweak 指轻微拉伤、扭伤"]
+          ],
+          "grammar": ["going-to", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "My knee was hurt a little on Saturday.", "why": "自己弄伤的说 I hurt my knee；用被动很别扭，像是被别人弄伤的。" },
+            { "bad": "I can't attend the activity this week.", "why": "attend the activity 像正式通知；不参加某一次说 sit out 或 skip。" }
+          ],
+          "sound": "going to have to 口语常连读成 gonna hafta"
+        },
+        {
+          "id": "s18-27",
+          "type": "hear",
+          "who": "领跑的人",
+          "en": "Oh no! What happened? Is it bad?",
+          "zh": "哎呀！怎么弄的？严重吗？",
+          "words": [
+            ["Is it bad", "严重吗？口语里比 serious 常用"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s18-28",
+          "type": "say",
+          "en": "It's probably nothing serious. I really should have warmed up first.",
+          "zh": "应该没什么大事。我真该先热热身的。",
+          "words": [
+            ["nothing serious", "没什么大事、不严重"],
+            ["should have warmed up", "本该先热身的（但没做）"]
+          ],
+          "grammar": ["should-have"],
+          "chinglish": [
+            { "bad": "I should warm up before.", "why": "后悔没做的事用 should have warmed up；should warm up 指以后。" }
+          ],
+          "sound": "should have 口语常弱读成 should've，像 shoulda"
+        },
+        {
+          "id": "s18-29",
+          "type": "say",
+          "en": "I'm supposed to stay off it for a week or two, so I'll come cheer you guys on instead.",
+          "zh": "按说这一两周都不能让它吃劲，那我改去给你们加油吧。",
+          "words": [
+            ["supposed to", "按说应该；多半是医生或别人的嘱咐"],
+            ["stay off it", "别让伤腿吃劲、少走动"],
+            ["cheer you guys on", "给你们加油"]
+          ],
+          "grammar": ["supposed-to", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "I will go to add oil for you.", "why": "“加油”直译成 add oil，大多数美国人听不懂；给人加油说 cheer someone on。" }
+          ],
+          "sound": "supposed to 的 d 基本不发音，听着像 supposta"
+        },
+        {
+          "id": "s18-30",
+          "type": "say",
+          "en": "Good news, my knee's a lot better! I'm going to ease back into it with some short runs.",
+          "zh": "好消息，我膝盖好多了！我打算先跑几次短的，慢慢恢复。",
+          "words": [
+            ["ease back into it", "慢慢重新开始，不一下子恢复强度"]
+          ],
+          "grammar": ["going-to", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "My knee is much better. I will slowly recover my running.", "why": "recover 指身体复原，不能接“跑步”；慢慢重新开始说 ease back into it。" }
+          ],
+          "note": "疼得厉害或一直不见好，还是要去看医生。"
+        }
+      ]
+    }
+  ]
+}

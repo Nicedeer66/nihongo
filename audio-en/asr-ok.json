@@ -1,0 +1,90 @@
+{
+ "s02-01": {
+  "hash": "4d5da3d68834a9c0|small.en+pad0.3",
+  "heard": "Hi, I am checking in. The reservation is underland."
+ },
+ "s02-01-a1": {
+  "hash": "dc2e2bcf31edcef8|small.en+pad0.3",
+  "heard": "Hi, I have a reservation under lien."
+ },
+ "s02-29": {
+  "hash": "d0910a2cf18e3269|small.en+pad0.3",
+  "heard": "So sorry, try tapping the screen to wake it up then putting the code"
+ },
+ "s03-02": {
+  "hash": "197db3bed7e985d1|small.en+pad0.3",
+  "heard": "Right now, it's about the 30-minute wait. Can I get a name?"
+ },
+ "s03-03": {
+  "hash": "3531d437ea243ed9|small.en+pad0.3",
+  "heard": "Sure, put us on the list, it's lean."
+ },
+ "s03-03-a1": {
+  "hash": "0f9c737dcdbb47fa|small.en+pad0.3",
+  "heard": "Sounds good. It's Len."
+ },
+ "s03-17": {
+  "hash": "bb4e081b4204d138|small.en+pad0.3",
+  "heard": "Am so sorry about the wait. Let me go check on that for you"
+ },
+ "s03-20": {
+  "hash": "800010a5ad5f9314|small.en+pad0.3",
+  "heard": "No, I am so sorry about that. Let me take these back and get that fixed for you"
+ },
+ "s03-30": {
+  "hash": "0a0ebe2f969ac77e|small.en+pad0.3",
+  "heard": "To go, please, the name's Ling."
+ },
+ "s04-04": {
+  "hash": "65a8726cb445d3b5|small.en+pad0.3",
+  "heard": "There toward the back, on the left, I can walk you over."
+ },
+ "s04-21": {
+  "hash": "13ce83762f75efc7|small.en+pad0.3",
+  "heard": "Hi, I like to return this sweater. It's too small for my dad."
+ },
+ "s04-27": {
+  "hash": "80f8f057a5c5322c|small.en+pad0.3",
+  "heard": "Isle 7, about halfway down on the left."
+ },
+ "s05-02": {
+  "hash": "3a37dff1648ab349|small.en+pad0.3",
+  "heard": "Lynn Hoppen, headed to the Hilton downtown."
+ },
+ "s05-21-a1": {
+  "hash": "80bae017e57d254d|small.en+pad0.3",
+  "heard": "Hi, I have a car reserved under lane."
+ },
+ "s06-21-a1": {
+  "hash": "a8a54b309386f31c|small.en+pad0.3",
+  "heard": "Sorry, could you give me a hand? I think I twisted my angle"
+ },
+ "s06-26": {
+  "hash": "f2abd5ddab1f46c7|small.en+pad0.3",
+  "heard": "Mmm, it's saying your card was declined."
+ },
+ "s07-19": {
+  "hash": "2984b4ad30b8d6fb|small.en+pad0.3",
+  "heard": "Aww, thanks! Hey, did you get a haircut? It looks great!"
+ },
+ "s07-20-a1": {
+  "hash": "3d19c3f9d842a08b|small.en+pad0.3",
+  "heard": "Ah, thank you. I wasn't sure about it at first."
+ },
+ "s08-02": {
+  "hash": "645436bd91a8ba07|small.en+pad0.3",
+  "heard": "Nice to meet you, Michael. I'm Shaolin, but you can just call me Lin."
+ },
+ "s08-02-a1": {
+  "hash": "982a19e0fdc2a5b9|small.en+pad0.3",
+  "heard": "Nice to meet you. I am Shaolin, but most people just call me Ling"
+ },
+ "s10-14": {
+  "hash": "68acd30a4721d98f|small.en+pad0.3",
+  "heard": "Ah, that's totally normal. Moving to a new country is a lot."
+ },
+ "s10-20-a1": {
+  "hash": "f3dd044db26bf1b0|small.en+pad0.3",
+  "heard": "Oh, thanks, but it's just a short walk. I'll be fine."
+ }
+}

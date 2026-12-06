@@ -1,0 +1,491 @@
+{
+  "id": "s20",
+  "title": "商量和说服",
+  "stage": 3,
+  "groups": [
+    {
+      "title": "商量去哪玩",
+      "intro": "下个长周末快到了，你和朋友商量去哪儿玩。",
+      "sentences": [
+        {
+          "id": "s20-01",
+          "type": "say",
+          "en": "So for the long weekend, I was thinking we could drive up to the mountains.",
+          "zh": "那个长周末，我在想咱们可以开车去山里玩。",
+          "words": [
+            ["the long weekend", "长周末；周一或周五赶上假日，连休三天"],
+            ["I was thinking we could", "我在想咱们可以……；委婉地提建议"],
+            ["drive up to", "开车去（北边或山上的地方）"]
+          ],
+          "grammar": ["softener"],
+          "chinglish": [
+            { "bad": "I suggest we go to the mountains by car.", "why": "I suggest 像在会上提方案，朋友间偏正式；by car 也生硬，直接用 drive。" }
+          ],
+          "alt": [
+            { "en": "How about a road trip to the mountains for the long weekend?", "note": "road trip 是开车出远门玩，美国人很爱这种玩法。" }
+          ],
+          "note": "美国有些节日固定在周一，比如劳动节、阵亡将士纪念日，所以常有长周末。"
+        },
+        {
+          "id": "s20-02",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Ooh, I like that. Or we could do the beach? It's supposed to be really hot.",
+          "zh": "哦，这主意不错。或者去海边？听说那几天会很热。",
+          "words": [
+            ["we could do the beach", "可以去海边玩；do 在这里是“去玩、去体验”"],
+            ["It's supposed to be", "听说会……；常用来转述天气预报"]
+          ],
+          "grammar": ["supposed-to"]
+        },
+        {
+          "id": "s20-03",
+          "type": "say",
+          "en": "The beach sounds fun, but it'll be packed. Everyone's going to have the same idea.",
+          "zh": "海边是挺好玩，可肯定挤满了人。大家都会这么想的。",
+          "words": [
+            ["sounds fun, but", "听着不错，但……；先肯定再提不同意见"],
+            ["packed", "挤满了人"],
+            ["have the same idea", "想法一样；这里指人人都会去"]
+          ],
+          "grammar": ["going-to"],
+          "chinglish": [
+            { "bad": "The beach is good, but the people will be too much.", "why": "people 不说 too much，要说 too many people；人挤人常说 packed。" }
+          ],
+          "alt": [
+            { "en": "I love the beach, but it'll be a zoo on a holiday weekend.", "note": "a zoo 口语里形容地方乱哄哄、人挤人。" }
+          ]
+        },
+        {
+          "id": "s20-04",
+          "type": "hear",
+          "who": "朋友",
+          "en": "True. And it'd be cooler up there, too. How far of a drive is it?",
+          "zh": "也对。而且山上也凉快些。开车过去要多远？",
+          "words": [
+            ["it'd be cooler", "会更凉快；it'd 是 it would"],
+            ["How far of a drive", "开车要多远；也常说 How long of a drive"]
+          ],
+          "grammar": ["comparative"]
+        },
+        {
+          "id": "s20-05",
+          "type": "say",
+          "en": "About four hours, but if we leave early on Friday, we can beat the traffic.",
+          "zh": "四个小时左右，不过要是周五早点出发，就能躲开堵车。",
+          "words": [
+            ["beat the traffic", "赶在堵车之前走；beat 是“抢在……之前”"]
+          ],
+          "grammar": ["conditional"],
+          "chinglish": [
+            { "bad": "If we go out early on Friday, we can avoid the traffic jam.", "why": "出发说 leave，go out 多指出去玩、出去吃饭；避开堵车常说 beat the traffic。" }
+          ],
+          "alt": [
+            { "en": "Like four hours. We'd just have to leave early to beat the traffic.", "note": "We'd have to 是“那咱们就得……”，口气更随意。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "住哪儿各让一步",
+      "intro": "朋友想住镇上的酒店，你想住山里的小木屋。",
+      "sentences": [
+        {
+          "id": "s20-06",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Okay, for where to stay, I found this really cute hotel in town. Look at the pool!",
+          "zh": "好，住的地方我找到一家很漂亮的酒店，就在镇上。你看这泳池！",
+          "words": [
+            ["for where to stay", "说到住哪儿"],
+            ["really cute", "很漂亮、很可爱；口语常用来夸小店、小酒店"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s20-07",
+          "type": "say",
+          "en": "That looks nice, but I was kind of hoping we could stay somewhere more outdoorsy, like a cabin.",
+          "zh": "看着挺好，不过我本来有点想住个更贴近自然的地方，比如小木屋。",
+          "words": [
+            ["I was kind of hoping", "我本来有点希望……；委婉地说出自己的想法"],
+            ["outdoorsy", "户外感强的、贴近自然的"],
+            ["like a cabin", "比如小木屋；like 在这里是“比如”"]
+          ],
+          "grammar": ["softener"],
+          "chinglish": [
+            { "bad": "It's good, but I want to stay somewhere close to the nature.", "why": "“大自然”是 nature，前面不加 the；说偏好用 I was kind of hoping 更委婉。" }
+          ],
+          "alt": [
+            { "en": "That's cool, but I'd kind of prefer a cabin in the woods.", "note": "I'd prefer 直接说偏好，加 kind of 语气软一些。" }
+          ]
+        },
+        {
+          "id": "s20-08",
+          "type": "hear",
+          "who": "朋友",
+          "en": "A cabin could be fun, but I really want a hot shower and good Wi-Fi.",
+          "zh": "小木屋是挺好玩，可我真的想洗个热水澡，还要网好。",
+          "words": [
+            ["could be fun", "可能挺好玩；先承认对方的想法，再说但是"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s20-09",
+          "type": "say",
+          "en": "Why don't we do both? One night in a cabin, and one night at your hotel.",
+          "zh": "要不两个都住？一晚住小木屋，一晚住你找的酒店。",
+          "words": [
+            ["Why don't we", "咱们何不……；是在提建议，不是问原因"],
+            ["do both", "两样都要、两样都做"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Why not we do both?", "why": "Why not 后面直接跟动词原形：Why not do both? 或说 Why don't we。" }
+          ],
+          "alt": [
+            { "en": "Could we do one night of each?", "note": "one night of each 是“两种各住一晚”，更简洁。" }
+          ]
+        },
+        {
+          "id": "s20-10",
+          "type": "say",
+          "en": "And I'll find a cabin that has decent Wi-Fi. I promise.",
+          "zh": "而且我会找一个网还不错的小木屋，我保证。",
+          "words": [
+            ["a cabin that has", "有……的小木屋；that 引出定语从句"],
+            ["decent", "还不错的、过得去的"]
+          ],
+          "grammar": ["relative-clause", "will-offer"],
+          "chinglish": [
+            { "bad": "I will find a cabin which Wi-Fi is good.", "why": "“网好的小木屋”不能这样接 which；说 a cabin that has good Wi-Fi。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "二手砍价",
+      "intro": "你在网上看中一辆二手自行车，上门找卖家看车。",
+      "sentences": [
+        {
+          "id": "s20-11",
+          "type": "say",
+          "en": "Hi, I'm here about the bike. Mind if I take it for a quick spin?",
+          "zh": "你好，我是来看自行车的。我能骑一圈试试吗？",
+          "words": [
+            ["I'm here about", "我是为……来的；上门时说明来意"],
+            ["Mind if I", "我……你介意吗？Do you mind if I 的省略"],
+            ["take it for a quick spin", "骑（开）一小圈试试"]
+          ],
+          "grammar": ["can-i"],
+          "chinglish": [
+            { "bad": "Can I ride it one circle?", "why": "直译“骑一圈”，circle 不这么用；说 take it for a spin。" }
+          ]
+        },
+        {
+          "id": "s20-12",
+          "type": "hear",
+          "who": "卖家",
+          "en": "Sure, go for it. It's in great shape. I barely rode it.",
+          "zh": "当然，骑吧。车况很好，我都没怎么骑过。",
+          "words": [
+            ["go for it", "去吧、尽管试"],
+            ["in great shape", "状况很好"],
+            ["barely rode it", "几乎没骑过"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s20-13",
+          "type": "say",
+          "en": "It rides great, but the brakes are a little worn. Would you take $120 for it?",
+          "zh": "骑着挺顺的，就是刹车有点磨损了。一百二十块卖吗？",
+          "words": [
+            ["rides great", "骑起来很顺；ride 也能说车好不好骑"],
+            ["a little worn", "有点磨损了"],
+            ["Would you take $120 for it", "一百二十块卖吗？砍价最常用的问法"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "The brakes are a little broken.", "why": "broken 是坏了、不能用；用旧了、磨损了说 worn 或 worn out。" }
+          ],
+          "alt": [
+            { "en": "It's nice, but the brakes need some work. Could you do $120?", "note": "need some work 是“得修一修”；Could you do 也是常见的还价问法。" }
+          ],
+          "note": "美国私人卖二手东西一般可以还价，直接报一个具体数字最省事。",
+          "sound": "Would you 连读，听起来像 wouldja"
+        },
+        {
+          "id": "s20-14",
+          "type": "hear",
+          "who": "卖家",
+          "en": "I can't go that low, but I could do $140. That's already a steal.",
+          "zh": "降不到那么低，一百四十块我可以卖。这已经很便宜了。",
+          "words": [
+            ["go that low", "（价钱）降到那么低"],
+            ["I could do $140", "一百四十块可以；do 表示接受某个价钱"],
+            ["a steal", "便宜得像白捡"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s20-15",
+          "type": "say",
+          "en": "Could we meet in the middle at $130? I can pay in cash right now.",
+          "zh": "要不咱们各让一步，一百三十块？我现在就能付现金。",
+          "words": [
+            ["meet in the middle", "各让一步、取中间价"],
+            ["pay in cash", "付现金"]
+          ],
+          "grammar": ["polite-request"],
+          "chinglish": [
+            { "bad": "Let's each take a step back. 130 dollars?", "why": "直译“各退一步”，take a step back 是“冷静想想”；讲价说 meet in the middle。" }
+          ],
+          "alt": [
+            { "en": "Can we split the difference? $130, and I'll pay cash.", "note": "split the difference 是差价对半分，和上句意思一样。" }
+          ],
+          "note": "提出马上付现金、自己把东西带走，卖家往往更愿意让一点。"
+        }
+      ]
+    },
+    {
+      "title": "劝朋友坐火车",
+      "intro": "周六要进纽约市区看演出，朋友想开车，你想坐火车。",
+      "sentences": [
+        {
+          "id": "s20-16",
+          "type": "hear",
+          "who": "朋友",
+          "en": "I'll just drive us into the city on Saturday. It's easier.",
+          "zh": "周六我开车带咱们进城吧，省事。",
+          "words": [
+            ["drive us into the city", "开车载我们进城；纽约一带说 the city 常指曼哈顿"]
+          ],
+          "grammar": ["will-offer"]
+        },
+        {
+          "id": "s20-17",
+          "type": "say",
+          "en": "Honestly, I think we'd be better off taking the train.",
+          "zh": "说实话，我觉得咱们还是坐火车好。",
+          "words": [
+            ["we'd be better off", "我们……会更好；后面接 -ing"],
+            ["taking the train", "坐火车"]
+          ],
+          "grammar": ["gerund-infinitive"],
+          "chinglish": [
+            { "bad": "I think taking the train is more better.", "why": "better 已经是比较级，前面不能再加 more。" }
+          ],
+          "alt": [
+            { "en": "Actually, what about taking the train instead?", "note": "用问句提议更委婉；instead 是“换个做法”。" }
+          ]
+        },
+        {
+          "id": "s20-18",
+          "type": "hear",
+          "who": "朋友",
+          "en": "The train? Why? Driving's way more convenient.",
+          "zh": "坐火车？为什么？开车方便多了。",
+          "words": [
+            ["way more", "……得多；way 口语里加强比较"]
+          ],
+          "grammar": ["comparative"]
+        },
+        {
+          "id": "s20-19",
+          "type": "say",
+          "en": "Hear me out. Parking in Manhattan is a nightmare, and we'd probably sit in traffic the whole way.",
+          "zh": "你先听我说完。在曼哈顿停车简直是噩梦，而且我们多半一路都得堵在路上。",
+          "words": [
+            ["Hear me out", "听我把话说完；说服别人前的开场白"],
+            ["a nightmare", "噩梦，指特别麻烦的事"],
+            ["sit in traffic", "堵在路上"],
+            ["the whole way", "一路上"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Listen to me first.", "why": "Listen to me 语气偏重，像要训人；想让对方先听完，说 Hear me out。" },
+            { "bad": "And the road will be very blocked.", "why": "blocked 是路被封了、过不去；堵车说 sit in traffic 或 traffic is bad。" }
+          ]
+        },
+        {
+          "id": "s20-20",
+          "type": "say",
+          "en": "Just try it this once. If you hate it, we'll drive next time.",
+          "zh": "就试这一次嘛。要是你不喜欢，下次再开车。",
+          "words": [
+            ["Just try it this once", "就试这一次；劝人尝试时常说"]
+          ],
+          "grammar": ["conditional"],
+          "chinglish": [
+            { "bad": "You just try one time. If you don't like, next time we drive.", "why": "like 后面要有宾语：If you don't like it；“这一次”说 this once。" }
+          ],
+          "alt": [
+            { "en": "Give it a shot this once. If it's terrible, we'll drive next time.", "note": "give it a shot 是“试一试”，很口语。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "室友分家务",
+      "intro": "厨房总是一团乱，你找室友商量怎么分工。",
+      "sentences": [
+        {
+          "id": "s20-21",
+          "type": "say",
+          "en": "Hey, do you have a sec? I wanted to talk about the kitchen.",
+          "zh": "嘿，你有空吗？我想聊聊厨房的事。",
+          "words": [
+            ["do you have a sec", "有空吗？sec 是 second，意思是占用你一会儿"],
+            ["I wanted to talk about", "我想聊聊……；用过去时显得委婉"]
+          ],
+          "grammar": ["softener"],
+          "chinglish": [
+            { "bad": "Do you have time? I have something to discuss with you.", "why": "something to discuss 像要谈严肃的大事，对方会紧张；直接说想聊什么。" }
+          ],
+          "alt": [
+            { "en": "Hey, got a minute? Can we talk about the kitchen real quick?", "note": "got a minute 是“有一分钟吗”；real quick 表示不会占用太久。" }
+          ]
+        },
+        {
+          "id": "s20-22",
+          "type": "hear",
+          "who": "室友",
+          "en": "Uh-oh. Is this about the dishes? I know, I know.",
+          "zh": "呃，是说碗的事吧？我知道，我知道。",
+          "words": [
+            ["Uh-oh", "糟了、坏了；意识到要挨说时"],
+            ["I know, I know", "我知道（你要说什么）了"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s20-23",
+          "type": "say",
+          "en": "Kind of. How about we take turns doing the dishes? Like, every other day?",
+          "zh": "算是吧。要不咱们轮流洗碗？比如一人一天？",
+          "words": [
+            ["How about we", "要不咱们……；后面直接跟句子"],
+            ["take turns doing", "轮流做……"],
+            ["every other day", "每隔一天"]
+          ],
+          "grammar": ["gerund-infinitive"],
+          "chinglish": [
+            { "bad": "How about we wash the dishes in turn?", "why": "in turn 多表示“依次、反过来”；“轮流”说 take turns doing。" },
+            { "bad": "One person one day, OK?", "why": "照“一人一天”逐字直译；说 take turns 或 every other day。" }
+          ]
+        },
+        {
+          "id": "s20-24",
+          "type": "hear",
+          "who": "室友",
+          "en": "I can live with that. But I work late on Tuesdays and Thursdays, so those are tough for me.",
+          "zh": "我能接受。不过我每周二和周四下班晚，那两天有点难。",
+          "words": [
+            ["I can live with that", "我能接受；不算最理想，但可以"],
+            ["work late", "下班晚、加班"],
+            ["tough for me", "对我来说有困难"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s20-25",
+          "type": "say",
+          "en": "Okay, then I'll cover Tuesdays and Thursdays if you take care of the trash. Deal?",
+          "zh": "好，那周二和周四我来洗，你负责倒垃圾。成交？",
+          "words": [
+            ["I'll cover", "我来负责、我顶上；cover 指替别人承担"],
+            ["take care of the trash", "负责倒垃圾"],
+            ["Deal?", "就这么定了？"]
+          ],
+          "grammar": ["will-offer", "conditional"],
+          "chinglish": [
+            { "bad": "Then I do Tuesday and Thursday, you are responsible for the garbage.", "why": "每周固定的星期几用复数 Tuesdays；be responsible for 像分派任务，太正式。" }
+          ],
+          "alt": [
+            { "en": "Okay, I'll do Tuesdays and Thursdays, and you handle the trash. Sound good?", "note": "Sound good? 是商量完征求同意的常用说法。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "委婉地坚持",
+      "intro": "聚会散了，喝了酒的朋友说要开车送你回家。",
+      "sentences": [
+        {
+          "id": "s20-26",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Come on, I'll drive you home. I only had a couple of beers.",
+          "zh": "走吧，我开车送你回家。我就喝了两瓶啤酒。",
+          "words": [
+            ["drive you home", "开车送你回家"],
+            ["a couple of beers", "两瓶啤酒；a couple of 是“两个、几个”"]
+          ],
+          "grammar": ["will-offer"]
+        },
+        {
+          "id": "s20-27",
+          "type": "say",
+          "en": "That's really nice of you, but I'd rather just get an Uber.",
+          "zh": "你真好，不过我还是叫个 Uber 吧。",
+          "words": [
+            ["That's really nice of you", "你真好；先领对方的好意"],
+            ["I'd rather just", "我还是……吧；would rather 后面直接跟动词原形"]
+          ],
+          "grammar": ["would-rather"],
+          "chinglish": [
+            { "bad": "Thanks, but I'd rather to take an Uber.", "why": "would rather 后面直接跟动词原形，不加 to。" },
+            { "bad": "You drank, so I won't take your car.", "why": "take your car 像要把车开走，“坐你的车”是 ride with you；点破喝酒也像指责。" }
+          ]
+        },
+        {
+          "id": "s20-28",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Seriously, I'm totally fine. It's only ten minutes away.",
+          "zh": "真的，我一点事都没有。就十分钟的路。",
+          "words": [
+            ["I'm totally fine", "我完全没事"],
+            ["only ten minutes away", "只有十分钟的路程"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s20-29",
+          "type": "say",
+          "en": "I'm sure you feel fine, but I'd feel a lot better if you left the car here tonight.",
+          "zh": "我相信你觉得自己没事，可你今晚要是把车留在这儿，我会安心得多。",
+          "words": [
+            ["I'm sure you feel fine, but", "我相信你觉得没事，但……；先认可对方再坚持"],
+            ["I'd feel a lot better if", "要是……我会安心得多；委婉地坚持"],
+            ["left the car here", "把车留在这儿"]
+          ],
+          "grammar": ["conditional", "softener"],
+          "chinglish": [
+            { "bad": "For safety, you'd better not drive.", "why": "For safety 是直译“为了安全”，像告示牌；you'd better 带命令口气，对朋友显得冲。" }
+          ],
+          "alt": [
+            { "en": "I know, but humor me and leave the car here tonight.", "note": "humor me 是“就依我这一回”，半开玩笑地坚持。" }
+          ],
+          "note": "劝人别酒后开车，说“我会更安心”比讲道理更容易让人接受。"
+        },
+        {
+          "id": "s20-30",
+          "type": "say",
+          "en": "You can pick it up tomorrow. I'll even come with you.",
+          "zh": "车明天再来取嘛。我还可以陪你一起来。",
+          "words": [
+            ["pick it up", "把（车）取回来"],
+            ["I'll even", "我甚至还可以……；表示愿意多做一步"]
+          ],
+          "grammar": ["phrasal-verb", "will-offer"],
+          "chinglish": [
+            { "bad": "I can accompany you tomorrow.", "why": "accompany 偏正式，像陪同领导视察；口语说 I'll come with you。" }
+          ]
+        }
+      ]
+    }
+  ]
+}

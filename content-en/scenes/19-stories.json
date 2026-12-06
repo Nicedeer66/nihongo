@@ -1,0 +1,480 @@
+{
+  "id": "s19",
+  "title": "讲经历和故事",
+  "stage": 3,
+  "groups": [
+    {
+      "title": "讲一次旅行",
+      "intro": "你刚从黄石公园玩回来，同事问起这趟旅行。",
+      "sentences": [
+        {
+          "id": "s19-01",
+          "type": "hear",
+          "who": "同事",
+          "en": "Welcome back! So how was Yellowstone? I want to hear everything.",
+          "zh": "欢迎回来！黄石公园怎么样？快跟我好好讲讲。",
+          "words": [
+            ["I want to hear everything", "全都讲给我听；表示很想听，催对方讲"]
+          ],
+          "grammar": ["past-simple"],
+          "note": "这时先用一句话总体评价，再挑一两件最有意思的事细讲。"
+        },
+        {
+          "id": "s19-02",
+          "type": "say",
+          "en": "It was incredible. Honestly, the pictures don't do it justice.",
+          "zh": "太壮观了。说真的，照片根本拍不出那种感觉。",
+          "words": [
+            ["don't do it justice", "没能展现出它的好；do sth. justice 是“如实展现”"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "It was very shocking.", "why": "shocking 是“骇人”，多指坏事；被美景震撼说 incredible 或 amazing。" },
+            { "bad": "The photos can't show its beauty.", "why": "直译“拍不出它的美”，像写作文；口语说 don't do it justice。" }
+          ],
+          "alt": [
+            { "en": "It was amazing. You really have to see it in person.", "note": "说“一定要亲眼去看看”；in person 是“亲自、当面”。" }
+          ]
+        },
+        {
+          "id": "s19-03",
+          "type": "hear",
+          "who": "同事",
+          "en": "Did you see any bears or anything?",
+          "zh": "看到熊什么的了吗？",
+          "words": [
+            ["or anything", "……什么的；放在问句末尾，语气随意"]
+          ],
+          "grammar": ["past-simple"]
+        },
+        {
+          "id": "s19-04",
+          "type": "say",
+          "en": "No bears, but we got stuck behind a herd of bison for like half an hour.",
+          "zh": "熊没看到，不过我们被一群野牛堵在路上，堵了差不多半个小时。",
+          "words": [
+            ["got stuck behind", "被堵在……后面，动不了"],
+            ["a herd of bison", "一群野牛；herd 指兽群，bison 单复数同形"],
+            ["for like half an hour", "差不多半个小时；like 口语里表示“大约”"]
+          ],
+          "grammar": ["passive", "past-simple"],
+          "chinglish": [
+            { "bad": "No bears, but a group of bison blocked our car for half an hour.", "why": "一群牛是 a herd of，group 多指人；车被挡住常说 got stuck behind。" }
+          ],
+          "note": "bison 美国人口语里也常叫 buffalo。黄石的野牛常走上公路，车只能停下来等。"
+        },
+        {
+          "id": "s19-05",
+          "type": "say",
+          "en": "By the time we got to Old Faithful, it had just gone off, so we had to wait another hour.",
+          "zh": "我们赶到老忠实泉的时候，它刚喷完，只好又等了一个小时。",
+          "words": [
+            ["By the time we got to", "等我们到了……的时候（某事已经发生了）"],
+            ["had just gone off", "刚刚喷发过；go off 也说闹钟响、警报响"]
+          ],
+          "grammar": ["past-perfect"],
+          "chinglish": [
+            { "bad": "When we arrived, it just erupted.", "why": "when 加过去时容易听成“一到就喷了”；“刚喷完”要用 had just erupted。" }
+          ],
+          "note": "老忠实泉是黄石最有名的间歇泉，喷发时间比较有规律，所以得了这个名字。"
+        }
+      ]
+    },
+    {
+      "title": "路上爆胎",
+      "intro": "你接着讲这趟旅行回程时出的意外。",
+      "sentences": [
+        {
+          "id": "s19-06",
+          "type": "say",
+          "en": "So on the way back, we got a flat tire in the middle of nowhere.",
+          "zh": "结果回来的路上，我们在荒郊野外扎胎了。",
+          "words": [
+            ["on the way back", "回来的路上"],
+            ["got a flat tire", "轮胎瘪了；扎胎、漏气都这么说，口语常省成 got a flat"],
+            ["in the middle of nowhere", "荒郊野外、前不着村后不着店"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "On the way back, our car's tire exploded.", "why": "exploded 是真的炸开，听着很吓人；扎胎、漏气说 got a flat tire。" }
+          ],
+          "note": "讲故事时常用 So 开头，意思是“接着说”“结果呢”。"
+        },
+        {
+          "id": "s19-07",
+          "type": "hear",
+          "who": "同事",
+          "en": "Oh no. Please tell me you had a spare.",
+          "zh": "不会吧。你们车上有备胎吧？",
+          "words": [
+            ["Please tell me", "千万告诉我……；担心对方说出坏消息时用"],
+            ["a spare", "备胎，spare tire 的简称"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s19-08",
+          "type": "say",
+          "en": "We did, but none of us had ever changed a tire before.",
+          "zh": "有是有，可我们谁都没换过轮胎。",
+          "words": [
+            ["We did", "有的；用 did 代替前面的 had，接住对方的话"],
+            ["none of us", "我们谁都没有……；全体否定"]
+          ],
+          "grammar": ["past-perfect"],
+          "chinglish": [
+            { "bad": "Yes, but all of us didn't know how to change it.", "why": "all of us didn't 容易听成“不是人人都会”；全都不会要说 none of us。" }
+          ],
+          "alt": [
+            { "en": "Yeah, but none of us knew how to change a tire.", "note": "用一般过去时说“不会换”，同样自然。" }
+          ]
+        },
+        {
+          "id": "s19-09",
+          "type": "say",
+          "en": "Luckily, this older couple pulled over and helped us put on the spare.",
+          "zh": "幸好有一对老夫妻把车停到路边，帮我们换上了备胎。",
+          "words": [
+            ["this older couple", "一对上了年纪的夫妻；说人老用 older 更客气"],
+            ["pulled over", "把车停到路边"],
+            ["put on the spare", "换上备胎"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "Luckily, an old couple stopped their car and helped us change a new tire.", "why": "change a new tire 不通，“换上备胎”说 put on the spare。" }
+          ],
+          "note": "讲故事时美国人常用 this 引出新出场的人：this guy、this lady，相当于 a。"
+        },
+        {
+          "id": "s19-10",
+          "type": "hear",
+          "who": "同事",
+          "en": "Wow, good thing they stopped. That could've been a lot worse.",
+          "zh": "哇，幸亏他们停下来了。不然可能就惨了。",
+          "words": [
+            ["good thing", "幸亏，It's a good thing 的省略"],
+            ["could've been a lot worse", "本来可能糟得多；could have 说没发生的可能"]
+          ],
+          "grammar": ["should-have"]
+        }
+      ]
+    },
+    {
+      "title": "倒霉的早上",
+      "intro": "你浑身湿透地走进办公室，同事问你怎么了。",
+      "sentences": [
+        {
+          "id": "s19-11",
+          "type": "hear",
+          "who": "同事",
+          "en": "Whoa, you're soaked! What happened to you?",
+          "zh": "哇，你浑身都湿透了！这是怎么了？",
+          "words": [
+            ["soaked", "湿透了"],
+            ["What happened to you", "你这是怎么了？问对方碰上了什么事"]
+          ],
+          "grammar": ["past-simple"]
+        },
+        {
+          "id": "s19-12",
+          "type": "say",
+          "en": "Don't even ask. It's been one of those mornings.",
+          "zh": "别提了。今天早上真是诸事不顺。",
+          "words": [
+            ["Don't even ask", "别提了；事情糟到不想细说"],
+            ["one of those mornings", "那种倒霉的早上；也常说 one of those days"]
+          ],
+          "grammar": ["present-perfect"],
+          "chinglish": [
+            { "bad": "Don't mention it.", "why": "这是回答道谢的“不客气”；抱怨时的“别提了”说 Don't even ask。" },
+            { "bad": "Today morning was so unlucky.", "why": "“今天早上”是 this morning，不说 today morning。" }
+          ],
+          "alt": [
+            { "en": "Ugh, don't ask. This morning was a total disaster.", "note": "直接说今早一团糟；disaster 口语里常这样夸张地用。" }
+          ]
+        },
+        {
+          "id": "s19-13",
+          "type": "say",
+          "en": "I was running for the bus when a car drove through a puddle and splashed me.",
+          "zh": "我正跑着去赶公交，一辆车开过水坑，溅了我一身水。",
+          "words": [
+            ["running for the bus", "跑着去赶公交"],
+            ["drove through a puddle", "从水坑里开过去"],
+            ["splashed me", "溅了我一身"]
+          ],
+          "grammar": ["past-continuous"],
+          "chinglish": [
+            { "bad": "When I ran to the bus, a car splashed water on my whole body.", "why": "on my whole body 是直译，说 splashed me 就行；跑着用 was running。" }
+          ]
+        },
+        {
+          "id": "s19-14",
+          "type": "say",
+          "en": "And of course, the bus pulled away right as I got there. I missed it by like ten seconds.",
+          "zh": "偏偏我刚跑到，公交就开走了。就差了十来秒。",
+          "words": [
+            ["And of course", "偏偏就……；讲倒霉事时带点自嘲"],
+            ["pulled away", "（车）开走了"],
+            ["right as I got there", "就在我刚到的时候"],
+            ["missed it by like ten seconds", "差十秒左右没赶上；差多少用 by"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "I only missed the bus by one step.", "why": "直译“差一步”；英语说差多少多用时间：missed it by ten seconds。" }
+          ]
+        },
+        {
+          "id": "s19-15",
+          "type": "hear",
+          "who": "同事",
+          "en": "Ugh, I hate it when that happens. Well, it can only get better from here, right?",
+          "zh": "唉，最烦这种事了。好在接下来只会越来越顺，对吧？",
+          "words": [
+            ["I hate it when that happens", "最烦这种事了；表示感同身受"],
+            ["can only get better from here", "接下来只会变好"]
+          ],
+          "grammar": ["tag-question"]
+        }
+      ]
+    },
+    {
+      "title": "闹过的笑话",
+      "intro": "朋友问你刚来美国时有没有闹过笑话。",
+      "sentences": [
+        {
+          "id": "s19-16",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Have you had any funny culture shock moments since you moved here?",
+          "zh": "你搬来以后，有没有碰到过什么好笑的文化差异？",
+          "words": [
+            ["culture shock", "初到异国时对文化差异的不适应"],
+            ["since you moved here", "从你搬来以后"]
+          ],
+          "grammar": ["present-perfect"]
+        },
+        {
+          "id": "s19-17",
+          "type": "say",
+          "en": "Oh, definitely. The first time a cashier asked how I was doing, I told her my whole life story.",
+          "zh": "当然有。第一次有收银员问我最近怎么样，我把自己的经历从头到尾讲了一遍。",
+          "words": [
+            ["The first time", "第一次……的时候；后面直接跟句子"],
+            ["asked how I was doing", "问我过得怎么样；转述问题用陈述语序"],
+            ["my whole life story", "我的全部人生经历，夸张的说法"]
+          ],
+          "grammar": ["reported-speech", "indirect-question"],
+          "chinglish": [
+            { "bad": "The first time when a cashier asked me how am I, I told her everything.", "why": "转述问题用陈述语序、时态往前退：how I was；the first time 后不用加 when。" }
+          ],
+          "note": "收银员问 How are you doing? 只是打招呼，回 Good, thanks. You? 就行。"
+        },
+        {
+          "id": "s19-18",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Oh no, that's adorable! How did she react?",
+          "zh": "天哪，太可爱了吧！她什么反应？",
+          "words": [
+            ["adorable", "可爱极了；也形容人做的事很可爱"],
+            ["How did she react", "她是什么反应？"]
+          ],
+          "grammar": ["past-simple"]
+        },
+        {
+          "id": "s19-19",
+          "type": "say",
+          "en": "She just smiled and told me to have a nice day. I was so embarrassed.",
+          "zh": "她就笑了笑，跟我说了句“祝你今天愉快”。我当时尴尬死了。",
+          "words": [
+            ["told me to have a nice day", "跟我说祝我今天愉快；转述祈使句用 tell sb. to"],
+            ["so embarrassed", "尴尬得要命"]
+          ],
+          "grammar": ["reported-speech"],
+          "chinglish": [
+            { "bad": "She just smiled and said me to have a nice day.", "why": "say 后面不能直接接人；转述别人让你做什么，用 told me to。" }
+          ],
+          "alt": [
+            { "en": "She just smiled and said to have a good day. It was so awkward.", "note": "said to do 也能转述，但 said 后面不接人；awkward 说场面尴尬。" }
+          ]
+        },
+        {
+          "id": "s19-20",
+          "type": "say",
+          "en": "Later, a coworker explained that it's basically just a way of saying hi.",
+          "zh": "后来一个同事跟我解释，这其实就是一种打招呼的方式。",
+          "words": [
+            ["explained that", "解释说……；explain 后面不直接接人"],
+            ["a way of saying hi", "打招呼的一种说法"]
+          ],
+          "grammar": ["reported-speech"],
+          "chinglish": [
+            { "bad": "Later my colleague explained me it's just a greeting.", "why": "explain 后面不直接接人，要说 explained to me 或 explained that。" }
+          ],
+          "note": "转述的是一直成立的事，时态可以不往前退，所以这里用 it's。"
+        }
+      ]
+    },
+    {
+      "title": "听同事讲故事",
+      "intro": "同事跟你讲她昨天被困在电梯里的事。",
+      "sentences": [
+        {
+          "id": "s19-21",
+          "type": "hear",
+          "who": "同事",
+          "en": "You'll never guess what happened to me yesterday. I got stuck in the elevator for almost an hour.",
+          "zh": "你绝对猜不到我昨天碰上什么事了。我在电梯里被困了将近一个小时。",
+          "words": [
+            ["You'll never guess", "你绝对猜不到；讲故事的开场白"],
+            ["got stuck in the elevator", "被困在电梯里"]
+          ],
+          "grammar": ["passive"]
+        },
+        {
+          "id": "s19-22",
+          "type": "say",
+          "en": "Oh my gosh, that must have been terrifying! Were you by yourself?",
+          "zh": "天哪，那肯定吓坏了吧！就你一个人吗？",
+          "words": [
+            ["must have been terrifying", "一定很吓人；must have been 推测过去的情况"],
+            ["by yourself", "一个人、独自"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Oh my God, that must be very scary!", "why": "事情已经过去了，推测当时的感受要用 must have been。" }
+          ],
+          "alt": [
+            { "en": "That sounds terrifying! Was anyone else in there with you?", "note": "That sounds... 是听人讲事时最常用的反应；后半句问有没有别人一起。" }
+          ],
+          "note": "Oh my gosh 是 Oh my God 的委婉说法，很多美国人更习惯这么说。"
+        },
+        {
+          "id": "s19-23",
+          "type": "hear",
+          "who": "同事",
+          "en": "No, thank God. There were two other people, and one guy kept cracking jokes the whole time.",
+          "zh": "不是，谢天谢地。还有两个人，其中一个男的一直在讲笑话。",
+          "words": [
+            ["thank God", "谢天谢地"],
+            ["kept cracking jokes", "不停地讲笑话；crack a joke 是开玩笑"],
+            ["the whole time", "整个过程中、一直"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s19-24",
+          "type": "say",
+          "en": "I would've totally freaked out if that had happened to me.",
+          "zh": "这事要是发生在我身上，我肯定早就慌了。",
+          "words": [
+            ["would've totally freaked out", "肯定会慌得不行；freak out 是惊慌失措"],
+            ["if that had happened to me", "要是这事发生在我身上（实际没有）"]
+          ],
+          "grammar": ["conditional", "past-perfect"],
+          "chinglish": [
+            { "bad": "If it's me, I will be very panic.", "why": "panic 不是形容词，不能说 very panic；假设过去的事用 would've。" }
+          ],
+          "alt": [
+            { "en": "I would've been so scared in your shoes.", "note": "in your shoes 是“处在你的位置”，设身处地时常说。" }
+          ],
+          "sound": "would've 念得很轻，听着像 woulda"
+        },
+        {
+          "id": "s19-25",
+          "type": "say",
+          "en": "So how did you guys finally get out?",
+          "zh": "那你们最后是怎么出来的？",
+          "words": [
+            ["you guys", "你们；美国口语常用，男女都能用"],
+            ["finally get out", "最后终于出来"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "So how did you escape at last?", "why": "escape 像逃命、越狱，太夸张；“最后”口语说 finally 或 in the end。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "第一个冬天",
+      "intro": "你在纽约过第一个冬天，朋友问你还习不习惯。",
+      "sentences": [
+        {
+          "id": "s19-26",
+          "type": "hear",
+          "who": "朋友",
+          "en": "This is your first winter in New York, right? How are you holding up?",
+          "zh": "这是你在纽约过的第一个冬天吧？还扛得住吗？",
+          "words": [
+            ["How are you holding up", "你还撑得住吗？关心对方处境时用"]
+          ],
+          "grammar": ["tag-question"]
+        },
+        {
+          "id": "s19-27",
+          "type": "say",
+          "en": "Barely! We don't get much snow where I'm from. I'd never seen a real snowstorm until last month.",
+          "zh": "勉强吧！我老家那边不怎么下雪。上个月之前，我从来没见过真正的大雪。",
+          "words": [
+            ["Barely", "勉强（撑得住），带点玩笑"],
+            ["We don't get much snow where I'm from", "我老家不怎么下雪；说某地天气常用 get"],
+            ["I'd never seen a real snowstorm until last month", "直到上个月才第一次见到大雪；never…until 是“直到……才”"]
+          ],
+          "grammar": ["past-perfect"],
+          "chinglish": [
+            { "bad": "My hometown seldom snows.", "why": "家乡不能当 snow 的主语；说 My hometown doesn't get much snow。" },
+            { "bad": "Before last month, I have never seen a real snowstorm.", "why": "有了过去的时间点，就不能用现在完成时；要用 I'd never seen。" }
+          ]
+        },
+        {
+          "id": "s19-28",
+          "type": "hear",
+          "who": "朋友",
+          "en": "Oh wow. What did you do when the first big one hit?",
+          "zh": "哇。那第一场大雪来的时候，你干什么了？",
+          "words": [
+            ["the first big one", "第一场大的；这里指大雪"],
+            ["hit", "（风暴）来袭"]
+          ],
+          "grammar": ["past-simple"]
+        },
+        {
+          "id": "s19-29",
+          "type": "say",
+          "en": "I ran outside in my pajamas and tried to catch snowflakes like a little kid.",
+          "zh": "我穿着睡衣就跑出去了，像个小孩一样去接雪花。",
+          "words": [
+            ["in my pajamas", "穿着睡衣；穿着什么可以用 in"],
+            ["catch snowflakes", "接雪花"],
+            ["like a little kid", "像个小孩子一样"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "I wore my sleeping clothes and ran outside.", "why": "睡衣叫 pajamas，sleeping clothes 是直译；“穿着”可以用 in。" }
+          ],
+          "note": "pajamas 是美式拼法，英国写 pyjamas。"
+        },
+        {
+          "id": "s19-30",
+          "type": "say",
+          "en": "My roommate got the whole thing on video. I really wish she hadn't.",
+          "zh": "我室友把整个过程都录下来了。真希望她当时没录。",
+          "words": [
+            ["got the whole thing on video", "把整件事录了下来；get sth. on video 是“录下来”"],
+            ["I really wish she hadn't", "真希望她没那么做；后面省掉了 done that"]
+          ],
+          "grammar": ["wish"],
+          "chinglish": [
+            { "bad": "My roommate recorded the whole process.", "why": "whole process 是直译“整个过程”，像说实验步骤；口语说 the whole thing。" },
+            { "bad": "I really hope she didn't record it.", "why": "hope 说还不知道结果的事；已经发生、改不了的事用 I wish she hadn't。" }
+          ],
+          "alt": [
+            { "en": "My roommate filmed the whole thing. I'll never live it down.", "note": "never live it down 是“这件糗事永远翻不了篇”，换个角度说尴尬。" }
+          ]
+        }
+      ]
+    }
+  ]
+}

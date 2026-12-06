@@ -1,0 +1,489 @@
+{
+  "id": "s14",
+  "title": "看医生、取处方药",
+  "stage": 3,
+  "groups": [
+    {
+      "title": "打电话约医生",
+      "intro": "你想找个家庭医生，打电话到诊所预约。",
+      "sentences": [
+        {
+          "id": "s14-01",
+          "type": "say",
+          "en": "Hi, I'm looking for a primary care doctor. Are you accepting new patients?",
+          "zh": "你好，我在找一位家庭医生。你们现在还接收新病人吗？",
+          "words": [
+            ["primary care doctor", "家庭医生、全科医生，看常见病、做体检"],
+            ["accepting new patients", "接收新病人；诊所满了就不收"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Do you still receive new patients?", "why": "receive 是“收到”东西；“收新病人”说 accept 或 take new patients。" }
+          ],
+          "alt": [
+            { "en": "Hi, I'm looking for a family doctor. Are you taking new patients?", "note": "family doctor 意思差不多；taking 比 accepting 更口语。" }
+          ],
+          "note": "约之前最好先确认诊所收不收你的保险。"
+        },
+        {
+          "id": "s14-02",
+          "type": "hear",
+          "who": "前台",
+          "en": "We are! Is this for a routine physical, or is something bothering you?",
+          "zh": "接收的！您是来做常规体检，还是哪里不舒服？",
+          "words": [
+            ["routine physical", "常规体检；physical 作名词就是体检"],
+            ["something bothering you", "有什么让你不舒服；bother 是“困扰”"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s14-03",
+          "type": "say",
+          "en": "It's nothing urgent, but my stomach's been bothering me, and I'd like to get it checked out.",
+          "zh": "不是什么急事，不过我肚子一直不太舒服，想找医生看看。",
+          "words": [
+            ["nothing urgent", "不着急的事"],
+            ["my stomach's been bothering me", "我肚子一直不舒服；bother 也指身体部位让人难受"],
+            ["get it checked out", "找医生检查一下；get 加过去分词，表示请别人做"]
+          ],
+          "grammar": ["present-perfect-continuous", "causative"],
+          "chinglish": [
+            { "bad": "I want to check my stomach.", "why": "check 听着像你自己去查；请医生检查用 get it checked out，表示让别人做。" }
+          ],
+          "alt": [
+            { "en": "Nothing urgent. I've just had some stomach trouble, and I want to have it looked at.", "note": "have it looked at 也是“请医生看看”，同样常用。" }
+          ]
+        },
+        {
+          "id": "s14-04",
+          "type": "hear",
+          "who": "前台",
+          "en": "Okay. The earliest I have with Dr. Patel is next Thursday at 10:15. Would that work?",
+          "zh": "好的。帕特尔医生最早能约到下周四十点十五。您看行吗？",
+          "words": [
+            ["The earliest I have", "我这儿最早能约到的（时间）"],
+            ["Would that work", "这个时间行吗？约时间的常用问法"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s14-05",
+          "type": "say",
+          "en": "Is there anything sooner? I don't mind seeing a different doctor.",
+          "zh": "有没有更早一点的？换个医生也没关系。",
+          "words": [
+            ["anything sooner", "更早的（时间）；sooner 是“更快、更早”"],
+            ["I don't mind seeing", "我不介意看……；mind 后面接 -ing"]
+          ],
+          "grammar": ["comparative", "gerund-infinitive"],
+          "chinglish": [
+            { "bad": "Can you arrange me an earlier time?", "why": "arrange 不能直接接人再接时间；问有没有更早的号说 anything sooner。" }
+          ],
+          "alt": [
+            { "en": "Do you have anything earlier? I'm fine seeing another doctor.", "note": "earlier 和 sooner 都行；I'm fine seeing 是“我可以看……”。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "描述症状",
+      "intro": "到了约好的那天，医生问你哪里不舒服。",
+      "sentences": [
+        {
+          "id": "s14-06",
+          "type": "say",
+          "en": "I've had stomach pain on and off for about two weeks. I probably should've come in sooner.",
+          "zh": "我肚子断断续续地疼，已经两个星期左右了。我可能早该来看的。",
+          "words": [
+            ["on and off", "断断续续、时有时无"],
+            ["for about two weeks", "大约两个星期了；持续多久用 for"],
+            ["should've come in sooner", "本该早点来；come in 指到诊所、办公室来"]
+          ],
+          "grammar": ["present-perfect", "should-have"],
+          "chinglish": [
+            { "bad": "My stomach has been hurting, sometimes good, sometimes bad.", "why": "“时好时坏”逐字直译，很别扭；断断续续地疼说 on and off。" },
+            { "bad": "I should come earlier.", "why": "本该做却没做的事用 should have come；should come 是“现在该来”。" }
+          ],
+          "sound": "should've 弱读成 SHOULD-uv，听着像 should of"
+        },
+        {
+          "id": "s14-07",
+          "type": "hear",
+          "who": "医生",
+          "en": "Can you show me where it hurts? Is it a sharp pain, or more of a dull ache?",
+          "zh": "能指给我看哪里疼吗？是刺痛，还是那种隐隐的钝痛？",
+          "words": [
+            ["show me where it hurts", "指给我看哪里疼"],
+            ["sharp pain", "刺痛、尖锐的疼"],
+            ["more of a dull ache", "更像是隐隐的钝痛；more of a 是“更像是”"]
+          ],
+          "grammar": ["indirect-question"]
+        },
+        {
+          "id": "s14-08",
+          "type": "say",
+          "en": "Right here. It's usually a dull ache, but it gets really sharp after I eat greasy food.",
+          "zh": "就这儿。平时是隐隐作痛，可一吃油腻的东西，就会变成很厉害的刺痛。",
+          "words": [
+            ["Right here", "就这儿；边说边指"],
+            ["a dull ache", "隐隐的钝痛"],
+            ["gets really sharp", "变成很尖的刺痛；get 加形容词表示变化"],
+            ["greasy food", "油腻的食物；比 oily food 常用"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Usually it's a hidden pain.", "why": "“隐痛”直译成 hidden pain，像是藏起来的疼；隐隐作痛说 a dull ache。" }
+          ]
+        },
+        {
+          "id": "s14-09",
+          "type": "say",
+          "en": "The last few nights, it's actually been keeping me up.",
+          "zh": "这几天晚上，疼得我都睡不着。",
+          "words": [
+            ["The last few nights", "这几天晚上"],
+            ["keeping me up", "让我睡不着；keep someone up 是“让人没法睡”"]
+          ],
+          "grammar": ["present-perfect-continuous", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "These days the pain makes me can't sleep.", "why": "make 后面接动词原形，不能接 can't；疼得睡不着说 it keeps me up。" }
+          ],
+          "alt": [
+            { "en": "It's gotten so bad that I can't sleep at night.", "note": "so...that 是“严重到……”，强调程度。" }
+          ]
+        },
+        {
+          "id": "s14-10",
+          "type": "say",
+          "en": "I've also been feeling kind of nauseous, and I don't have much of an appetite.",
+          "zh": "我还一直有点恶心，也没什么胃口。",
+          "words": [
+            ["feeling kind of nauseous", "有点恶心、想吐"],
+            ["don't have much of an appetite", "没什么胃口；appetite 是“食欲”"]
+          ],
+          "grammar": ["present-perfect-continuous"],
+          "chinglish": [
+            { "bad": "I always want to vomit.", "why": "想吐的“想”不是 want；恶心说 I feel nauseous 或 sick to my stomach。" }
+          ],
+          "sound": "nauseous 念 NAW-shus，只有两个音节"
+        }
+      ]
+    },
+    {
+      "title": "医生问诊",
+      "intro": "医生问你的用药情况，打算给你做些检查。",
+      "sentences": [
+        {
+          "id": "s14-11",
+          "type": "hear",
+          "who": "医生",
+          "en": "Are you currently taking any medications or supplements?",
+          "zh": "你目前在吃什么药或者保健品吗？",
+          "words": [
+            ["currently taking", "目前在服用；吃药用 take"],
+            ["supplements", "保健品，比如维生素、鱼油"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s14-12",
+          "type": "say",
+          "en": "Just ibuprofen when it gets really bad, and a multivitamin every morning.",
+          "zh": "只有疼得厉害的时候吃点布洛芬，还有每天早上吃一片复合维生素。",
+          "words": [
+            ["when it gets really bad", "（疼得）厉害的时候"],
+            ["a multivitamin", "一片复合维生素"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "I also take some health care products.", "why": "“保健品”直译 health care products 像医疗用品；维生素这类叫 supplements。" }
+          ],
+          "note": "布洛芬在美国常见的牌子是 Advil 和 Motrin，医生说牌子名也要听得懂。",
+          "sound": "ibuprofen 念 eye-byoo-PRO-fen，重音在 PRO"
+        },
+        {
+          "id": "s14-13",
+          "type": "say",
+          "en": "Do you think it could be anything serious?",
+          "zh": "您觉得会不会是什么严重的问题？",
+          "words": [
+            ["could be anything serious", "会不会是什么严重的问题；could 表示可能"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Is my disease serious?", "why": "disease 指确诊的病，听着吓人；还没查出来时说 anything serious。" }
+          ],
+          "alt": [
+            { "en": "Should I be worried?", "note": "直接问“我需要担心吗”，口语很常用。" }
+          ]
+        },
+        {
+          "id": "s14-14",
+          "type": "hear",
+          "who": "医生",
+          "en": "Probably not, but I'd like to do some blood work and an ultrasound, just to rule a few things out.",
+          "zh": "应该不是，不过我想给你验个血，再做个超声检查，排除几种可能。",
+          "words": [
+            ["blood work", "验血；医生口头常这么说"],
+            ["ultrasound", "超声检查，就是国内说的 B 超"],
+            ["rule a few things out", "排除几种可能；rule out 是“排除”"]
+          ],
+          "grammar": ["would-like", "phrasal-verb"]
+        },
+        {
+          "id": "s14-15",
+          "type": "say",
+          "en": "Sure. Do I need to fast before the blood test?",
+          "zh": "好的。验血之前需要空腹吗？",
+          "words": [
+            ["fast", "禁食、空腹；这里作动词"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Do I need to keep an empty stomach?", "why": "“保持空腹”逐字直译；验血前不吃东西说 fast，空腹吃药才说 on an empty stomach。" }
+          ],
+          "alt": [
+            { "en": "Okay. Should I skip breakfast before the blood work?", "note": "skip breakfast 是“不吃早饭”，说得更具体。" }
+          ],
+          "note": "要不要空腹、空腹多久，各项检查不一样，以医生说的为准。"
+        }
+      ]
+    },
+    {
+      "title": "医生嘱咐",
+      "intro": "医生给你开了药，交代你回家后注意什么。",
+      "sentences": [
+        {
+          "id": "s14-16",
+          "type": "hear",
+          "who": "医生",
+          "en": "In the meantime, I'm going to put you on something for your stomach. One pill twice a day, with food.",
+          "zh": "这段时间我先给你开点治胃的药。一天两次，每次一片，随餐吃。",
+          "words": [
+            ["In the meantime", "在此期间、这段时间先……"],
+            ["put you on something", "给你开（某种药）；put someone on 指让人开始用药"],
+            ["twice a day", "一天两次"],
+            ["with food", "随餐吃，和饭一起吃"]
+          ],
+          "grammar": ["going-to", "phrasal-verb"]
+        },
+        {
+          "id": "s14-17",
+          "type": "say",
+          "en": "Sorry, just to make sure I've got it right. One in the morning and one at night?",
+          "zh": "不好意思，我确认一下有没有听对：早上一片，晚上一片？",
+          "words": [
+            ["just to make sure", "只是想确认一下"],
+            ["I've got it right", "我理解对了；get it right 是“弄对、没弄错”"]
+          ],
+          "grammar": ["prep-time-place"],
+          "chinglish": [
+            { "bad": "Two times a day, one time one pill?", "why": "照“一天两次，一次一片”直译；英语说 one pill twice a day。" }
+          ],
+          "alt": [
+            { "en": "Okay, so one in the morning and one in the evening, right?", "note": "用 so...right? 复述一遍，确认起来最自然。" }
+          ]
+        },
+        {
+          "id": "s14-18",
+          "type": "hear",
+          "who": "医生",
+          "en": "Exactly. And try to stay away from greasy food and alcohol until we get your results back.",
+          "zh": "没错。还有，检查结果出来之前，尽量别吃油腻的东西，也别喝酒。",
+          "words": [
+            ["stay away from", "远离、别碰"],
+            ["get your results back", "拿到你的检查结果"]
+          ],
+          "grammar": ["phrasal-verb"]
+        },
+        {
+          "id": "s14-19",
+          "type": "say",
+          "en": "Will you call me with the results, or should I make a follow-up appointment?",
+          "zh": "结果出来以后，您会打电话告诉我，还是我要再约一次复诊？",
+          "words": [
+            ["call me with the results", "打电话告诉我结果"],
+            ["follow-up appointment", "复诊的预约；follow-up 是“后续的”"]
+          ],
+          "grammar": ["modal-should"],
+          "chinglish": [
+            { "bad": "Will you notify me the results?", "why": "notify 太正式，还漏了 of；说 call me with the results 或 let me know。" }
+          ]
+        },
+        {
+          "id": "s14-20",
+          "type": "say",
+          "en": "And if the pain gets worse before then, should I go to the ER?",
+          "zh": "要是在那之前疼得更厉害了，我该去急诊吗？",
+          "words": [
+            ["gets worse", "变得更严重；get 加比较级"],
+            ["before then", "在那之前"],
+            ["the ER", "急诊室，就是 the emergency room"]
+          ],
+          "grammar": ["conditional", "modal-should"],
+          "chinglish": [
+            { "bad": "If the pain becomes more serious, should I go to the emergency?", "why": "emergency 是“紧急情况”；急诊室说 the ER 或 emergency room。" }
+          ],
+          "note": "按医生交代的来；不算紧急但等不了预约的，也可以去 urgent care 诊所。"
+        }
+      ]
+    },
+    {
+      "title": "药房取药",
+      "intro": "医生把处方发到了药房，你去取药。",
+      "sentences": [
+        {
+          "id": "s14-21",
+          "type": "say",
+          "en": "Hi, I'm here to pick up a prescription. My doctor sent it over this morning.",
+          "zh": "你好，我来取处方药。医生今天早上把处方发过来了。",
+          "words": [
+            ["pick up a prescription", "取处方药；prescription 指处方，也指按处方配的药"],
+            ["sent it over", "（把东西）发过来、送过来"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "I'm here to take my medicine.", "why": "take medicine 是“吃药”，像来这儿吃药；取药说 pick up a prescription。" }
+          ],
+          "note": "美国很多诊所直接把处方用电子方式发到你指定的药房，去了报名字和生日就行。"
+        },
+        {
+          "id": "s14-22",
+          "type": "hear",
+          "who": "药房店员",
+          "en": "Let me check. Looks like it's still being filled. It should be ready in about twenty minutes.",
+          "zh": "我查一下。看起来还在配药，大概二十分钟后能好。",
+          "words": [
+            ["still being filled", "还在配药；fill a prescription 是“按处方配药”"],
+            ["ready in about twenty minutes", "大约二十分钟后好"]
+          ],
+          "grammar": ["passive"],
+          "note": "取药时一般会核对出生日期，提前想好英语怎么说，比如 May 3rd。"
+        },
+        {
+          "id": "s14-23",
+          "type": "say",
+          "en": "That's fine, I'll wait. Do you know if it's covered by my insurance?",
+          "zh": "没关系，我等着。你知道这个药在不在我的保险范围内吗？",
+          "words": [
+            ["Do you know if", "你知道是不是……；后面用陈述语序"],
+            ["covered by my insurance", "在我的保险范围内，保险会付（一部分）"]
+          ],
+          "grammar": ["indirect-question", "passive"],
+          "chinglish": [
+            { "bad": "Is this medicine in my insurance?", "why": "不说 in my insurance；保险管不管要用动词 cover：Is it covered?" }
+          ]
+        },
+        {
+          "id": "s14-24",
+          "type": "hear",
+          "who": "药房店员",
+          "en": "It is. You'll just have a small copay. Do you have any questions for the pharmacist?",
+          "zh": "在的。你只需要付一小笔自付额。有什么问题要问药剂师吗？",
+          "words": [
+            ["copay", "自付额，看病买药时自己付的那部分"],
+            ["questions for the pharmacist", "要问药剂师的问题"]
+          ],
+          "grammar": [],
+          "note": "自付多少要看你的保险，结账时会告诉你。"
+        },
+        {
+          "id": "s14-25",
+          "type": "say",
+          "en": "Actually, yes. Is it okay to take this with ibuprofen?",
+          "zh": "还真有。这个药能和布洛芬一起吃吗？",
+          "words": [
+            ["Actually, yes", "还真有；被问到才想起来"],
+            ["take this with", "把这个和……一起吃"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Will this medicine conflict with ibuprofen?", "why": "conflict 多指时间、意见冲突；药物之间有没有影响，药剂师说 interact。" }
+          ],
+          "alt": [
+            { "en": "Yes, actually. Does this interact with ibuprofen?", "note": "interact 是药物相互作用，药剂师常用这个词。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "问副作用",
+      "intro": "药剂师过来，跟你交代这个药怎么吃。",
+      "sentences": [
+        {
+          "id": "s14-26",
+          "type": "hear",
+          "who": "药剂师",
+          "en": "I'd hold off on ibuprofen for now. It can be hard on your stomach. For pain, Tylenol's a safer bet.",
+          "zh": "布洛芬建议你先别吃了，可能会伤胃。要止疼的话，吃 Tylenol 更稳妥。",
+          "words": [
+            ["hold off on", "先暂停、先别（做）"],
+            ["hard on your stomach", "伤胃；be hard on 是“对……不好”"],
+            ["a safer bet", "更稳妥的选择"]
+          ],
+          "grammar": ["softener"],
+          "note": "Tylenol 是对乙酰氨基酚的常见牌子。能不能一起吃，以医生和药剂师说的为准。",
+          "sound": "Tylenol 念 TIE-luh-nawl，重音在前"
+        },
+        {
+          "id": "s14-27",
+          "type": "say",
+          "en": "Good to know. Are there any side effects I should watch out for?",
+          "zh": "好的，知道了。有没有什么副作用需要我留意？",
+          "words": [
+            ["Good to know", "知道了、这个有用；得到有用信息时说"],
+            ["side effects", "副作用，一般用复数"],
+            ["watch out for", "留意、提防"]
+          ],
+          "grammar": ["relative-clause", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "What are the bad reactions of this medicine?", "why": "“不良反应”直译 bad reactions 不地道；药的副作用说 side effects。" }
+          ]
+        },
+        {
+          "id": "s14-28",
+          "type": "hear",
+          "who": "药剂师",
+          "en": "Some people get headaches at first. But if you break out in a rash, stop taking it and call your doctor.",
+          "zh": "有些人刚开始吃会头疼。不过要是起了疹子，就停药，给你的医生打电话。",
+          "words": [
+            ["at first", "刚开始的时候"],
+            ["break out in a rash", "起疹子；break out in 指皮肤上突然冒出"],
+            ["stop taking it", "停药；stop doing 是停下正在做的事"]
+          ],
+          "grammar": ["conditional", "gerund-infinitive"]
+        },
+        {
+          "id": "s14-29",
+          "type": "say",
+          "en": "Okay. And what should I do if I forget to take it one day?",
+          "zh": "好的。那要是哪天忘了吃，该怎么办？",
+          "words": [
+            ["what should I do if", "要是……该怎么办"],
+            ["forget to take it", "忘了吃；忘了去做用 forget to do"]
+          ],
+          "grammar": ["conditional", "gerund-infinitive"],
+          "chinglish": [
+            { "bad": "If I forget to take it, how should I do?", "why": "“怎么办”要说 what should I do；how 问的是方式，而且 do 后面缺宾语。" },
+            { "bad": "What if I forget taking it one day?", "why": "forget doing 是“忘了做过某事”；忘了去做要说 forget to take。" }
+          ]
+        },
+        {
+          "id": "s14-30",
+          "type": "hear",
+          "who": "药剂师",
+          "en": "Just take it as soon as you remember, unless it's almost time for the next one. Don't double up.",
+          "zh": "想起来就马上补上，除非快到下一次的时间了。别一次吃两份。",
+          "words": [
+            ["as soon as you remember", "一想起来就……"],
+            ["almost time for the next one", "快到下一次（吃药）的时间"],
+            ["double up", "一次吃双倍的量"]
+          ],
+          "grammar": [],
+          "note": "漏服怎么补，每种药不一样，以药袋上的说明和药剂师说的为准。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "id": "s16",
+  "title": "职场日常",
+  "stage": 3,
+  "groups": [
+    {
+      "title": "周会发言",
+      "intro": "每周例会上轮到你汇报，你还想插一句话。",
+      "sentences": [
+        {
+          "id": "s16-01",
+          "type": "say",
+          "en": "Quick update on my end: the client signed off on the designs we sent last week.",
+          "zh": "简单说一下我这边：上周我们发过去的设计，客户已经批准了。",
+          "words": [
+            ["Quick update on my end", "简单汇报一下我这边；on my end 是“我这边”"],
+            ["signed off on", "签字同意、正式批准"],
+            ["the designs we sent", "我们发过去的设计；designs 后面省了 that"]
+          ],
+          "grammar": ["relative-clause", "phrasal-verb", "past-simple"],
+          "chinglish": [
+            { "bad": "Let me report my work progress first.", "why": "report、work progress 像写工作总结；开会说 a quick update 就行。" },
+            { "bad": "The customer approved our design last week.", "why": "合作项目的客户一般叫 client；customer 多指买东西的顾客。" }
+          ]
+        },
+        {
+          "id": "s16-02",
+          "type": "hear",
+          "who": "同事",
+          "en": "Awesome. So if all goes well, we're looking at launching on the 15th.",
+          "zh": "太好了。那要是一切顺利，我们预计 15 号上线。",
+          "words": [
+            ["if all goes well", "要是一切顺利"],
+            ["we're looking at", "预计是……；说预估的时间或费用"],
+            ["launching on the 15th", "15 号上线；launch 指产品、网站发布"]
+          ],
+          "grammar": ["conditional"]
+        },
+        {
+          "id": "s16-03",
+          "type": "say",
+          "en": "Sorry, can I jump in for a sec? Do we know if the budget's been approved yet?",
+          "zh": "不好意思，我能插一句吗？我们知道预算批下来没有吗？",
+          "words": [
+            ["jump in", "插话、插一句"],
+            ["for a sec", "一下下；sec 是 second 的口语说法"],
+            ["the budget's been approved", "预算已经批下来了；现在完成时的被动"]
+          ],
+          "grammar": ["can-i", "passive", "indirect-question"],
+          "chinglish": [
+            { "bad": "Sorry to interrupt, I want to insert one sentence.", "why": "insert 是把东西塞进去；“插一句”说 jump in 或 add something。" }
+          ],
+          "alt": [
+            { "en": "Sorry to cut in, but has the budget been approved yet?", "note": "cut in 也是插话；不加 Do we know，直接问。" }
+          ]
+        },
+        {
+          "id": "s16-04",
+          "type": "hear",
+          "who": "经理",
+          "en": "Good catch. Can you look into that and circle back with us later this week?",
+          "zh": "提醒得好。你能去了解一下，这周晚些时候再跟我们说吗？",
+          "words": [
+            ["Good catch", "发现得好、提醒得对"],
+            ["look into", "调查、了解一下"],
+            ["circle back with us", "回头再跟我们沟通；职场常用语"]
+          ],
+          "grammar": ["phrasal-verb"]
+        },
+        {
+          "id": "s16-05",
+          "type": "say",
+          "en": "Will do. I'll check with finance and get back to everyone by Thursday.",
+          "zh": "好的。我去跟财务确认一下，周四前给大家答复。",
+          "words": [
+            ["Will do", "好的，照办；接下任务时的简短回答"],
+            ["check with finance", "问问财务；check with 是“跟……核实”"],
+            ["get back to everyone", "给大家回话、答复"]
+          ],
+          "grammar": ["will-offer", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "No problem, I will reply you before Thursday.", "why": "reply 后面要加 to；“周四前”用 by，before Thursday 严格说不含周四。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "请同事帮忙",
+      "intro": "你被一个表格卡住了，想请旁边的同事看看。",
+      "sentences": [
+        {
+          "id": "s16-06",
+          "type": "say",
+          "en": "Hey, do you have a minute? I'm kind of stuck on this spreadsheet.",
+          "zh": "嘿，你现在有空吗？我被这个表格卡住了。",
+          "words": [
+            ["do you have a minute", "有空吗；问对方能不能抽一点时间"],
+            ["stuck on", "卡在……上，做不下去"],
+            ["spreadsheet", "电子表格，比如 Excel"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Are you free? I met a problem with this table.", "why": "“遇到问题”说 run into a problem；Excel 那种表格叫 spreadsheet。" }
+          ],
+          "alt": [
+            { "en": "Hey, got a sec? I could use some help with this spreadsheet.", "note": "got a sec 是“有空吗”的随意说法；I could use 是“我挺需要”。" }
+          ]
+        },
+        {
+          "id": "s16-07",
+          "type": "hear",
+          "who": "同事",
+          "en": "Sure, pull up a chair. What are you trying to do?",
+          "zh": "行啊，拉把椅子坐过来。你想弄成什么样？",
+          "words": [
+            ["pull up a chair", "拉把椅子过来坐"],
+            ["What are you trying to do", "你想做到什么；先问清对方的目标"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s16-08",
+          "type": "say",
+          "en": "I'm trying to add up last month's sales, but I keep getting an error.",
+          "zh": "我想把上个月的销售额加起来，可是一直报错。",
+          "words": [
+            ["add up", "加起来、求和"],
+            ["last month's sales", "上个月的销售额"],
+            ["keep getting an error", "一直报错；keep doing 表示反复发生"]
+          ],
+          "grammar": ["phrasal-verb", "gerund-infinitive"],
+          "chinglish": [
+            { "bad": "But it always shows wrong.", "why": "直译“总显示错误”，英语不通；报错说 I keep getting an error。" }
+          ]
+        },
+        {
+          "id": "s16-09",
+          "type": "hear",
+          "who": "同事",
+          "en": "Oh, there's your problem. A few of these cells are formatted as text.",
+          "zh": "哦，问题就在这儿。有几个单元格被设成了文本格式。",
+          "words": [
+            ["there's your problem", "问题就在这儿"],
+            ["cells", "表格里的单元格"],
+            ["formatted as text", "设成了文本格式"]
+          ],
+          "grammar": ["passive"]
+        },
+        {
+          "id": "s16-10",
+          "type": "say",
+          "en": "Oh, that fixed it! Thanks so much, I owe you one.",
+          "zh": "哦，这下好了！太谢谢了，欠你一个人情。",
+          "words": [
+            ["that fixed it", "这下好了、问题解决了"],
+            ["I owe you one", "我欠你一次；受了帮忙后的感谢"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "Thank you, you are so enthusiastic.", "why": "enthusiastic 是“热情高涨”，不是“热心肠”；谢人说 I owe you one。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "汇报进度",
+      "intro": "经理过来问你报告做到哪一步了。",
+      "sentences": [
+        {
+          "id": "s16-11",
+          "type": "hear",
+          "who": "经理",
+          "en": "Hey, how's the report coming along? Are we still on track for Friday?",
+          "zh": "嘿，报告进展得怎么样？周五还能按计划交吗？",
+          "words": [
+            ["coming along", "进展得怎么样"],
+            ["on track for Friday", "按计划能在周五完成"]
+          ],
+          "grammar": ["phrasal-verb"]
+        },
+        {
+          "id": "s16-12",
+          "type": "say",
+          "en": "Pretty much. The first two sections are done, and I'm working on the last one now.",
+          "zh": "基本没问题。前两部分已经写好了，我现在在写最后一部分。",
+          "words": [
+            ["Pretty much", "差不多、基本上是"],
+            ["are done", "做完了；done 作形容词，口语很常用"],
+            ["working on", "正在做、正在弄"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Basically according to the plan.", "why": "according to the plan 是直译“按照计划”，单说不成句。" },
+            { "bad": "The first two parts have been finished.", "why": "这种被动很书面，像写报告；口语说 are done 或 I've finished。" }
+          ]
+        },
+        {
+          "id": "s16-13",
+          "type": "say",
+          "en": "One thing, though. Sales said they'd send me their numbers Monday, and I'm still waiting on them.",
+          "zh": "不过有一点：销售部说周一会把数据发给我，可我到现在还在等。",
+          "words": [
+            ["One thing, though", "不过有一点；引出问题，语气缓和"],
+            ["said they'd send me", "说过会发给我；转述时 will 变成 would"],
+            ["waiting on them", "在等他们的东西；美式口语 wait on 和 wait for 一样"]
+          ],
+          "grammar": ["reported-speech"],
+          "chinglish": [
+            { "bad": "Until now I still didn't get their data.", "why": "“到现在还没”用现在完成时 haven't gotten；until now 是直译。" },
+            { "bad": "I'm still waiting their numbers.", "why": "wait 后面不能直接接宾语，要说 wait for 或 wait on。" }
+          ],
+          "note": "业务上的数据，口语里常说 numbers，比 data 更随意。"
+        },
+        {
+          "id": "s16-14",
+          "type": "hear",
+          "who": "经理",
+          "en": "Want me to give them a nudge? They've been pretty slow lately.",
+          "zh": "要我去催他们一下吗？他们最近挺慢的。",
+          "words": [
+            ["give them a nudge", "推他们一下、催一催"],
+            ["pretty slow lately", "最近挺慢；lately 常和完成时一起用"]
+          ],
+          "grammar": ["present-perfect"]
+        },
+        {
+          "id": "s16-15",
+          "type": "say",
+          "en": "That'd be great. As long as I get them by Wednesday, I can still have it done by Friday.",
+          "zh": "那太好了。只要周三前拿到数据，我周五前还是能做完。",
+          "words": [
+            ["That'd be great", "那就太好了；接受别人的提议"],
+            ["As long as", "只要……"],
+            ["have it done by Friday", "周五前做完；have it done 强调把事办完"]
+          ],
+          "grammar": ["conditional"],
+          "chinglish": [
+            { "bad": "Only if I get them by Wednesday, I can still finish by Friday.", "why": "“只要”是 as long as；only if 是“只有……才”，放句首时后面还要倒装。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "提建议",
+      "intro": "你觉得团队的文件管理太乱，想跟经理提个建议。",
+      "sentences": [
+        {
+          "id": "s16-16",
+          "type": "say",
+          "en": "I've been thinking. Would it make sense to keep all our files in one shared folder?",
+          "zh": "我一直在想，把我们所有的文件都放在一个共享文件夹里，是不是更合理？",
+          "words": [
+            ["I've been thinking", "我一直在想；提建议前的铺垫"],
+            ["Would it make sense to", "……是不是更合理？委婉地提建议"],
+            ["shared folder", "共享文件夹"]
+          ],
+          "grammar": ["present-perfect-continuous", "softener"],
+          "chinglish": [
+            { "bad": "I think it's more reasonable to put all files in one folder.", "why": "reasonable 多指价格公道、要求不过分；说某个做法更好用 make sense。" }
+          ],
+          "alt": [
+            { "en": "I had an idea. What do you think about using one shared folder for everything?", "note": "先说有个想法，再问对方看法，同样委婉。" }
+          ]
+        },
+        {
+          "id": "s16-17",
+          "type": "hear",
+          "who": "经理",
+          "en": "Hmm, maybe. What's the issue with how we do it now?",
+          "zh": "嗯，也许吧。我们现在的做法有什么问题？",
+          "words": [
+            ["What's the issue with", "……有什么问题；issue 比 problem 语气轻"],
+            ["how we do it now", "我们现在的做法"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s16-18",
+          "type": "say",
+          "en": "Right now, our files are all over the place, so people end up working on old versions.",
+          "zh": "现在文件到处都是，结果大家常常在旧版本上改。",
+          "words": [
+            ["all over the place", "到处都是、乱七八糟"],
+            ["end up working on", "结果却在……上做；end up 说没想到的结果"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "The current situation is that the files are very messy.", "why": "“现在的情况是”直译过来像写报告；口语直接说 Right now 就行。" }
+          ]
+        },
+        {
+          "id": "s16-19",
+          "type": "hear",
+          "who": "经理",
+          "en": "That's a fair point. Why don't you put together a quick proposal, and we'll go over it Monday?",
+          "zh": "有道理。要不你先整理一份简短的方案，我们周一一起过一遍？",
+          "words": [
+            ["That's a fair point", "说得有道理"],
+            ["put together", "整理出、准备出（一份东西）"],
+            ["go over it", "过一遍、仔细看看"]
+          ],
+          "grammar": ["phrasal-verb"]
+        },
+        {
+          "id": "s16-20",
+          "type": "say",
+          "en": "Sure. I'll keep it to one page so we can get through it quickly.",
+          "zh": "好的。我控制在一页以内，这样我们能很快看完。",
+          "words": [
+            ["keep it to one page", "控制在一页以内；keep it to 是“限制在……”"],
+            ["so we can", "这样我们就能……；so 表示目的"],
+            ["get through it", "看完、过完"]
+          ],
+          "grammar": ["so-that", "will-offer"],
+          "chinglish": [
+            { "bad": "OK, I will control it within one page.", "why": "control 不这么用；“控制在一页以内”说 keep it to one page。" },
+            { "bad": "In order to save time, I will only write one page.", "why": "in order to 偏正式；口语表示目的，常用 so 或 to 放在后面。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "请病假",
+      "intro": "早上起来身体不舒服，你给经理发消息请假。",
+      "sentences": [
+        {
+          "id": "s16-21",
+          "type": "say",
+          "en": "Hi Karen, I woke up with a bad migraine, so I'm taking a sick day today.",
+          "zh": "嗨，凯伦，我早上起来偏头痛犯得厉害，今天请一天病假。",
+          "words": [
+            ["woke up with", "一醒来就有（某种不适）"],
+            ["a bad migraine", "严重的偏头痛"],
+            ["taking a sick day", "请一天病假"]
+          ],
+          "grammar": ["past-simple", "present-continuous-plan"],
+          "chinglish": [
+            { "bad": "I want to ask for a sick leave today.", "why": "sick leave 不可数，不加 a；请一天病假口语说 take a sick day。" }
+          ],
+          "alt": [
+            { "en": "Hi Karen, I'm not feeling well, so I'm going to call in sick today.", "note": "call in sick 是打电话或发消息请病假，也很常用。" }
+          ],
+          "note": "请病假要多早说、要不要证明，各公司规定不一样。"
+        },
+        {
+          "id": "s16-22",
+          "type": "hear",
+          "who": "经理",
+          "en": "Oh no, feel better! Can someone cover your 2:00 meeting?",
+          "zh": "哎呀，早点好起来！你两点的会有人能替你开吗？",
+          "words": [
+            ["feel better", "早点好起来；对生病的人最常说"],
+            ["cover your 2:00 meeting", "替你开两点的会；cover 是顶替"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s16-23",
+          "type": "say",
+          "en": "I already asked Jason to cover for me, and I'll be checking my email.",
+          "zh": "我已经请杰森替我顶一下了，我也会随时看邮件。",
+          "words": [
+            ["asked Jason to cover for me", "请杰森替我顶一下；ask 人 to do 是请某人做"],
+            ["I'll be checking my email", "我会时不时看邮件；将来进行时说那段时间里一直在做的事"]
+          ],
+          "grammar": ["past-simple", "future-continuous"],
+          "chinglish": [
+            { "bad": "I have arranged Jason to attend the meeting instead of me.", "why": "arrange 不能直接接“人 + to do”；请人顶班说 cover for me。" }
+          ]
+        },
+        {
+          "id": "s16-24",
+          "type": "hear",
+          "who": "经理",
+          "en": "Don't worry about email. Just focus on getting some rest, okay?",
+          "zh": "别管邮件了。好好休息，好吗？",
+          "words": [
+            ["Don't worry about", "别管……、别操心……"],
+            ["getting some rest", "好好休息一下"]
+          ],
+          "grammar": ["gerund-infinitive"]
+        },
+        {
+          "id": "s16-25",
+          "type": "say",
+          "en": "Thanks. I should be back tomorrow, but I'll let you know if anything changes.",
+          "zh": "谢谢。我明天应该能回来上班，有变化的话我再跟你说。",
+          "words": [
+            ["I should be back", "我应该能回来；should 在这里表示推测"],
+            ["let you know", "告诉你、跟你说一声"],
+            ["if anything changes", "要是有变化"]
+          ],
+          "grammar": ["modal-should", "conditional"],
+          "chinglish": [
+            { "bad": "I will come back tomorrow if my body is OK.", "why": "“身体好了”说成 my body is OK 很怪；说 if I'm feeling better。" },
+            { "bad": "If there is any change, I will tell you in time.", "why": "in time 是“来得及”或“迟早”，不是“及时”；说 I'll let you know 就行。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "下班之前",
+      "intro": "快下班了，你收拾东西，和还在加班的同事聊两句。",
+      "sentences": [
+        {
+          "id": "s16-26",
+          "type": "say",
+          "en": "Alright, I'm heading out. Are you sticking around much longer?",
+          "zh": "好了，我先走了。你还要待很久吗？",
+          "words": [
+            ["heading out", "要走了、要出门了"],
+            ["sticking around", "留下来、待着不走"]
+          ],
+          "grammar": ["present-continuous-plan"],
+          "chinglish": [
+            { "bad": "I go first!", "why": "照“我先走了”直译，听着像要抢先；下班离开说 I'm heading out。" }
+          ],
+          "alt": [
+            { "en": "I think I'm gonna call it a day. You staying late?", "note": "call it a day 是“今天就干到这儿”；口语常省掉 Are。" }
+          ]
+        },
+        {
+          "id": "s16-27",
+          "type": "hear",
+          "who": "同事",
+          "en": "Yeah, I've got to finish this deck for tomorrow. Probably another hour or so.",
+          "zh": "嗯，我得把明天要用的幻灯片做完。大概还要一个小时左右。",
+          "words": [
+            ["I've got to", "我得……；口语常念成 gotta"],
+            ["this deck", "这份幻灯片；deck 指整套演示文稿"],
+            ["another hour or so", "再一个小时左右"]
+          ],
+          "grammar": ["modal-should"]
+        },
+        {
+          "id": "s16-28",
+          "type": "say",
+          "en": "Ugh, that's rough. Well, don't stay too late!",
+          "zh": "唉，真够呛。那你别待太晚啊！",
+          "words": [
+            ["that's rough", "真不容易、真够呛；表示同情"],
+            ["don't stay too late", "别待到太晚"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Don't work too late. Pay attention to your body.", "why": "pay attention to your body 直译“注意身体”，很怪；说 take care。" }
+          ]
+        },
+        {
+          "id": "s16-29",
+          "type": "hear",
+          "who": "同事",
+          "en": "I'll try. Oh, are you coming to Lisa's going-away lunch on Friday?",
+          "zh": "我尽量。哦对了，周五莉萨的欢送午餐你去吗？",
+          "words": [
+            ["going-away lunch", "欢送午餐；going-away party 是欢送会"]
+          ],
+          "grammar": ["present-continuous-plan"]
+        },
+        {
+          "id": "s16-30",
+          "type": "say",
+          "en": "Wouldn't miss it. Are we all chipping in for a gift?",
+          "zh": "当然要去。咱们是不是一起凑钱给她买个礼物？",
+          "words": [
+            ["Wouldn't miss it", "一定去，不会错过"],
+            ["chipping in for a gift", "凑钱买礼物；chip in 是大家各出一点"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "Do we need to collect money to buy her a gift?", "why": "collect money 像收账或募捐；同事之间凑钱说 chip in。" }
+          ],
+          "alt": [
+            { "en": "I'll be there! Is everyone pitching in on a gift?", "note": "pitch in 和 chip in 一样，是大家凑钱、出一份力。" }
+          ]
+        }
+      ]
+    }
+  ]
+}

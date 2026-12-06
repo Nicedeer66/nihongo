@@ -1,0 +1,499 @@
+{
+  "id": "s12",
+  "title": "租房、找房东",
+  "stage": 3,
+  "groups": [
+    {
+      "title": "看房",
+      "intro": "你在网上看中一套公寓，联系房东去看房。",
+      "sentences": [
+        {
+          "id": "s12-01",
+          "type": "say",
+          "en": "Hi, I saw your listing online. Is the one-bedroom still available?",
+          "zh": "你好，我在网上看到了您的房源。那套一室一厅还能租吗？",
+          "words": [
+            ["your listing", "你挂出来的房源信息"],
+            ["the one-bedroom", "那套一居室；口语里省掉 apartment"],
+            ["still available", "还没租出去、还能租"]
+          ],
+          "grammar": ["articles"],
+          "chinglish": [
+            { "bad": "Is the one bedroom one living room still available?", "why": "“一室一厅”不用直译，美国人只数卧室，说 the one-bedroom 就行。" },
+            { "bad": "Is the house still for rent?", "why": "house 一般指独栋房子；公寓说 apartment，还能租说 still available。" }
+          ],
+          "alt": [
+            { "en": "Hi, I'm calling about the one-bedroom you listed online. Is it still available?", "note": "I'm calling about 开头直接说明来意，打电话问房很常用。" }
+          ]
+        },
+        {
+          "id": "s12-02",
+          "type": "hear",
+          "who": "房东",
+          "en": "It is! Do you want to come take a look this weekend?",
+          "zh": "还能租！你这个周末要不要过来看看？",
+          "words": [
+            ["come take a look", "过来看看；come 后面直接跟动词，是美式口语"]
+          ],
+          "grammar": [],
+          "note": "约时间回一句 Sure, does Saturday morning work? 就行。"
+        },
+        {
+          "id": "s12-03",
+          "type": "say",
+          "en": "Are utilities included in the rent, or do I pay those separately?",
+          "zh": "房租包水电吗？还是要另外交？",
+          "words": [
+            ["utilities", "水、电、燃气等公共事业费的统称"],
+            ["included in the rent", "包含在房租里"],
+            ["pay those separately", "另外单独交"]
+          ],
+          "grammar": ["passive"],
+          "chinglish": [
+            { "bad": "Does the rent include the water and electricity fee?", "why": "水电燃气统称 utilities；每月交的水电钱叫 bill，fee 多指手续费。" }
+          ],
+          "note": "包哪些费用各家都不一样，签约前问清楚，最好写进租约。",
+          "sound": "utilities 重音在 til 上：u-TIL-i-ties"
+        },
+        {
+          "id": "s12-04",
+          "type": "say",
+          "en": "Is there a washer and dryer in the unit, or is it a shared laundry room?",
+          "zh": "屋里有洗衣机和烘干机吗？还是用公共洗衣房？",
+          "words": [
+            ["washer and dryer", "洗衣机和烘干机，美国公寓里常成对出现"],
+            ["in the unit", "在这一户里；公寓的一户叫 unit"],
+            ["shared laundry room", "公用的洗衣房"]
+          ],
+          "grammar": ["articles"],
+          "chinglish": [
+            { "bad": "Is there a washing machine in the room?", "why": "room 只是一个房间；问这一户里有没有，说 in the unit，洗衣机口语常说 washer。" }
+          ],
+          "note": "不少老公寓屋里没有洗衣机，要去楼里的洗衣房，看房时值得问一句。"
+        },
+        {
+          "id": "s12-05",
+          "type": "say",
+          "en": "I have a cat. Would that be a problem?",
+          "zh": "我养了一只猫。这样会不会有问题？",
+          "words": [
+            ["Would that be a problem", "会不会有问题；用 would 问得更委婉"]
+          ],
+          "grammar": ["softener"],
+          "chinglish": [
+            { "bad": "I raise a cat. Can I raise it here?", "why": "raise 多指养大孩子或饲养牲畜；养宠物直接说 have a cat。" }
+          ],
+          "alt": [
+            { "en": "Are pets allowed? I have a cat.", "note": "直接问让不让养宠物；房源里常写 pets allowed 或 no pets。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "签约之前",
+      "intro": "你决定租下来，签租约前再确认几件事。",
+      "sentences": [
+        {
+          "id": "s12-06",
+          "type": "say",
+          "en": "Before I sign anything, how long is the lease?",
+          "zh": "签字之前问一下，租期是多久？",
+          "words": [
+            ["Before I sign anything", "签任何东西之前；anything 显得谨慎"],
+            ["the lease", "租约、租房合同"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "How long is the contract period?", "why": "“合同期”直译太书面；租房合同在美国叫 lease，问 how long is the lease。" }
+          ]
+        },
+        {
+          "id": "s12-07",
+          "type": "hear",
+          "who": "房东",
+          "en": "It's a twelve-month lease, and rent's due on the first of every month.",
+          "zh": "租期十二个月，每个月一号交房租。",
+          "words": [
+            ["twelve-month lease", "十二个月的租约"],
+            ["rent's due", "该交房租；due 表示到期应付"],
+            ["the first of every month", "每个月一号"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s12-08",
+          "type": "say",
+          "en": "What happens if I have to move out before the lease is up?",
+          "zh": "要是租约还没到期我就得搬走，会怎么样？",
+          "words": [
+            ["move out", "搬走"],
+            ["before the lease is up", "租约到期之前；up 表示时间到了"]
+          ],
+          "grammar": ["conditional", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "If I want to check out early, what will happen?", "why": "check out 是退酒店；提前搬走说 move out 或 break the lease。" }
+          ],
+          "alt": [
+            { "en": "What if I need to break the lease early?", "note": "break the lease 就是提前解约；What if 开头更口语。" }
+          ],
+          "note": "提前解约的后果每份租约都不一样，签之前看清这一条。"
+        },
+        {
+          "id": "s12-09",
+          "type": "hear",
+          "who": "房东",
+          "en": "Oh, and I'm having the carpets cleaned before you move in.",
+          "zh": "哦，对了，你搬进来之前，我会找人把地毯洗干净。",
+          "words": [
+            ["having the carpets cleaned", "找人清洗地毯；have 东西 done 是请人去做"],
+            ["move in", "搬进来"]
+          ],
+          "grammar": ["causative", "present-continuous-plan"]
+        },
+        {
+          "id": "s12-10",
+          "type": "say",
+          "en": "Great. Would you mind putting that in the lease, just so we're on the same page?",
+          "zh": "太好了。能麻烦您把这个也写进租约吗？免得咱们理解不一样。",
+          "words": [
+            ["Would you mind putting", "您介意……吗；mind 后面接 -ing"],
+            ["just so", "只是为了……；so 表示目的"],
+            ["on the same page", "想法一致、说法对得上"]
+          ],
+          "grammar": ["polite-request", "so-that"],
+          "chinglish": [
+            { "bad": "Please write it into the contract, in case you forget.", "why": "in case you forget 像在怀疑对方会忘、会赖账，听着不客气。" }
+          ],
+          "alt": [
+            { "en": "Great. Could we add that to the lease, just to be safe?", "note": "just to be safe 是“保险起见”，同样客气，不显得怀疑对方。" }
+          ],
+          "sound": "Would you mind 常连读成 wouldja mind"
+        }
+      ]
+    },
+    {
+      "title": "水管漏水",
+      "intro": "住了两个月，厨房水槽下面开始漏水。",
+      "sentences": [
+        {
+          "id": "s12-11",
+          "type": "say",
+          "en": "Hi, this is Lin in Apartment 12. The pipe under the kitchen sink is leaking.",
+          "zh": "你好，我是十二号公寓的琳。厨房水槽下面的水管漏水了。",
+          "words": [
+            ["Lin in Apartment 12", "住十二号的琳；说住哪一户用 in"],
+            ["the pipe under the kitchen sink", "厨房水槽下面的水管"],
+            ["leaking", "漏水"]
+          ],
+          "grammar": ["articles"],
+          "chinglish": [
+            { "bad": "The sewer under the kitchen sink is leaking.", "why": "sewer 是城市地下的污水管道；水槽下面的管子就说 the pipe。" }
+          ],
+          "note": "打完电话最好再发条短信或邮件，留个报修记录。"
+        },
+        {
+          "id": "s12-12",
+          "type": "say",
+          "en": "It's just a slow drip, but the cabinet underneath is already soaked.",
+          "zh": "只是在慢慢滴水，不过下面的柜子已经泡湿了。",
+          "words": [
+            ["a slow drip", "慢慢地滴；drip 指滴漏"],
+            ["underneath", "在下面"],
+            ["soaked", "湿透了"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "It's not serious, just dropping water.", "why": "“滴水”是 drip；drop 是东西掉落或扔下，不用来说漏水。" }
+          ]
+        },
+        {
+          "id": "s12-13",
+          "type": "say",
+          "en": "I shut off the valve for now and put a bucket under it, just in case.",
+          "zh": "我先把阀门关了，下面还放了个桶，以防万一。",
+          "words": [
+            ["shut off the valve", "关掉阀门；shut off 指关掉水、电、气"],
+            ["for now", "暂时、先这样"],
+            ["just in case", "以防万一"]
+          ],
+          "grammar": ["phrasal-verb"],
+          "chinglish": [
+            { "bad": "I closed the water switch and put a bucket below.", "why": "水管上的开关叫 valve，switch 是电开关；关水说 shut off 或 turn off。" }
+          ],
+          "sound": "shut off 连读，t 念得像轻的 d：shu-doff"
+        },
+        {
+          "id": "s12-14",
+          "type": "hear",
+          "who": "房东",
+          "en": "Good call. I'll have a plumber come by tomorrow morning. Will you be around?",
+          "zh": "做得对。我明天上午叫个水管工过去。你会在家吗？",
+          "words": [
+            ["Good call", "做得对、这主意好"],
+            ["have a plumber come by", "让水管工过来一趟；have 人 do"],
+            ["Will you be around", "你会在吗；around 指在附近、在家"]
+          ],
+          "grammar": ["causative"]
+        },
+        {
+          "id": "s12-15",
+          "type": "say",
+          "en": "Yeah, I'll be working from home, so anytime before noon is fine.",
+          "zh": "在的，我那天在家办公，中午之前什么时候来都行。",
+          "words": [
+            ["I'll be working from home", "我到时候在家办公；将来进行时说那时的状态"],
+            ["anytime before noon", "中午之前什么时候都行"]
+          ],
+          "grammar": ["future-continuous"],
+          "chinglish": [
+            { "bad": "Yes, I will work at home, so any time before noon is OK.", "why": "说到时候在做的事用 I'll be working；居家办公常说 work from home。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "暖气和门锁",
+      "intro": "天冷了，暖气不热，门锁也老出毛病。",
+      "sentences": [
+        {
+          "id": "s12-16",
+          "type": "say",
+          "en": "I think something's wrong with the heat. The radiators have been cold since last night.",
+          "zh": "暖气好像出问题了。暖气片从昨晚起就一直是凉的。",
+          "words": [
+            ["something's wrong with", "……出毛病了"],
+            ["the heat", "（屋里的）暖气；美国口语常这么说"],
+            ["have been cold since last night", "从昨晚起一直凉着；since 配完成时"]
+          ],
+          "grammar": ["present-perfect"],
+          "chinglish": [
+            { "bad": "The radiators are cold from last night.", "why": "从昨晚一直持续到现在，要用 have been…since；from 只说起点。" }
+          ],
+          "alt": [
+            { "en": "I don't think the heat's working. The radiators have been cold all night.", "note": "I don't think 把否定放在前面，比 I think…isn't 更像英语习惯。" }
+          ]
+        },
+        {
+          "id": "s12-17",
+          "type": "hear",
+          "who": "物业",
+          "en": "Yeah, we've gotten a few calls about that. The boiler's being repaired as we speak.",
+          "zh": "对，我们已经接到好几个这样的电话了。锅炉正在修。",
+          "words": [
+            ["gotten a few calls about that", "接到几通这事的电话；gotten 是美式写法"],
+            ["being repaired", "正在被修理；被动的进行时"],
+            ["as we speak", "就在这会儿、正在"]
+          ],
+          "grammar": ["passive", "present-perfect"]
+        },
+        {
+          "id": "s12-18",
+          "type": "say",
+          "en": "Also, my key keeps getting stuck in the lock on my front door. Sometimes it won't turn at all.",
+          "zh": "还有，我的钥匙老在大门的锁里卡住，有时候根本转不动。",
+          "words": [
+            ["keeps getting stuck", "老是卡住；keep doing 表示反复发生"],
+            ["won't turn", "转不动；won't 表示东西“就是不肯”"],
+            ["at all", "根本、完全"]
+          ],
+          "grammar": ["gerund-infinitive"],
+          "chinglish": [
+            { "bad": "The key always gets stuck and can't screw.", "why": "转钥匙用 turn，screw 是拧螺丝；东西怎么也弄不动说 won't turn。" }
+          ]
+        },
+        {
+          "id": "s12-19",
+          "type": "hear",
+          "who": "物业",
+          "en": "That lock's pretty old. I'll get it replaced on Tuesday.",
+          "zh": "那把锁挺旧的了。周二我找人换掉。",
+          "words": [
+            ["get it replaced", "找人换掉；get 东西 done 是请人去做"]
+          ],
+          "grammar": ["causative"]
+        },
+        {
+          "id": "s12-20",
+          "type": "say",
+          "en": "Thanks. Could you just give me a heads-up before anyone comes in?",
+          "zh": "谢谢。有人要进屋的话，能先跟我说一声吗？",
+          "words": [
+            ["give me a heads-up", "提前跟我打个招呼"],
+            ["comes in", "进屋"]
+          ],
+          "grammar": ["polite-request"],
+          "chinglish": [
+            { "bad": "Please inform me in advance before entering my home.", "why": "inform、in advance 都像公文；before 已有“提前”的意思，不必再说。" }
+          ],
+          "alt": [
+            { "en": "Thanks. Just let me know before anyone comes by, okay?", "note": "let me know 是“说一声”；句尾加 okay 语气更随和。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "催物业维修",
+      "intro": "一个多星期过去，锁还没换，你去物业办公室问。",
+      "sentences": [
+        {
+          "id": "s12-21",
+          "type": "say",
+          "en": "Hi, I put in a repair request for my lock over a week ago, and nobody's come by yet.",
+          "zh": "你好，我一个多星期前就报修了门锁，到现在还没人来过。",
+          "words": [
+            ["put in a repair request", "提交报修；put in 是递交（申请）"],
+            ["over a week ago", "一个多星期前"],
+            ["nobody's come by yet", "到现在还没人来过"]
+          ],
+          "grammar": ["present-perfect", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "I submitted a repair application a week ago, but still nobody comes.", "why": "application 多指申请表；报修说 repair request，没人来要用完成时。" }
+          ],
+          "alt": [
+            { "en": "Hi, I reported a problem with my lock over a week ago, and no one's been out yet.", "note": "report a problem 也是报修；been out 指维修的人上过门。" }
+          ]
+        },
+        {
+          "id": "s12-22",
+          "type": "hear",
+          "who": "物业",
+          "en": "Let me look that up. Hmm, it says here it was marked as completed.",
+          "zh": "我查一下。嗯，这上面显示已经标成完成了。",
+          "words": [
+            ["look that up", "查一下；查记录、查资料用 look up"],
+            ["it says here", "这上面写着"],
+            ["marked as completed", "被标成已完成"]
+          ],
+          "grammar": ["passive", "phrasal-verb"]
+        },
+        {
+          "id": "s12-23",
+          "type": "say",
+          "en": "That's strange. I was told it would be replaced on Tuesday, but no one ever showed up.",
+          "zh": "这就怪了。当时跟我说周二来换，可根本没人来。",
+          "words": [
+            ["I was told", "有人跟我说过；用被动不必说是谁"],
+            ["it would be replaced", "会被换掉；转述时 will 退成 would"],
+            ["no one ever showed up", "根本没人来；ever 加强语气"]
+          ],
+          "grammar": ["reported-speech", "passive"],
+          "chinglish": [
+            { "bad": "You said it will be replaced on Tuesday, but nobody came.", "why": "转述过去说的话，will 一般退成 would；You said 也像在当面指责对方。" }
+          ],
+          "alt": [
+            { "en": "That's odd. They told me someone would be out on Tuesday, but nobody came.", "note": "They told me 也能转述，不必说清是谁；be out 指上门。" }
+          ]
+        },
+        {
+          "id": "s12-24",
+          "type": "hear",
+          "who": "物业",
+          "en": "I'm so sorry. It must have been closed by mistake. I'll reopen it and mark it urgent.",
+          "zh": "真抱歉。肯定是不小心给关掉了。我重新打开，标成加急。",
+          "words": [
+            ["must have been closed", "肯定是被关掉了；must have 推测过去的事"],
+            ["by mistake", "弄错了、不小心"],
+            ["mark it urgent", "标成加急"]
+          ],
+          "grammar": ["passive"]
+        },
+        {
+          "id": "s12-25",
+          "type": "say",
+          "en": "Thanks, I'd appreciate that. I really don't feel safe with a lock that doesn't work right.",
+          "zh": "谢谢，那就麻烦你了。锁不好使，我住着真不放心。",
+          "words": [
+            ["I'd appreciate that", "那就麻烦你了；接受对方提出的帮助时说"],
+            ["don't feel safe", "觉得不安全、不放心"],
+            ["a lock that doesn't work right", "不好使的锁；that 引导定语从句"]
+          ],
+          "grammar": ["relative-clause"],
+          "chinglish": [
+            { "bad": "With a broken lock, I feel not safe.", "why": "否定放在 feel 前：I don't feel safe；feel not safe 是中文语序。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "退租和押金",
+      "intro": "租约快到期了，你准备搬走，问问押金的事。",
+      "sentences": [
+        {
+          "id": "s12-26",
+          "type": "say",
+          "en": "I just wanted to let you know that I won't be renewing my lease.",
+          "zh": "跟您说一声，租约到期后我就不续租了。",
+          "words": [
+            ["I just wanted to let you know", "跟你说一声；通知别人时的客气开头"],
+            ["I won't be renewing my lease", "我不续租了；将来进行时让决定听着不那么硬"]
+          ],
+          "grammar": ["future-continuous"],
+          "chinglish": [
+            { "bad": "I won't continue the lease.", "why": "续租说 renew the lease；continue the lease 美国人很少这么说。" }
+          ],
+          "note": "要提前多久通知房东，看租约里怎么写。"
+        },
+        {
+          "id": "s12-27",
+          "type": "hear",
+          "who": "房东",
+          "en": "Sorry to see you go! Once you've moved everything out, we'll do a walk-through together.",
+          "zh": "舍不得你走啊！等你东西都搬走了，咱们一起把房子检查一遍。",
+          "words": [
+            ["Sorry to see you go", "舍不得你走；客气话"],
+            ["moved everything out", "把东西都搬出去"],
+            ["do a walk-through", "（退租前）一起把房子走一遍、检查一遍"]
+          ],
+          "grammar": ["present-perfect"]
+        },
+        {
+          "id": "s12-28",
+          "type": "say",
+          "en": "Those scratches on the floor were already there when I moved in.",
+          "zh": "地板上那些划痕，我搬进来的时候就有了。",
+          "words": [
+            ["were already there", "本来就有；already 强调在那之前"],
+            ["when I moved in", "我搬进来的时候"]
+          ],
+          "grammar": ["past-simple"],
+          "chinglish": [
+            { "bad": "These scratches are not made by me.", "why": "划痕是以前弄的，不能用 are made；说 were already there 只摆事实。" },
+            { "bad": "When I lived in, there were already these scratches.", "why": "“搬进来”是 move in；live in 是“住在”，后面要跟地点。" }
+          ],
+          "alt": [
+            { "en": "Those scratches were there before I moved in. I took pictures.", "note": "before I moved in 也行；补一句拍过照，说服力更强。" }
+          ],
+          "note": "入住当天把各处拍照存档，退租时很有用。"
+        },
+        {
+          "id": "s12-29",
+          "type": "hear",
+          "who": "房东",
+          "en": "Fair enough. You'll get your deposit back, minus anything for cleaning or repairs.",
+          "zh": "行，有道理。押金会退给你，有清洁或维修费用的话会扣掉。",
+          "words": [
+            ["Fair enough", "有道理、行吧"],
+            ["get your deposit back", "拿回押金"],
+            ["minus", "减去、扣掉"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s12-30",
+          "type": "say",
+          "en": "Okay. If you end up deducting anything, could you send me an itemized list?",
+          "zh": "好的。要是最后扣了钱，能给我一份逐项列明的清单吗？",
+          "words": [
+            ["end up deducting", "最后还是扣了；end up 表示最后的结果"],
+            ["itemized list", "逐项列明的清单"]
+          ],
+          "grammar": ["conditional", "polite-request"],
+          "chinglish": [
+            { "bad": "If you deduct money, please give me a detailed bill.", "why": "bill 是要你付钱的账单；列明扣款项目的单子说 an itemized list。" }
+          ],
+          "note": "押金怎么扣、多久退，各州规定不同，有疑问可以查当地的租户权益信息。"
+        }
+      ]
+    }
+  ]
+}

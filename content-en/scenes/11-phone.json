@@ -1,0 +1,501 @@
+{
+  "id": "s11",
+  "title": "打电话和预约",
+  "stage": 3,
+  "groups": [
+    {
+      "title": "打电话找人",
+      "intro": "你打电话给搬家公司，找上周来估价的人。",
+      "sentences": [
+        {
+          "id": "s11-01",
+          "type": "say",
+          "en": "Hi, could I speak to Mike, please? He came by last week to give me a quote.",
+          "zh": "你好，请问能找一下迈克吗？他上周过来给我估过价。",
+          "words": [
+            ["could I speak to", "电话里找人的客气说法：能请……接电话吗"],
+            ["came by", "过来一趟；come by 指短暂上门"],
+            ["give me a quote", "给我报价；搬家、装修的报价叫 quote"]
+          ],
+          "grammar": ["can-i", "so-that"],
+          "chinglish": [
+            { "bad": "Hello, I want to find Mike.", "why": "直译“我找迈克”；find 是寻找下落不明的人或东西，电话找人说 Could I speak to。" },
+            { "bad": "He came to my home last week to estimate the price.", "why": "estimate the price 有点别扭；报价常说 give me a quote。" }
+          ],
+          "alt": [
+            { "en": "Hi, is Mike available? He gave me an estimate last week.", "note": "Is ... available 也是电话找人的常用说法；estimate 也是报价。" }
+          ]
+        },
+        {
+          "id": "s11-02",
+          "type": "hear",
+          "who": "前台",
+          "en": "He's actually out on a job right now. Can I take a message?",
+          "zh": "他现在出去干活了，不在。要我帮你留个言吗？",
+          "words": [
+            ["out on a job", "出去干活了；on a job 指在客户那儿做一单活"],
+            ["take a message", "（替别人）记下留言"]
+          ],
+          "grammar": ["can-i"],
+          "note": "要找的人不在时最常听到这句。自己想留言就说 Can I leave a message?"
+        },
+        {
+          "id": "s11-03",
+          "type": "say",
+          "en": "Sure. Could you have him call me back when he gets a chance?",
+          "zh": "好的。能不能让他有空的时候给我回个电话？",
+          "words": [
+            ["have him call me back", "让他给我回电话；have 人 do 是请人去做某事"],
+            ["when he gets a chance", "等他有空的时候；比 when he is free 随和"]
+          ],
+          "grammar": ["causative", "polite-request"],
+          "chinglish": [
+            { "bad": "Please let him call me back when he is free.", "why": "let 是“允许”，像你批准他回电；托人转告说 have him 或 ask him to。" }
+          ],
+          "alt": [
+            { "en": "Sure. Could you ask him to call me back?", "note": "ask him to 比 have him 更直白，两种都很常用。" }
+          ],
+          "sound": "have him 里的 h 常弱化，连起来像 hav-im"
+        },
+        {
+          "id": "s11-04",
+          "type": "hear",
+          "who": "前台",
+          "en": "Of course. Is this the best number to reach you at?",
+          "zh": "好的。打你现在这个号码就能找到你吧？",
+          "words": [
+            ["the best number to reach you at", "最方便联系你的号码；reach 是“联系上”"]
+          ],
+          "grammar": [],
+          "note": "对方看得到来电号码，所以这样确认。想留别的号码就说 Actually, can I give you my cell?"
+        },
+        {
+          "id": "s11-05",
+          "type": "say",
+          "en": "Yeah, this number's fine. Just tell him Lin called about the move on the 15th.",
+          "zh": "对，打这个号码就行。你就跟他说琳打过电话，是十五号搬家的事。",
+          "words": [
+            ["tell him Lin called", "跟他说琳来过电话；留言的固定说法"],
+            ["about the move", "为搬家的事；move 作名词指搬家"]
+          ],
+          "grammar": ["reported-speech", "past-simple"],
+          "chinglish": [
+            { "bad": "Please tell him there is a person called Lin looking for him.", "why": "直译“有个叫琳的人找他”，太绕；留言说 tell him Lin called 就够了。" }
+          ],
+          "alt": [
+            { "en": "Yep, this number works. Just let him know it's about the move on the 15th.", "note": "let him know 是“告诉他一声”，同样常用。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "自动语音菜单",
+      "intro": "你搬了新家，打电话给电力公司开通用电。",
+      "sentences": [
+        {
+          "id": "s11-06",
+          "type": "hear",
+          "who": "语音系统",
+          "en": "Thank you for calling. Please listen closely, as our menu options have changed.",
+          "zh": "感谢您的来电。我们的菜单选项有变动，请仔细收听。",
+          "words": [
+            ["listen closely", "仔细听"],
+            ["menu options have changed", "菜单选项有变动；语音菜单的常见开场白"]
+          ],
+          "grammar": ["present-perfect"],
+          "note": "这句几乎是语音菜单的固定开场，选项不一定真变了。"
+        },
+        {
+          "id": "s11-07",
+          "type": "say",
+          "en": "Representative, please. I just need to talk to a real person.",
+          "zh": "请转人工。我就想找个真人说话。",
+          "words": [
+            ["Representative", "人工客服；对着语音系统说这个词，常能转到人工"],
+            ["a real person", "真人，不是机器"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Manual service, please.", "why": "直译“人工服务”；manual 是“手动的”，人工客服叫 representative。" }
+          ],
+          "alt": [
+            { "en": "Agent, please. I'd like to speak to an actual person.", "note": "agent 也指人工客服；actual person 就是“真人”。" }
+          ],
+          "note": "说 representative 或按零，很多系统会转人工，但各家设置不一样。",
+          "sound": "重音在第三个音节：rep-re-SEN-ta-tive"
+        },
+        {
+          "id": "s11-08",
+          "type": "hear",
+          "who": "语音系统",
+          "en": "Please hold. Your call will be answered in the order it was received.",
+          "zh": "请稍候。我们将按来电顺序接听您的电话。",
+          "words": [
+            ["Please hold", "请别挂断、稍等；hold 指在线等候"],
+            ["in the order it was received", "按接到的先后顺序"]
+          ],
+          "grammar": ["passive"]
+        },
+        {
+          "id": "s11-09",
+          "type": "say",
+          "en": "Oh good, I finally got through. I've been on hold for almost forty minutes.",
+          "zh": "太好了，总算打通了。我在线等了快四十分钟。",
+          "words": [
+            ["got through", "（电话）打通了，找到人了"],
+            ["on hold", "（电话里）排队等候接听"]
+          ],
+          "grammar": ["present-perfect"],
+          "chinglish": [
+            { "bad": "Finally! I have waited for you for forty minutes!", "why": "“等你”听着像在怪接电话的人；排队等接听说 I've been on hold，只说情况。" }
+          ],
+          "alt": [
+            { "en": "Hi, thank goodness. I've been waiting on hold for like forty minutes.", "note": "waiting on hold 也常说；like 放在数字前表示“差不多”，很口语。" }
+          ]
+        },
+        {
+          "id": "s11-10",
+          "type": "say",
+          "en": "I just moved, and I need to get the power turned on at my new place.",
+          "zh": "我刚搬了家，新住处需要通电。",
+          "words": [
+            ["I just moved", "我刚搬家；move 单用就是搬家"],
+            ["get the power turned on", "把电开通；get 东西 done 是让人把事办好"],
+            ["my new place", "我的新住处；place 口语指住的地方"]
+          ],
+          "grammar": ["causative"],
+          "chinglish": [
+            { "bad": "I just moved my house.", "why": "move my house 像把整栋房子挪走；搬家只说 I just moved。" }
+          ],
+          "alt": [
+            { "en": "I just moved, and I need to set up electric service at my new address.", "note": "set up service 是“开通服务”，更像办手续时的说法。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "约理发",
+      "intro": "你打电话到理发店，想这周约个时间剪头发。",
+      "sentences": [
+        {
+          "id": "s11-11",
+          "type": "say",
+          "en": "Hi, I was hoping to get a haircut sometime this week. Do you have any openings?",
+          "zh": "你好，我想这周找个时间来剪头发。你们还有空的时段吗？",
+          "words": [
+            ["I was hoping to", "我想……；用过去进行时，语气更客气"],
+            ["get a haircut", "（找人）剪头发"],
+            ["any openings", "还有空档吗；opening 指还能约的时段"]
+          ],
+          "grammar": ["softener", "causative"],
+          "chinglish": [
+            { "bad": "I want to cut my hair this week.", "why": "cut my hair 像自己动手剪；请理发师剪说 get a haircut。" },
+            { "bad": "Do you have free time this week?", "why": "free time 是业余时间，像在约对方出去玩；问店里有没有空档说 openings。" }
+          ]
+        },
+        {
+          "id": "s11-12",
+          "type": "hear",
+          "who": "前台",
+          "en": "Sure, let me check. Is there a stylist you usually see, or is anyone okay?",
+          "zh": "好的，我查一下。您有常找的发型师吗？还是谁都可以？",
+          "words": [
+            ["a stylist you usually see", "你平时常找的发型师；省掉了 that"],
+            ["is anyone okay", "谁都可以吗"]
+          ],
+          "grammar": ["relative-clause"]
+        },
+        {
+          "id": "s11-13",
+          "type": "say",
+          "en": "Anyone's fine. I'm pretty flexible, but evenings are better for me.",
+          "zh": "谁都行。我时间挺灵活的，不过晚上对我更方便。",
+          "words": [
+            ["Anyone's fine", "谁都行"],
+            ["I'm pretty flexible", "我时间挺灵活；说人 flexible 指时间好安排"]
+          ],
+          "grammar": ["comparative"],
+          "chinglish": [
+            { "bad": "Anyone is OK. My time is very flexible.", "why": "“我时间灵活”不说 my time is；说人 I'm flexible 就行。" }
+          ],
+          "alt": [
+            { "en": "No preference. My schedule's pretty open, but evenings work better.", "note": "No preference 是“没特别要求”；schedule's open 指时间都空着。" }
+          ]
+        },
+        {
+          "id": "s11-14",
+          "type": "hear",
+          "who": "前台",
+          "en": "Okay, I've got Thursday at 6:15 with Tony. Want me to put you down for that?",
+          "zh": "好，周四六点一刻托尼有空。要我给您约上吗？",
+          "words": [
+            ["I've got", "我这边有（空档）"],
+            ["put you down for", "把你登记在（某个时段）上"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s11-15",
+          "type": "say",
+          "en": "Perfect. Is it okay if I bring a picture of what I want?",
+          "zh": "太好了。我带张想要的发型的照片过去，可以吗？",
+          "words": [
+            ["Is it okay if I", "我……可以吗？比 Can I 委婉"],
+            ["a picture of what I want", "我想要的样子的照片；what I want 指想要的东西"]
+          ],
+          "grammar": ["can-i"],
+          "chinglish": [
+            { "bad": "Can I bring a photo of the hairstyle I want to cut?", "why": "剪的是头发不是发型；想要的样子说 what I want 就行。" }
+          ],
+          "note": "带照片给理发师看很常见，比用英语描述发型省事。"
+        }
+      ]
+    },
+    {
+      "title": "约洗牙",
+      "intro": "你刚搬来，打电话给一家牙科诊所约洗牙。",
+      "sentences": [
+        {
+          "id": "s11-16",
+          "type": "say",
+          "en": "Hi, I'd like to schedule a cleaning. I'd be a new patient.",
+          "zh": "你好，我想约个时间洗牙。我算是新病人。",
+          "words": [
+            ["schedule a cleaning", "约洗牙；在牙科说 cleaning 就是洗牙"],
+            ["I'd be a new patient", "我算新病人；would 表示“要是约上的话”"]
+          ],
+          "grammar": ["would-like"],
+          "chinglish": [
+            { "bad": "I want to make an appointment to wash my teeth.", "why": "wash my teeth 像自己在家洗；在牙科洗牙叫 cleaning，刷牙则是 brush。" }
+          ],
+          "alt": [
+            { "en": "Hi, I'm a new patient, and I'm looking to book a cleaning.", "note": "I'm looking to 是“我打算”，打电话办事时很常用。" }
+          ],
+          "sound": "schedule 美式念 SKED-jool，开头不是 shed"
+        },
+        {
+          "id": "s11-17",
+          "type": "hear",
+          "who": "前台",
+          "en": "Sure. The first opening I have for new patients is October 14th at 10:30.",
+          "zh": "好的。新病人最早能约到十月十四号十点半。",
+          "words": [
+            ["The first opening I have", "我这儿最早的空档；省掉了 that"]
+          ],
+          "grammar": ["relative-clause"]
+        },
+        {
+          "id": "s11-18",
+          "type": "say",
+          "en": "Do you have anything sooner? One of my back teeth has been bothering me.",
+          "zh": "有没有早一点的？我后面有颗牙一直不太舒服。",
+          "words": [
+            ["anything sooner", "更早一点的（时间）"],
+            ["back teeth", "后面的牙、大牙"],
+            ["has been bothering me", "一直让我不舒服；bother 指隐隐作痛、难受"]
+          ],
+          "grammar": ["present-perfect-continuous", "comparative"],
+          "chinglish": [
+            { "bad": "My back tooth is not comfortable these days.", "why": "comfortable 多说人和家具；牙不对劲说 it's been bothering me。" }
+          ],
+          "alt": [
+            { "en": "Is there anything earlier? I have a tooth that's been bugging me.", "note": "bug 口语里是“让人难受、烦人”，比 bother 更随意。" }
+          ]
+        },
+        {
+          "id": "s11-19",
+          "type": "hear",
+          "who": "前台",
+          "en": "Actually, someone just canceled for tomorrow at 8. Would that work?",
+          "zh": "正好，有人刚取消了明天八点的预约。这个时间您可以吗？",
+          "words": [
+            ["just canceled", "刚取消了"],
+            ["Would that work", "这个时间行吗？比 Does that work 客气"]
+          ],
+          "grammar": ["past-simple"],
+          "note": "美式拼写多是 canceled，一个 l；英式写 cancelled。"
+        },
+        {
+          "id": "s11-20",
+          "type": "say",
+          "en": "That's perfect. Should I bring anything, like my insurance card?",
+          "zh": "太好了。我需要带什么吗？比如保险卡？",
+          "words": [
+            ["Should I bring anything", "要我带什么吗；问需要准备什么"],
+            ["like my insurance card", "比如我的保险卡；like 口语里用来举例"]
+          ],
+          "grammar": ["modal-should"],
+          "chinglish": [
+            { "bad": "What materials do I need to prepare?", "why": "materials 像办手续要交的“材料”；这里问 bring anything 就行。" }
+          ],
+          "alt": [
+            { "en": "Great, I'll take it. Is there anything I need to bring?", "note": "I'll take it 是当场接受这个时间；后半句换个问法问要带什么。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "改约和取消",
+      "intro": "周四的理发去不了，你打过去，没人接。",
+      "sentences": [
+        {
+          "id": "s11-21",
+          "type": "hear",
+          "who": "语音留言",
+          "en": "Hi, you've reached Bella Hair. Sorry we missed your call! Leave us a message and we'll get back to you soon.",
+          "zh": "您好，这里是贝拉发廊。抱歉没接到您的电话！请留言，我们会尽快回复您。",
+          "words": [
+            ["you've reached", "您打到的是……；电话录音的固定开头"],
+            ["missed your call", "没接到你的电话"],
+            ["get back to you", "回复你、回头联系你"]
+          ],
+          "grammar": ["present-perfect"],
+          "note": "听到“哔”的一声（the beep）之后再开始说。"
+        },
+        {
+          "id": "s11-22",
+          "type": "say",
+          "en": "Hi, this is Lin. I'm calling about my haircut with Tony on Thursday at 6:15.",
+          "zh": "你好，我是琳。打电话来是想说周四六点一刻约托尼剪头发的事。",
+          "words": [
+            ["this is Lin", "我是琳；电话里报自己的名字用 this is"],
+            ["I'm calling about", "我打电话是为了……的事"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Hi, this is Lin. I call you for my appointment on Thursday.", "why": "说眼下这通电话的来意，用进行时 I'm calling about。" }
+          ],
+          "note": "留言先报名字，再说为什么事打来，最后留联系方式。"
+        },
+        {
+          "id": "s11-23",
+          "type": "say",
+          "en": "I have to work late that day. Could we move it up to Wednesday?",
+          "zh": "那天我得加班。能不能提前到周三？",
+          "words": [
+            ["work late", "加班、工作到很晚"],
+            ["move it up to", "（把时间）提前到"]
+          ],
+          "grammar": ["modal-should", "phrasal-verb"],
+          "chinglish": [
+            { "bad": "Can I advance it to Wednesday?", "why": "advance 不这么用；预约往前挪说 move it up，往后挪说 push it back。" }
+          ],
+          "alt": [
+            { "en": "I'm stuck at work that day. Any chance I could switch to Wednesday?", "note": "stuck at work 是被工作绊住走不开；switch 提前推后都能用。" }
+          ]
+        },
+        {
+          "id": "s11-24",
+          "type": "say",
+          "en": "If Wednesday's full, just cancel it for now, and I'll call back next week.",
+          "zh": "要是周三约满了，就先帮我取消，我下周再打来。",
+          "words": [
+            ["Wednesday's full", "周三约满了"],
+            ["for now", "暂时、先这样"],
+            ["call back", "再打电话来"]
+          ],
+          "grammar": ["conditional", "will-offer"],
+          "chinglish": [
+            { "bad": "If Wednesday is full, please cancel it first.", "why": "这里的“先”是“暂时”，要说 for now；first 是先做这件再做别的。" }
+          ]
+        },
+        {
+          "id": "s11-25",
+          "type": "say",
+          "en": "Sorry for the short notice. You can reach me at this number. Thanks!",
+          "zh": "抱歉这么临时才说。打这个号码就能找到我。谢谢！",
+          "words": [
+            ["short notice", "临时通知；notice 指提前打的招呼"],
+            ["reach me at this number", "打这个号码找我"]
+          ],
+          "grammar": [],
+          "chinglish": [
+            { "bad": "Sorry for informing you so late.", "why": "直译“这么晚才通知你”，像发公告；临时改约说 sorry for the short notice。" },
+            { "bad": "You can contact me by this number.", "why": "号码前用 at，不用 by；口语常说 reach me at this number。" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "信号不好",
+      "intro": "你给朋友打电话，可是信号时好时坏。",
+      "sentences": [
+        {
+          "id": "s11-26",
+          "type": "say",
+          "en": "Hey, it's Lin. Is this a bad time?",
+          "zh": "嘿，我是琳。现在打给你不方便吧？",
+          "words": [
+            ["it's Lin", "我是琳；给熟人打电话报名字用 it's"],
+            ["Is this a bad time", "现在不方便吧？打电话先客气地问一句"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "Is it convenient for you to talk now?", "why": "不算错，但偏正式，像谈公事；朋友之间常说 Is this a bad time?" }
+          ],
+          "alt": [
+            { "en": "Hey, it's Lin. Do you have a minute?", "note": "问对方有没有一会儿空，打电话、当面都能用。" }
+          ]
+        },
+        {
+          "id": "s11-27",
+          "type": "hear",
+          "who": "朋友",
+          "en": "No, you're good. Wait, you're breaking up. I'm only getting every other word.",
+          "zh": "不会，没事。等等，你那边声音断断续续的，我只能听到一半。",
+          "words": [
+            ["you're good", "没事、没打扰"],
+            ["you're breaking up", "你的声音断断续续的"],
+            ["every other word", "隔一个词才听到一个，就是听不全"]
+          ],
+          "grammar": []
+        },
+        {
+          "id": "s11-28",
+          "type": "say",
+          "en": "Sorry, I'm in a parking garage. Hang on, let me step outside.",
+          "zh": "不好意思，我在停车场里。等一下，我走到外面去。",
+          "words": [
+            ["parking garage", "室内或地下的停车场、停车楼"],
+            ["Hang on", "等一下，口语里很常用"],
+            ["step outside", "走到外面去；step 表示走几步"]
+          ],
+          "grammar": ["causative"],
+          "chinglish": [
+            { "bad": "Wait me a moment, I go outside.", "why": "wait 接人要加 for；让人稍等常说 hang on，出去说 step outside。" }
+          ]
+        },
+        {
+          "id": "s11-29",
+          "type": "say",
+          "en": "Is that any better? You're kind of quiet on my end. Could you speak up a little?",
+          "zh": "现在好点了吗？我这边听你声音有点小，能大点声吗？",
+          "words": [
+            ["Is that any better", "这样好点了吗"],
+            ["on my end", "在我这边（听起来）；电话里常用"],
+            ["speak up", "大点声说"]
+          ],
+          "grammar": ["comparative", "polite-request"],
+          "chinglish": [
+            { "bad": "Your voice is too small. Please speak louder.", "why": "声音小不说 small，用 quiet；请人大点声，口语常说 speak up。" }
+          ]
+        },
+        {
+          "id": "s11-30",
+          "type": "say",
+          "en": "Okay, sounds like a plan. I'll see you then. Talk to you later!",
+          "zh": "好，就这么定了。到时候见。回头聊！",
+          "words": [
+            ["sounds like a plan", "就这么定了；同意对方的安排"],
+            ["Talk to you later", "回头聊；挂电话前最常说的话"]
+          ],
+          "grammar": ["fixed"],
+          "chinglish": [
+            { "bad": "OK, I'm hanging up now. Bye.", "why": "美国人挂电话前很少说“我挂了”，说 Talk to you later 就收尾了。" }
+          ],
+          "note": "也常说 Talk soon。"
+        }
+      ]
+    }
+  ]
+}
