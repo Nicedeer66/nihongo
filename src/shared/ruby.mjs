@@ -103,8 +103,10 @@ export function speechText(text) {
 // 交给 DeepSeek 语音合成的文字：保持平常带汉字的写法，让模型按上下文念。
 // 实测整句换成假名反而会念错（「…はなんですか」被念成「なに」），带汉字时是对的。
 // 只有数字换成标好的读法（房间号「305」要念「さんまるご」），拉丁字母的词换成片假名。
-export function ttsText(text) {
-  let t = parse(text).map(p => (p.r && /[0-9０-９]/.test(p.t) ? p.r : p.t)).join('');
+// alt：备用写法，汉字词换成标好的读音（带「何」的除外）。个别句子按汉字重做几次还念错时用（tools/tts.mjs --alt）。
+export function ttsText(text, { alt = false } = {}) {
+  const useReading = p => p.r && (/[0-9０-９]/.test(p.t) || (alt && !p.t.includes('何')));
+  let t = parse(text).map(p => (useReading(p) ? p.r : p.t)).join('');
   for (const [latin, katakana] of SPOKEN) t = t.split(latin).join(katakana);
   return t;
 }

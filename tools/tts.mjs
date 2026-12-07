@@ -9,7 +9,7 @@
 //   node tools/tts.mjs s06-24     只重做这一句（包括它的备选说法）
 //   加 --course en                英语课：读 content-en/，存到 audio-en/
 //   node tools/tts.mjs --course en s01-23 s06-02-a1   英语课重做这几段（编号要写全，备选说法写 -a1）
-//   再加 --alt                     用备用写法（it 写成 itt），重做几次还念成字母 I T 时用
+//   再加 --alt                     用备用写法（英语 it 写成 itt；日语汉字词换成注音），重做几次还念错时用
 // 英语课生成后要跑 tools/asr-check.py（语音识别检查），念错的按上面的方法重做。
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, unlinkSync, rmSync } from 'node:fs';
 import { createHash } from 'node:crypto';

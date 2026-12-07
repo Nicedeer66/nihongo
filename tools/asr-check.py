@@ -64,6 +64,19 @@ def reading(text: str) -> str:
         t = "".join(m.reading_form() for m in _tok.tokenize(re.sub(r"[\s?？!！、。,.「」…]", "", text)))
     return re.sub(r"[^ぁ-ゖー]", "", hira(t))
 
+def kanji_number(n: int) -> str:
+    """把阿拉伯数字换成汉字数字（12 → 十二），识别程序常把数字写成阿拉伯数字，换成汉字后分词词典才能标出读音"""
+    d = "〇一二三四五六七八九"
+    if n < 10:
+        return d[n]
+    out = ""
+    for value, unit in ((10000, "万"), (1000, "千"), (100, "百"), (10, "十")):
+        q, n = divmod(n, value)
+        if q:
+            out += ("" if q == 1 and unit != "万" else kanji_number(q)) + unit
+    return out + (d[n] if n else "")
+
+
 UNITS = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
 TENS = "twenty thirty forty fifty sixty seventy eighty ninety".split()
 WORD2NUM = {w: str(i) for i, w in enumerate(UNITS)}
@@ -168,6 +181,12 @@ def main() -> None:
             # 读音一样也算通过（比如识别程序写成了同音的别的汉字）。
             pt = lambda x: re.sub(r"[\s、。，．,.!！?？「」『』（）()・…〜~ー-]", "", x)
             plain_ref = RUBY.sub(r"\1", ref)
+            if pt(plain_ref) == pt(heard) or reading(sudachi_only(plain_ref)) == reading(heard) or reading(ref) == reading(heard):
+                continue
+            # 识别程序把「ワン」当成英语的 one 写成 1，把「十二時」写成 12時：换回来再比一次
+            if "ワン" in plain_ref:
+                heard = re.sub(r"(?<![\d.])1(?![\d.])", "ワン", heard)
+            heard = re.sub(r"\d+", lambda m: kanji_number(int(m.group())), heard)
             if pt(plain_ref) == pt(heard) or reading(sudachi_only(plain_ref)) == reading(heard) or reading(ref) == reading(heard):
                 continue
             a, b = reading(ref), reading(heard)
