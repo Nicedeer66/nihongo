@@ -548,16 +548,16 @@
   "heard": "はい、行きますよ。どうぞ乗ってください。"
  },
  "s03-28": {
-  "hash": "10358a7787d8b880|turbo+pad0.3",
-  "heard": "金隠しはどこでおりますか?"
+  "hash": "f782d8a9bd453cda|turbo+pad0.3",
+  "heard": "金閣事はどこでおりますか"
  },
  "s03-28-a1": {
-  "hash": "dd6621caf551458c|turbo+pad0.3",
-  "heard": "金隠しはどこで降りればいいですか?"
+  "hash": "0c1c7c65ba1e0030|turbo+pad0.3",
+  "heard": "亀角寺はどこで降りればいいですか"
  },
  "s03-29": {
-  "hash": "648ceb2604a127d9|turbo+pad0.3",
-  "heard": "亀角地道で降りてください"
+  "hash": "1f691f8c7056cf77|turbo+pad0.3",
+  "heard": "カネカク自動で降りてください"
  },
  "s03-30": {
   "hash": "93e5e021c719503e|turbo+pad0.3",
@@ -820,8 +820,8 @@
   "heard": "アリペイは使えますか?"
  },
  "s05-13-a1": {
-  "hash": "6160fa67ed0e713b|turbo+pad0.3",
-  "heard": "アリペイで払えますか?アリペイで払えますか?"
+  "hash": "ee4b64e5aa771a06|turbo+pad0.3",
+  "heard": "アリペイで払えますか?"
  },
  "s05-14": {
   "hash": "21c0e5bc107d1893|turbo+pad0.3",
@@ -1544,12 +1544,12 @@
   "heard": "お腹も少し痛いです。"
  },
  "s09-08": {
-  "hash": "f5504384ac118bca|turbo+pad0.3",
-  "heard": "頬薬はありますか?"
+  "hash": "6d6e9d24d9b63886|turbo+pad0.3",
+  "heard": "肺薬はありますか?"
  },
  "s09-08-a1": {
-  "hash": "53b2f4462071d3f4|turbo+pad0.3",
-  "heard": "糞の薬はありますか?"
+  "hash": "91d77862e9c9b751|turbo+pad0.3",
+  "heard": "風邪の薬はありますか?"
  },
  "s09-09": {
   "hash": "7b578c7fd7829b21|turbo+pad0.3",
@@ -2124,11 +2124,11 @@
   "heard": "週末は混むので予約しておくと安心ですよ"
  },
  "s12-30": {
-  "hash": "2c0cf383932537a9|turbo+pad0.3",
-  "heard": "じゃあ白川号に一泊しようと思います"
+  "hash": "a067dea544c4338c|turbo+pad0.3",
+  "heard": "じゃあ、白川豪に一泊しようと思います。"
  },
  "s12-30-a1": {
-  "hash": "0927743e232e4eef|turbo+pad0.3",
+  "hash": "f4dba5b3dad7717d|turbo+pad0.3",
   "heard": "じゃあ、白川号に一泊します。"
  },
  "s13-01": {
@@ -2224,8 +2224,8 @@
   "heard": "初期費用はいくらぐらいですか?"
  },
  "s13-17": {
-  "hash": "2fa2fb57064776e3|turbo+pad0.3",
-  "heard": "こちらが見積もりです資金、零金、周回手数料などが含まれています"
+  "hash": "5ed081af77a16efd|turbo+pad0.3",
+  "heard": "こちらが見積もりです資金、霊金、仲介手数料などが含まれています"
  },
  "s13-18": {
   "hash": "bfe893aa8e747eb9|turbo+pad0.3",
@@ -3000,12 +3000,12 @@
   "heard": "いいなあ、並んだ?"
  },
  "s18-10": {
-  "hash": "768ae3d5413a7cd3|turbo+pad0.3",
-  "heard": "うん、30分くらい並んだよ。"
+  "hash": "d8229ff7eae21110|turbo+pad0.3",
+  "heard": "うん、30分くらい並んだよ"
  },
  "s18-10-a1": {
-  "hash": "04fa5356a67b382e|turbo+pad0.3",
-  "heard": "うん。30分くらい待ったよ。"
+  "hash": "78dbaf1b26300929|turbo+pad0.3",
+  "heard": "うん、30分くらい待ったよ"
  },
  "s18-11": {
   "hash": "b548fb97d1304010|turbo+pad0.3",
