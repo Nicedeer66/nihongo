@@ -1,0 +1,1826 @@
+{
+ "s01-01": {
+  "hash": "5c0fc989952fb304|small+pad0.3",
+  "heard": "おはようございます"
+ },
+ "s01-02": {
+  "hash": "f1eb3c921c1091a1|small+pad0.3",
+  "heard": "こんにちわ"
+ },
+ "s01-03": {
+  "hash": "3f81667bdf85bc89|small+pad0.3",
+  "heard": "こんばんは"
+ },
+ "s01-04": {
+  "hash": "e322ac265ef6f31a|small+pad0.3",
+  "heard": "はじめまして、よろしくお願いします。"
+ },
+ "s01-05": {
+  "hash": "f88773d8fa7cfa42|small+pad0.3",
+  "heard": "こちらこそよろしくお願いします"
+ },
+ "s01-06": {
+  "hash": "de03ffa8b5db98d4|small+pad0.3",
+  "heard": "ありがとうございます。"
+ },
+ "s01-06-a1": {
+  "hash": "16f3b9882a54f294|small+pad0.3",
+  "heard": "どうもありがとうございます。"
+ },
+ "s01-07": {
+  "hash": "17ac5e8c544ca26b|small+pad0.3",
+  "heard": "助かりました。"
+ },
+ "s01-08": {
+  "hash": "f426dc93bde1f16e|small+pad0.3",
+  "heard": "いいえ、どういたしまして"
+ },
+ "s01-09": {
+  "hash": "869619d73025350d|small+pad0.3",
+  "heard": "あっ、ごめんなさい。"
+ },
+ "s01-09-a1": {
+  "hash": "528c9167997c4ea0|small+pad0.3",
+  "heard": "ごめんなさい"
+ },
+ "s01-09-a2": {
+  "hash": "6da3877ea3ac1ed8|small+pad0.3",
+  "heard": "あ、すみません"
+ },
+ "s01-10": {
+  "hash": "622f36c51c61505e|small+pad0.3",
+  "heard": "いえいえ、気にしないでください。"
+ },
+ "s01-11": {
+  "hash": "cd4a4726639262ca|small+pad0.3",
+  "heard": "すみません、わかりません"
+ },
+ "s01-12": {
+  "hash": "279dde0fc9aee65c|small+pad0.3",
+  "heard": "もう一度お願いします。"
+ },
+ "s01-12-a1": {
+  "hash": "7e4641685498f9a2|small+pad0.3",
+  "heard": "もう一度言ってください。"
+ },
+ "s01-12-a2": {
+  "hash": "372489b77dc50714|small+pad0.3",
+  "heard": "もう一回お願いします"
+ },
+ "s01-13": {
+  "hash": "90b49d78caa207ad|small+pad0.3",
+  "heard": "ゆっくり話してください。"
+ },
+ "s01-13-a1": {
+  "hash": "c3fda2ded5a0fee0|small+pad0.3",
+  "heard": "もう少しゆっくり話してください"
+ },
+ "s01-13-a2": {
+  "hash": "59813906ca76e83f|small+pad0.3",
+  "heard": "ゆっくりお願いします"
+ },
+ "s01-14": {
+  "hash": "8fc909f298183ea3|small+pad0.3",
+  "heard": "日本語があまり分かりません。"
+ },
+ "s01-14-a1": {
+  "hash": "63a60b85f8900511|small+pad0.3",
+  "heard": "日本語はあまり分かりません。"
+ },
+ "s01-14-a2": {
+  "hash": "93805bc65c7bb9ce|small+pad0.3",
+  "heard": "日本語はあまりできません。"
+ },
+ "s01-15": {
+  "hash": "5e097d1dd5eb2fd7|small+pad0.3",
+  "heard": "英語は話せますか"
+ },
+ "s01-15-a1": {
+  "hash": "7800daad38618c5b|small+pad0.3",
+  "heard": "英語が話せますか?"
+ },
+ "s01-15-a2": {
+  "hash": "87791c58a09f419b|small+pad0.3",
+  "heard": "英語はできますか?"
+ },
+ "s01-16": {
+  "hash": "95a0c1c366318d2d|small+pad0.3",
+  "heard": "はい、そうです"
+ },
+ "s01-17": {
+  "hash": "5ecc9aea7841e707|small+pad0.3",
+  "heard": "いいえ、違います"
+ },
+ "s01-18": {
+  "hash": "7a4967d1dd6a747d|small+pad0.3",
+  "heard": "はい、お願いします"
+ },
+ "s01-19": {
+  "hash": "a03fde7f1fa392e0|small+pad0.3",
+  "heard": "いいえ、大丈夫です。"
+ },
+ "s01-19-a1": {
+  "hash": "cc433c438477f4ce|small+pad0.3",
+  "heard": "いえ、大丈夫です"
+ },
+ "s01-20": {
+  "hash": "7c7006eb136eb721|small+pad0.3",
+  "heard": "結構です"
+ },
+ "s01-20-a1": {
+  "hash": "c455b33a43a99df0|small+pad0.3",
+  "heard": "いいえ、結構です。"
+ },
+ "s01-21": {
+  "hash": "d8162ea04f6c2470|small+pad0.3",
+  "heard": "あの…すみません"
+ },
+ "s01-21-a1": {
+  "hash": "e7f7ef8fd40f622b|small+pad0.3",
+  "heard": "すみません"
+ },
+ "s01-22": {
+  "hash": "47adf3b2b1ea4f00|small+pad0.3",
+  "heard": "ちょっと聞いてもいいですか?"
+ },
+ "s01-22-a1": {
+  "hash": "60cddd41c0b2d400|small+pad0.3",
+  "heard": "ちょっとお聞きしてもいいですか?"
+ },
+ "s01-23": {
+  "hash": "2e11d5e611a76e10|small+pad0.3",
+  "heard": "はい、どうぞ"
+ },
+ "s01-24": {
+  "hash": "14f5a89f494ac377|small+pad0.3",
+  "heard": "ちょっと待ってください"
+ },
+ "s01-24-a1": {
+  "hash": "a9c559bc8f18652e|small+pad0.3",
+  "heard": "少し待ってください。"
+ },
+ "s01-25": {
+  "hash": "837e9d830c6e2f30|small+pad0.3",
+  "heard": "ちょっと手伝ってください"
+ },
+ "s01-25-a1": {
+  "hash": "76125726dd6f9cf5|small+pad0.3",
+  "heard": "ちょっと手伝ってもらえますか?"
+ },
+ "s01-26": {
+  "hash": "89fe1466869f9836|small+pad0.3",
+  "heard": "いただきます"
+ },
+ "s01-27": {
+  "hash": "48ed7565535cb217|small+pad0.3",
+  "heard": "ごちそうさまでした"
+ },
+ "s01-28": {
+  "hash": "aea238eec31a7364|small+pad0.3",
+  "heard": "お疲れ様でした。"
+ },
+ "s01-29": {
+  "hash": "95e1f2e0b7225b09|small+pad0.3",
+  "heard": "失礼します"
+ },
+ "s01-30": {
+  "hash": "305ff73c79b91d9c|small+pad0.3",
+  "heard": "さようなら。お元気で。"
+ },
+ "s02-01": {
+  "hash": "b2408636302b923a|small+pad0.3",
+  "heard": "入国の目的は何ですか?"
+ },
+ "s02-02": {
+  "hash": "7a417ca7a8c78d65|small+pad0.3",
+  "heard": "観光です。"
+ },
+ "s02-02-a1": {
+  "hash": "795c1dd416103454|small+pad0.3",
+  "heard": "観光できました。"
+ },
+ "s02-03": {
+  "hash": "9a9e5af2a7ac7d74|small+pad0.3",
+  "heard": "何日間経済しますか?"
+ },
+ "s02-04": {
+  "hash": "8452e96e269b84c1|small+pad0.3",
+  "heard": "5日間です"
+ },
+ "s02-05": {
+  "hash": "f655204583b0ca74|small+pad0.3",
+  "heard": "新宿のホテルに止まります"
+ },
+ "s02-05-a1": {
+  "hash": "fd44c544e2338804|small+pad0.3",
+  "heard": "新宿のホテルです"
+ },
+ "s02-06": {
+  "hash": "4ab41ef501396bba|small+pad0.3",
+  "heard": "すみません。荷物が出てきません。"
+ },
+ "s02-06-a1": {
+  "hash": "bf91d311e084b028|small+pad0.3",
+  "heard": "すみません荷物が出てこないんですが"
+ },
+ "s02-07": {
+  "hash": "fd84d79aa2ed2ab3|small+pad0.3",
+  "heard": "どのようなお荷物ですか"
+ },
+ "s02-08": {
+  "hash": "a5f06abd610c12bc|small+pad0.3",
+  "heard": "黒いスーツケースです"
+ },
+ "s02-09": {
+  "hash": "35bd7fc6d6fe05d9|small+pad0.3",
+  "heard": "深刻するものはありますか?"
+ },
+ "s02-10": {
+  "hash": "1cd3cd06da6c1634|small+pad0.3",
+  "heard": "深刻するものはありません"
+ },
+ "s02-10-a1": {
+  "hash": "17da86c395e7610f|small+pad0.3",
+  "heard": "特にありません。"
+ },
+ "s02-10-a2": {
+  "hash": "d82ac1369dc94c40|small+pad0.3",
+  "heard": "いえ、ありません"
+ },
+ "s02-11": {
+  "hash": "f501e4f4e7b64da7|small+pad0.3",
+  "heard": "両側はどこでできますか?"
+ },
+ "s02-11-a1": {
+  "hash": "bf565db8c4c20b16|small+pad0.3",
+  "heard": "両外称はどこですか?"
+ },
+ "s02-12": {
+  "hash": "6be76a2975f31ca2|small+pad0.3",
+  "heard": "日本円に了解したいです。"
+ },
+ "s02-12-a1": {
+  "hash": "bfb6c0ad211dc07d|small+pad0.3",
+  "heard": "日本円に了解したいんですが"
+ },
+ "s02-13": {
+  "hash": "225dcd4dd0a15c50|small+pad0.3",
+  "heard": "3万円でございます。ご確認ください。"
+ },
+ "s02-14": {
+  "hash": "2907e35ca35792e0|small+pad0.3",
+  "heard": "この近くにATMはありますか?"
+ },
+ "s02-14-a1": {
+  "hash": "cc7852d624d76257|small+pad0.3",
+  "heard": "近くにATMはありますか?"
+ },
+ "s02-15": {
+  "hash": "e840c2e334d2f6cb|small+pad0.3",
+  "heard": "海外のカードは使えますか?"
+ },
+ "s02-15-a1": {
+  "hash": "7f45ce3087bc1fdb|small+pad0.3",
+  "heard": "外国のカードは使えますか?"
+ },
+ "s02-16": {
+  "hash": "7294c4b52aef8f4e|small+pad0.3",
+  "heard": "追加を1枚ください"
+ },
+ "s02-16-a1": {
+  "hash": "cf96aee6a844b89f|small+pad0.3",
+  "heard": "追加を1枚お願いします。"
+ },
+ "s02-17": {
+  "hash": "7188d0a307587df5|small+pad0.3",
+  "heard": "いくらチャージしますか?"
+ },
+ "s02-18": {
+  "hash": "455a2070843302ad|small+pad0.3",
+  "heard": "成田エクスプレスのキップを買いたいんですが"
+ },
+ "s02-18-a1": {
+  "hash": "4fa2af0f1d07ca73|small+pad0.3",
+  "heard": "成りたいクスプレスのキップを変えたいです。"
+ },
+ "s02-18-a2": {
+  "hash": "bf1cb5897881eeda|small+pad0.3",
+  "heard": "サリタイクスプレスのキップを下さい。"
+ },
+ "s02-19": {
+  "hash": "d048433a235dcc05|small+pad0.3",
+  "heard": "どちらの駅までですか?"
+ },
+ "s02-20": {
+  "hash": "12b98e55998fa865|small+pad0.3",
+  "heard": "新宿まで1枚お願いします"
+ },
+ "s02-20-a1": {
+  "hash": "44644878c4aa2ffa|small+pad0.3",
+  "heard": "新宿まで大人1枚お願いします"
+ },
+ "s02-20-a2": {
+  "hash": "46585b4896ecfd0e|small+pad0.3",
+  "heard": "新宿まで1枚ください。"
+ },
+ "s02-21": {
+  "hash": "6c9dca14055c54a7|small+pad0.3",
+  "heard": "JRの乗り場はどこですか?"
+ },
+ "s02-21-a1": {
+  "hash": "04320763bb0d8fec|small+pad0.3",
+  "heard": "JRの乗り場はどちらですか?"
+ },
+ "s02-22": {
+  "hash": "cf3abac5b2654187|small+pad0.3",
+  "heard": "近い一階です。あちらのエスカレータをご利用ください。"
+ },
+ "s02-23": {
+  "hash": "589b1126c55f4a6c|small+pad0.3",
+  "heard": "なりたいクスプレスは何番線ですか?"
+ },
+ "s02-23-a1": {
+  "hash": "1a3f2991c2d0255c|small+pad0.3",
+  "heard": "成りたエクスプレスは何番ホームですか"
+ },
+ "s02-24": {
+  "hash": "60582d8611c3020b|small+pad0.3",
+  "heard": "新宿までどのくらいかかりますか"
+ },
+ "s02-24-a1": {
+  "hash": "2a7a050eb3a58ecb|small+pad0.3",
+  "heard": "新宿までどれくらいかかりますか?"
+ },
+ "s02-24-a2": {
+  "hash": "064e20599c974b1e|small+pad0.3",
+  "heard": "新宿まで何分くらいかかりますか?"
+ },
+ "s02-25": {
+  "hash": "47a5bc5e8b207484|small+pad0.3",
+  "heard": "1時間半ぐらいです"
+ },
+ "s02-26": {
+  "hash": "cc8f76899a2f1ee7|small+pad0.3",
+  "heard": "おあづけのお荷物はございますか?"
+ },
+ "s02-27": {
+  "hash": "d2951a0026fbfe1e|small+pad0.3",
+  "heard": "荷物を1つ預けます"
+ },
+ "s02-27-a1": {
+  "hash": "232b7a1d16acf1a1|small+pad0.3",
+  "heard": "預ける荷物は一つです"
+ },
+ "s02-28": {
+  "hash": "f3c10b757f08329c|small+pad0.3",
+  "heard": "窓側の席をお願いします。"
+ },
+ "s02-28-a1": {
+  "hash": "7c54099e2467cf20|small+pad0.3",
+  "heard": "窓側でお願いします。"
+ },
+ "s02-28-a2": {
+  "hash": "89cb218663362585|small+pad0.3",
+  "heard": "窓側の席がいいです"
+ },
+ "s02-29": {
+  "hash": "4da8aaf4f36a1cd7|small+pad0.3",
+  "heard": "登場校は何番ですか?"
+ },
+ "s02-29-a1": {
+  "hash": "1fee428a71c6388a|small+pad0.3",
+  "heard": "ゲートは何番ですか?"
+ },
+ "s02-30": {
+  "hash": "85004d83ac2136b0|small+pad0.3",
+  "heard": "パソコンはカバンから出してください"
+ },
+ "s03-01": {
+  "hash": "1e730517ecf81ddc|small+pad0.3",
+  "heard": "上のまでいくらですか?"
+ },
+ "s03-01-a1": {
+  "hash": "0b3e070273c701c0|small+pad0.3",
+  "heard": "上のまではいくらですか?"
+ },
+ "s03-02": {
+  "hash": "b2d9dad7dc63d6bd|small+pad0.3",
+  "heard": "京都までのキップを2枚ください"
+ },
+ "s03-02-a1": {
+  "hash": "b3d3c13d4d354979|small+pad0.3",
+  "heard": "京都まで大人に舞いお願いします。"
+ },
+ "s03-03": {
+  "hash": "22151ece0a522ca5|small+pad0.3",
+  "heard": "指定席と自由席どちらになさいますか"
+ },
+ "s03-04": {
+  "hash": "c08d2b8a69bbe702|small+pad0.3",
+  "heard": "指定席でお願いします。"
+ },
+ "s03-04-a1": {
+  "hash": "c0d2ef11e36f1fd5|small+pad0.3",
+  "heard": "指定席をお願いします。"
+ },
+ "s03-05": {
+  "hash": "288faebdcbf9805b|small+pad0.3",
+  "heard": "このカードにチャージしたいんですが"
+ },
+ "s03-05-a1": {
+  "hash": "495247564bcc0214|small+pad0.3",
+  "heard": "このカードにチャージをお願いします"
+ },
+ "s03-06": {
+  "hash": "0bb6d578f5e374d3|small+pad0.3",
+  "heard": "渋谷は何番線ですか?"
+ },
+ "s03-07": {
+  "hash": "753ba42a06350b5d|small+pad0.3",
+  "heard": "渋谷方面は2番線です"
+ },
+ "s03-08": {
+  "hash": "85c3916197c5b00a|small+pad0.3",
+  "heard": "まもなく2番線に電車が参ります。"
+ },
+ "s03-09": {
+  "hash": "d83b4cfaf8ed76b4|small+pad0.3",
+  "heard": "この電車は渋谷に止まりますか?"
+ },
+ "s03-10": {
+  "hash": "a5f30dd7ab8b38b6|small+pad0.3",
+  "heard": "次の電車は何時ですか?"
+ },
+ "s03-10-a1": {
+  "hash": "5dc18f51d41c252a|small+pad0.3",
+  "heard": "次の電車は何時に来ますか?"
+ },
+ "s03-11": {
+  "hash": "3e175ee2cc522fba|small+pad0.3",
+  "heard": "浅草はどこで乗り換えますか?"
+ },
+ "s03-11-a1": {
+  "hash": "4509a072fc4e8602|small+pad0.3",
+  "heard": "浅草はどこで乗り換えればいいですか"
+ },
+ "s03-12": {
+  "hash": "a5c141fe349dea1a|small+pad0.3",
+  "heard": "ウェーノで銀座線に乗り換えてください。"
+ },
+ "s03-13": {
+  "hash": "2467c3fb91bd22bc|small+pad0.3",
+  "heard": "浅草まであと何駅ですか"
+ },
+ "s03-14": {
+  "hash": "34d8da353171a06a|small+pad0.3",
+  "heard": "カミナリモンは何番出口ですか"
+ },
+ "s03-14-a1": {
+  "hash": "a69e7ff970506a10|small+pad0.3",
+  "heard": "雷門は何番の出口ですか?"
+ },
+ "s03-15": {
+  "hash": "1889e06cf48d96d9|small+pad0.3",
+  "heard": "一番出口です。改札を出てすぐです。"
+ },
+ "s03-16": {
+  "hash": "ec45de1648346f23|small+pad0.3",
+  "heard": "すみません、清水寺に行きたいんですが"
+ },
+ "s03-16-a1": {
+  "hash": "d0c2aae6756625f2|small+pad0.3",
+  "heard": "すみません 清水寺に行きたいんですけど"
+ },
+ "s03-17": {
+  "hash": "39981b4ea317d1bd|small+pad0.3",
+  "heard": "この道を真っ直ぐ行って2つ目の信号を右に曲がってください"
+ },
+ "s03-18": {
+  "hash": "7206e5ca3dbf5c58|small+pad0.3",
+  "heard": "ここから遠いですか?"
+ },
+ "s03-19": {
+  "hash": "a77978b580d8af15|small+pad0.3",
+  "heard": "バルイってどのくらいかかりますか?"
+ },
+ "s03-19-a1": {
+  "hash": "c37bf5549febf79c|small+pad0.3",
+  "heard": "歩いて何分ぐらいですか"
+ },
+ "s03-20": {
+  "hash": "c7459f26f6c0486e|small+pad0.3",
+  "heard": "そんなに遠くないですよ十分ぐらいです"
+ },
+ "s03-21": {
+  "hash": "ea5f6f720c3ae273|small+pad0.3",
+  "heard": "どちらまでですか?"
+ },
+ "s03-22": {
+  "hash": "a8569ef1efd0d852|small+pad0.3",
+  "heard": "この住所までお願いします"
+ },
+ "s03-23": {
+  "hash": "e64539e892411716|small+pad0.3",
+  "heard": "いくらぐらいかかりますか?"
+ },
+ "s03-23-a1": {
+  "hash": "5cb6b65b8e9a6161|small+pad0.3",
+  "heard": "だいたい、いくらですか?"
+ },
+ "s03-24": {
+  "hash": "36d99d6559d5cf4c|small+pad0.3",
+  "heard": "ここで止めてください"
+ },
+ "s03-25": {
+  "hash": "3bd023bba031c4ce|small+pad0.3",
+  "heard": "2300円になります"
+ },
+ "s03-26": {
+  "hash": "1670b1f1a4d66a83|small+pad0.3",
+  "heard": "このバスは近隔時に行きますか?"
+ },
+ "s03-26-a1": {
+  "hash": "9432dd953d47fede|small+pad0.3",
+  "heard": "このバスは近隔時へ行きますか?"
+ },
+ "s03-27": {
+  "hash": "eb62cb0c163b3684|small+pad0.3",
+  "heard": "はい、行きますよ。どうぞ乗ってください。"
+ },
+ "s03-28": {
+  "hash": "32e301826ab24a74|small+pad0.3",
+  "heard": "ため確実はどこでおりますか?"
+ },
+ "s03-28-a1": {
+  "hash": "6c91cb1250d3dfc4|small+pad0.3",
+  "heard": "近隔時はどこで降りればいいですか"
+ },
+ "s03-29": {
+  "hash": "651431c325fde79d|small+pad0.3",
+  "heard": "金額自動で降りてください"
+ },
+ "s03-30": {
+  "hash": "e7906406e454ad39|small+pad0.3",
+  "heard": "お金は降りる時に払いますか?"
+ },
+ "s04-01": {
+  "hash": "a49d18c78b316b23|small+pad0.3",
+  "heard": "チェックインをお願いします。"
+ },
+ "s04-02": {
+  "hash": "2615143ff74e43ab|small+pad0.3",
+  "heard": "予約している1です。"
+ },
+ "s04-02-a1": {
+  "hash": "a217187965dff420|small+pad0.3",
+  "heard": "1で予約しています。"
+ },
+ "s04-03": {
+  "hash": "ebb898da28d9961a|small+pad0.3",
+  "heard": "本日から2拍の後予約ですね。"
+ },
+ "s04-04": {
+  "hash": "b0f4be2db2e915c4|small+pad0.3",
+  "heard": "はい、ニーハクです"
+ },
+ "s04-05": {
+  "hash": "39e7965730ccdf8a|small+pad0.3",
+  "heard": "パスポートを拝見してもよろしいでしょうか。"
+ },
+ "s04-06": {
+  "hash": "ac7d938f9ad91c81|small+pad0.3",
+  "heard": "朝食は何時からですか?"
+ },
+ "s04-07": {
+  "hash": "eba6eb2d79c7860b|small+pad0.3",
+  "heard": "6時半から9時まででございます。"
+ },
+ "s04-08": {
+  "hash": "5363921080012770|small+pad0.3",
+  "heard": "朝食はどこですか?"
+ },
+ "s04-08-a1": {
+  "hash": "5363810d9f7238f8|small+pad0.3",
+  "heard": "朝食の会場はどこですか?"
+ },
+ "s04-09": {
+  "hash": "0cdd3075610c4f90|small+pad0.3",
+  "heard": "UiFiのパスワードを教えてください。"
+ },
+ "s04-09-a1": {
+  "hash": "e98541fc20ee828f|small+pad0.3",
+  "heard": "Wi-Fiのパスワードは何ですか?"
+ },
+ "s04-10": {
+  "hash": "7ef34267b62e3c0d|small+pad0.3",
+  "heard": "大浴場はありますか?"
+ },
+ "s04-11": {
+  "hash": "55a5c5582a2df599|small+pad0.3",
+  "heard": "305号室ですが、エアコンがつきません。"
+ },
+ "s04-11-a1": {
+  "hash": "4abe46551a906725|small+pad0.3",
+  "heard": "305号室ですがエアコンが動きません"
+ },
+ "s04-12": {
+  "hash": "ef70b9af3a133c71|small+pad0.3",
+  "heard": "よ申し訳ございません。すぐにかかりのものが伺います。"
+ },
+ "s04-13": {
+  "hash": "b96437f83581e257|small+pad0.3",
+  "heard": "お湯が出ないんですが"
+ },
+ "s04-13-a1": {
+  "hash": "e3ed41f8b58b5ecd|small+pad0.3",
+  "heard": "お湯が出ません。"
+ },
+ "s04-14": {
+  "hash": "c8a1df43c9977fd1|small+pad0.3",
+  "heard": "タオルをもう一枚もらえますか?"
+ },
+ "s04-14-a1": {
+  "hash": "0e618c32b093f7ca|small+pad0.3",
+  "heard": "タオルをもう一枚ください。"
+ },
+ "s04-15": {
+  "hash": "a1b8cda54f261bdb|small+pad0.3",
+  "heard": "部屋の鍵が開きません。"
+ },
+ "s04-15-a1": {
+  "hash": "2d4f37a6745416be|small+pad0.3",
+  "heard": "部屋の鍵が開かないんですが"
+ },
+ "s04-16": {
+  "hash": "4d53bedfda3c8f21|small+pad0.3",
+  "heard": "チェックアウトの後、荷物を預けられますか?"
+ },
+ "s04-16-a1": {
+  "hash": "a0fe9defd159fe47|small+pad0.3",
+  "heard": "チェックアウトの後、荷物を預かってもらいますか?"
+ },
+ "s04-17": {
+  "hash": "bb5228bc19808f24|small+pad0.3",
+  "heard": "はい、お預かりします。 何時頃を戻りになりますか?"
+ },
+ "s04-18": {
+  "hash": "69a37a5a6d8a72b6|small+pad0.3",
+  "heard": "3時ごろ取りにきます"
+ },
+ "s04-18-a1": {
+  "hash": "5f6f19b30b8a8652|small+pad0.3",
+  "heard": "3時ごろ戻ります。"
+ },
+ "s04-19": {
+  "hash": "5e389f0b49285619|small+pad0.3",
+  "heard": "タクシーを読んでもらえますか?"
+ },
+ "s04-19-a1": {
+  "hash": "63579282d0a94fcd|small+pad0.3",
+  "heard": "タクシーを読んでください。"
+ },
+ "s04-20": {
+  "hash": "172ee4c1cf3bd7c0|small+pad0.3",
+  "heard": "かしこまりました。ごふほどでまいります。"
+ },
+ "s04-21": {
+  "hash": "f708b6e1b1622379|small+pad0.3",
+  "heard": "早めにチェックインできますか?"
+ },
+ "s04-21-a1": {
+  "hash": "988b55ac6dea1d7e|small+pad0.3",
+  "heard": "アーリーチェックインはできますか?"
+ },
+ "s04-22": {
+  "hash": "93d1f735bf2f0de1|small+pad0.3",
+  "heard": "恐れ入りますが、チェックインは午後3時からとなっております"
+ },
+ "s04-23": {
+  "hash": "135039a09228923f|small+pad0.3",
+  "heard": "部屋を変えてもらいますか?"
+ },
+ "s04-23-a1": {
+  "hash": "d1d63bca93185f95|small+pad0.3",
+  "heard": "部屋を変えたいんですが"
+ },
+ "s04-24": {
+  "hash": "651156e773e356f8|small+pad0.3",
+  "heard": "もう一泊したいんですが"
+ },
+ "s04-24-a1": {
+  "hash": "646678b71b08dfd3|small+pad0.3",
+  "heard": "もう一泊できますか?"
+ },
+ "s04-25": {
+  "hash": "138f4305440ee60c|small+pad0.3",
+  "heard": "安いってきてにーまん、とくざいまーす。"
+ },
+ "s04-26": {
+  "hash": "aadf0e963d9ff967|small+pad0.3",
+  "heard": "チェックアウトをお願いします。"
+ },
+ "s04-27": {
+  "hash": "e42f498b8303c44e|small+pad0.3",
+  "heard": "追加料金はありますか?"
+ },
+ "s04-27-a1": {
+  "hash": "d1df290aa160d70f|small+pad0.3",
+  "heard": "追加料金はかかりますか?"
+ },
+ "s04-28": {
+  "hash": "811337240f385a63|small+pad0.3",
+  "heard": "ついか料金は宿泊税だけでございます。"
+ },
+ "s04-29": {
+  "hash": "08c59f9d4c27e949|small+pad0.3",
+  "heard": "領収書をください"
+ },
+ "s04-29-a1": {
+  "hash": "d4e72af3212a7b8e|small+pad0.3",
+  "heard": "領収書をお願いします"
+ },
+ "s04-30": {
+  "hash": "396b234165eb757c|small+pad0.3",
+  "heard": "こちら、領収書でございます。ご利用ありがとうございました。"
+ },
+ "s05-01": {
+  "hash": "99bc1ed49fee6e02|small+pad0.3",
+  "heard": "すいません。傘はありますか。"
+ },
+ "s05-02": {
+  "hash": "b53e9e61d6c5c3b7|small+pad0.3",
+  "heard": "はい。入口の横にございます。"
+ },
+ "s05-03": {
+  "hash": "4b363d08b77018c1|small+pad0.3",
+  "heard": "電池はどこですか?"
+ },
+ "s05-03-a1": {
+  "hash": "821c7da8fd036b34|small+pad0.3",
+  "heard": "電池はどこにありますか?"
+ },
+ "s05-04": {
+  "hash": "0617958135923036|small+pad0.3",
+  "heard": "ご案内します。こちらへどうぞ。"
+ },
+ "s05-05": {
+  "hash": "b298ec9e56831111|small+pad0.3",
+  "heard": "充電器を探しているんですが"
+ },
+ "s05-05-a1": {
+  "hash": "7a006c5eb53f3d44|small+pad0.3",
+  "heard": "充電器を探しています"
+ },
+ "s05-06": {
+  "hash": "8265820a6f8e3c34|small+pad0.3",
+  "heard": "袋はご利用ですか?"
+ },
+ "s05-07": {
+  "hash": "42ab6c6f5db290e1|small+pad0.3",
+  "heard": "袋は大丈夫です。"
+ },
+ "s05-07-a1": {
+  "hash": "36bcbcd07aa0241b|small+pad0.3",
+  "heard": "袋入りません。"
+ },
+ "s05-07-a2": {
+  "hash": "2f00b632f99b2742|small+pad0.3",
+  "heard": "袋はいらないです。"
+ },
+ "s05-08": {
+  "hash": "e5d8caf99cec99a9|small+pad0.3",
+  "heard": "お弁当は温めますか?"
+ },
+ "s05-09": {
+  "hash": "bce5a19c0ed0477e|small+pad0.3",
+  "heard": "はい、温めてください"
+ },
+ "s05-10": {
+  "hash": "c4f5e96ca12bffcf|small+pad0.3",
+  "heard": "用端はお付きしますか?"
+ },
+ "s05-11": {
+  "hash": "8a86c33b532fbf20|small+pad0.3",
+  "heard": "相当カードはお持ちですか"
+ },
+ "s05-12": {
+  "hash": "f0ec4d07c71a4999|small+pad0.3",
+  "heard": "いいえ、持っていません。"
+ },
+ "s05-12-a1": {
+  "hash": "ef9bb72072d6e655|small+pad0.3",
+  "heard": "いいえ、ないです。"
+ },
+ "s05-12-a2": {
+  "hash": "d51fa3f171f414d3|small+pad0.3",
+  "heard": "いいえ、ありません"
+ },
+ "s05-13": {
+  "hash": "19932e9fcd0277f7|small+pad0.3",
+  "heard": "アリペイは使えますか?"
+ },
+ "s05-13-a1": {
+  "hash": "f777a9fc4a976818|small+pad0.3",
+  "heard": "アリペイで払いますか?"
+ },
+ "s05-14": {
+  "hash": "21c0e5bc107d1893|small+pad0.3",
+  "heard": "じゃあ、スイカでお願いします。"
+ },
+ "s05-14-a1": {
+  "hash": "2070bd1e029a930b|small+pad0.3",
+  "heard": "じゃあ、スイカで払います"
+ },
+ "s05-15": {
+  "hash": "6371413c2a7a1b67|small+pad0.3",
+  "heard": "デシートは語彙利用ですか?"
+ },
+ "s05-16": {
+  "hash": "db5e1f2df4ca79f8|small+pad0.3",
+  "heard": "すみませんトイレを借りてもいいですか"
+ },
+ "s05-16-a1": {
+  "hash": "7f610e259dcac904|small+pad0.3",
+  "heard": "すみませんトイレをお借りしてもいいですか"
+ },
+ "s05-17": {
+  "hash": "73dd39286ddd5a61|small+pad0.3",
+  "heard": "はいどうぞ奥の右側です"
+ },
+ "s05-18": {
+  "hash": "c7c161604dbed302|small+pad0.3",
+  "heard": "お湯を入れたいんですが"
+ },
+ "s05-18-a1": {
+  "hash": "fbdb1af857907b94|small+pad0.3",
+  "heard": "お湯を入れたいんですけど"
+ },
+ "s05-19": {
+  "hash": "7db03fbf7fc35f61|small+pad0.3",
+  "heard": "店内にATMはありますか?"
+ },
+ "s05-20": {
+  "hash": "df96ef0ce9637dd9|small+pad0.3",
+  "heard": "ここで食べてもいいですか?"
+ },
+ "s05-20-a1": {
+  "hash": "c25d6820c5e05681|small+pad0.3",
+  "heard": "店内で食べてもいいですか?"
+ },
+ "s05-21": {
+  "hash": "7d56f6117873bffb|small+pad0.3",
+  "heard": "よろしければご視聴いかがですか"
+ },
+ "s05-22": {
+  "hash": "50f5dd2e5e156805|small+pad0.3",
+  "heard": "これは一ついくらですか?"
+ },
+ "s05-22-a1": {
+  "hash": "63cfdecb249fad7f|small+pad0.3",
+  "heard": "これは1個いくらですか?"
+ },
+ "s05-23": {
+  "hash": "523a36705e567f90|small+pad0.3",
+  "heard": "1つ、398円です。"
+ },
+ "s05-24": {
+  "hash": "4a0f2181a45d2a22|small+pad0.3",
+  "heard": "もう少し小さいパックはありますか?"
+ },
+ "s05-24-a1": {
+  "hash": "7836d54676293d9e|small+pad0.3",
+  "heard": "もう少し小さいのはありますか"
+ },
+ "s05-25": {
+  "hash": "26854b6b24303cb8|small+pad0.3",
+  "heard": "これも割引になりますか?"
+ },
+ "s05-25-a1": {
+  "hash": "710ffccf96feaad9|small+pad0.3",
+  "heard": "これも安くなりますか?"
+ },
+ "s05-26": {
+  "hash": "08fcc4458a2eb0db|small+pad0.3",
+  "heard": "すみませんこれは何ですか"
+ },
+ "s05-27": {
+  "hash": "864b22bc5bd6eb96|small+pad0.3",
+  "heard": "こちらは肉マンです。豚肉が入っています。"
+ },
+ "s05-28": {
+  "hash": "889a85c2eefe2a29|small+pad0.3",
+  "heard": "どれが美味しいですか?"
+ },
+ "s05-28-a1": {
+  "hash": "4859807b200f962d|small+pad0.3",
+  "heard": "どれが一番美味しいですか?"
+ },
+ "s05-29": {
+  "hash": "98a995f03d2822e5|small+pad0.3",
+  "heard": "こちらのカラー揚げが一番人気です"
+ },
+ "s05-30": {
+  "hash": "09660fdd7f6ecc30|small+pad0.3",
+  "heard": "それを一つとアイスコーヒーをください。"
+ },
+ "s05-30-a1": {
+  "hash": "b6742b4db9284522|small+pad0.3",
+  "heard": "それを一つとアイスコーヒーをお願いします。"
+ },
+ "s06-01": {
+  "hash": "77866b48eff306a9|small+pad0.3",
+  "heard": "いらっしゃいませ何名様ですか"
+ },
+ "s06-02": {
+  "hash": "c407f2185687081c|small+pad0.3",
+  "heard": "2人です"
+ },
+ "s06-02-a1": {
+  "hash": "0c9d82786fd6bb9a|small+pad0.3",
+  "heard": "2名です"
+ },
+ "s06-03": {
+  "hash": "ae1d3ab21ebbdf41|small+pad0.3",
+  "heard": "席は開いていますか?"
+ },
+ "s06-03-a1": {
+  "hash": "3e6c0f0769394aff|small+pad0.3",
+  "heard": "相手いる席はありますか?"
+ },
+ "s06-04": {
+  "hash": "8bcc1a04dad4d126|small+pad0.3",
+  "heard": "申し訳ございません。ただいま満席でございます。"
+ },
+ "s06-05": {
+  "hash": "f710ae879c6e7a41|small+pad0.3",
+  "heard": "どのくらい待ちますか?"
+ },
+ "s06-05-a1": {
+  "hash": "032d3cdc6662d5b2|small+pad0.3",
+  "heard": "どれくらい待ちますか?"
+ },
+ "s06-05-a2": {
+  "hash": "ff728a970f072de6|small+pad0.3",
+  "heard": "待ち時間はどのくらいですか?"
+ },
+ "s06-06": {
+  "hash": "9247d84d38856d8c|small+pad0.3",
+  "heard": "メニューをください。"
+ },
+ "s06-06-a1": {
+  "hash": "8eaa376eda534539|small+pad0.3",
+  "heard": "メニューをお願いします"
+ },
+ "s06-07": {
+  "hash": "dac2de9a2b18533a|small+pad0.3",
+  "heard": "中国語か英語のメニューはありますか?"
+ },
+ "s06-08": {
+  "hash": "bd4ccb4c192704e8|small+pad0.3",
+  "heard": "すみません 注文をお願いします"
+ },
+ "s06-08-a1": {
+  "hash": "c8877bb391a5a935|small+pad0.3",
+  "heard": "すみません、注文をお願いします。"
+ },
+ "s06-08-a2": {
+  "hash": "9833c7532f6086e2|small+pad0.3",
+  "heard": "すみません 注文いいですか"
+ },
+ "s06-09": {
+  "hash": "aacbcae0448923ac|small+pad0.3",
+  "heard": "これとこれをください"
+ },
+ "s06-09-a1": {
+  "hash": "0bd2896497f62b7f|small+pad0.3",
+  "heard": "これとこれをお願いします"
+ },
+ "s06-10": {
+  "hash": "c5f51a4d6aa7b248|small+pad0.3",
+  "heard": "ご注文は以上でよろしいでしょうか"
+ },
+ "s06-11": {
+  "hash": "001de218fa492bab|small+pad0.3",
+  "heard": "おすすめは何ですか"
+ },
+ "s06-11-a1": {
+  "hash": "d4483c6fb79bf166|small+pad0.3",
+  "heard": "お勧めはありますか?"
+ },
+ "s06-12": {
+  "hash": "b48d2561bc179620|small+pad0.3",
+  "heard": "いっぱい、あ、投資、インチュー、ワイディング。"
+ },
+ "s06-13": {
+  "hash": "cebfd7b94ab83ab2|small+pad0.3",
+  "heard": "これは辛いですか?"
+ },
+ "s06-14": {
+  "hash": "c2cb42331481035a|small+pad0.3",
+  "heard": "肉は入っていますか?"
+ },
+ "s06-14-a1": {
+  "hash": "0dd1d9b1a045f020|small+pad0.3",
+  "heard": "肉が入っていますか?"
+ },
+ "s06-15": {
+  "hash": "bbf472cc31919065|small+pad0.3",
+  "heard": "海老は食べられません"
+ },
+ "s06-15-a1": {
+  "hash": "7afaf20c4f90769a|small+pad0.3",
+  "heard": "エビが食べられません。"
+ },
+ "s06-16": {
+  "hash": "254746f63437ae11|small+pad0.3",
+  "heard": "お水をもう一杯ください"
+ },
+ "s06-16-a1": {
+  "hash": "355e978f4738d803|small+pad0.3",
+  "heard": "お水をもういっぱいお願いします"
+ },
+ "s06-16-a2": {
+  "hash": "a5a9d210b8e161db|small+pad0.3",
+  "heard": "お水のおかわりをください。"
+ },
+ "s06-17": {
+  "hash": "0cdbb1320268f98a|small+pad0.3",
+  "heard": "追加でこれをお願いします"
+ },
+ "s06-17-a1": {
+  "hash": "23ce460b1f344160|small+pad0.3",
+  "heard": "これを追加でお願いします。"
+ },
+ "s06-18": {
+  "hash": "8855b306ec01d833|small+pad0.3",
+  "heard": "注文した料理がまだ来ていません。"
+ },
+ "s06-18-a1": {
+  "hash": "39f30fb5d522221b|small+pad0.3",
+  "heard": "頼んだ料理がまだ来ていません"
+ },
+ "s06-18-a2": {
+  "hash": "e45a6291023852a8|small+pad0.3",
+  "heard": "注文した料理がまだ来ていないんですが"
+ },
+ "s06-19": {
+  "hash": "94b79e0d52811b46|small+pad0.3",
+  "heard": "確認いたしますので、少々お待ちください。"
+ },
+ "s06-20": {
+  "hash": "2fa2c4369d0b4739|small+pad0.3",
+  "heard": "これは注文していません。"
+ },
+ "s06-20-a1": {
+  "hash": "b962cc8ba2326e3e|small+pad0.3",
+  "heard": "これは頼んでいません。"
+ },
+ "s06-21": {
+  "hash": "e0a79cfa296f385f|small+pad0.3",
+  "heard": "ご会計をお願いします"
+ },
+ "s06-21-a1": {
+  "hash": "08ce35c844f379d2|small+pad0.3",
+  "heard": "お会計お願いします。"
+ },
+ "s06-21-a2": {
+  "hash": "3719394842007f7c|small+pad0.3",
+  "heard": "お感情をお願いします。"
+ },
+ "s06-22": {
+  "hash": "269d21c89ae6e560|small+pad0.3",
+  "heard": "お会計はこう一緒でよろしいですか"
+ },
+ "s06-23": {
+  "hash": "fe760ee903c64412|small+pad0.3",
+  "heard": "別々でお願いします"
+ },
+ "s06-23-a1": {
+  "hash": "1486b093052b6732|small+pad0.3",
+  "heard": "別々にお願いします"
+ },
+ "s06-24": {
+  "hash": "227bef96bf11a7d7|small+pad0.3",
+  "heard": "クリジットカードで払いますか?"
+ },
+ "s06-24-a1": {
+  "hash": "793bbba12ce15e14|small+pad0.3",
+  "heard": "カードで払いますか?"
+ },
+ "s06-24-a2": {
+  "hash": "7c7196ecc87d291e|small+pad0.3",
+  "heard": "カードは使いますか?"
+ },
+ "s06-25": {
+  "hash": "571cbc802b28a4b1|small+pad0.3",
+  "heard": "ごちそうさまでした。美味しかったです。"
+ },
+ "s06-25-a1": {
+  "hash": "0ba6cb95a578e9f1|small+pad0.3",
+  "heard": "ごちそうさまでした。とても美味しかったです。"
+ },
+ "s06-26": {
+  "hash": "79956f4c039fc873|small+pad0.3",
+  "heard": "とりあえず、生ビールをふたつください。"
+ },
+ "s06-26-a1": {
+  "hash": "1d382a4de72aaa70|small+pad0.3",
+  "heard": "とりあえず、マイビールを2つお願いします。"
+ },
+ "s06-27": {
+  "hash": "7107b4c8a05a802c|small+pad0.3",
+  "heard": "お待たせしました。生ビールとお通しです。"
+ },
+ "s06-28": {
+  "hash": "fb034c2e9e35d5b6|small+pad0.3",
+  "heard": "残りを持ち帰ってもいいですか?"
+ },
+ "s06-28-a1": {
+  "hash": "337e12f9aeda7409|small+pad0.3",
+  "heard": "残りを持って描いてもいいですか?"
+ },
+ "s06-29": {
+  "hash": "e93ec51628560fdc|small+pad0.3",
+  "heard": "店内でお飯あがりですか?お持ち帰りですか?"
+ },
+ "s06-30": {
+  "hash": "77af7f3cd0328d23|small+pad0.3",
+  "heard": "次回りでお願いします"
+ },
+ "s06-30-a1": {
+  "hash": "d652f08702d2dfee|small+pad0.3",
+  "heard": "Takeoutでお願いします"
+ },
+ "s07-01": {
+  "hash": "43f351a1f69a9aea|small+pad0.3",
+  "heard": "いらっしゃいませ。何かお探しですか?"
+ },
+ "s07-02": {
+  "hash": "f651af680404a522|small+pad0.3",
+  "heard": "見ているだけです"
+ },
+ "s07-02-a1": {
+  "hash": "5cba99c013dddc0e|small+pad0.3",
+  "heard": "ちょっと見ているだけです"
+ },
+ "s07-03": {
+  "hash": "c09990e1d84b650f|small+pad0.3",
+  "heard": "どうぞ、ごゆっくりご覧ください。"
+ },
+ "s07-04": {
+  "hash": "d0d3d033c73ba8e2|small+pad0.3",
+  "heard": "財布を探しています"
+ },
+ "s07-04-a1": {
+  "hash": "e5697e4872383c09|small+pad0.3",
+  "heard": "財布を探しているんですが"
+ },
+ "s07-05": {
+  "hash": "e6123bdd5b4e174f|small+pad0.3",
+  "heard": "これ は あり ます か"
+ },
+ "s07-05-a1": {
+  "hash": "75ca4d488b898e99|small+pad0.3",
+  "heard": "これありますか?"
+ },
+ "s07-06": {
+  "hash": "6f901fd8fe1b6e59|small+pad0.3",
+  "heard": "ピチャクしてもいいですか?"
+ },
+ "s07-06-a1": {
+  "hash": "e681fbc21ce97323|small+pad0.3",
+  "heard": "しちゃくできますか?"
+ },
+ "s07-07": {
+  "hash": "d9793b5c1f2f8b87|small+pad0.3",
+  "heard": "試着室はどこですか?"
+ },
+ "s07-08": {
+  "hash": "83089c86b0d7324a|small+pad0.3",
+  "heard": "サイズはいかがですか?"
+ },
+ "s07-09": {
+  "hash": "6e9686f269401451|small+pad0.3",
+  "heard": "一つ大きいサイズはありますか?"
+ },
+ "s07-09-a1": {
+  "hash": "776baf22a3c1bb76|small+pad0.3",
+  "heard": "一つ上のサイズはありますか?"
+ },
+ "s07-10": {
+  "hash": "b77ca7718029084f|small+pad0.3",
+  "heard": "他の色はありますか?"
+ },
+ "s07-10-a1": {
+  "hash": "76bed5e188b37e6b|small+pad0.3",
+  "heard": "色違いはありますか?"
+ },
+ "s07-11": {
+  "hash": "f1968af75ed7fa4f|small+pad0.3",
+  "heard": "すみません これはいくらですか"
+ },
+ "s07-11-a1": {
+  "hash": "f98b512981a6c22b|small+pad0.3",
+  "heard": "これは、いくらですか?"
+ },
+ "s07-11-a2": {
+  "hash": "8f482269eababfbd|small+pad0.3",
+  "heard": "これ、いくらですか?"
+ },
+ "s07-12": {
+  "hash": "d85d635641b8b917|small+pad0.3",
+  "heard": "税込みで8800円でございます"
+ },
+ "s07-13": {
+  "hash": "c7772dbb3500a9ed|small+pad0.3",
+  "heard": "ちょっと高いですね"
+ },
+ "s07-14": {
+  "hash": "e28c3606c92d2b58|small+pad0.3",
+  "heard": "もう少し安いのはありますか?"
+ },
+ "s07-14-a1": {
+  "hash": "a33e928de0532827|small+pad0.3",
+  "heard": "もっと安いのはありますか?"
+ },
+ "s07-15": {
+  "hash": "c80c3afedb06aa26|small+pad0.3",
+  "heard": "これにします"
+ },
+ "s07-15-a1": {
+  "hash": "66a807ad986d6814|small+pad0.3",
+  "heard": "これをください"
+ },
+ "s07-16": {
+  "hash": "f81c88ea009fe18c|small+pad0.3",
+  "heard": "免税できますか?"
+ },
+ "s07-16-a1": {
+  "hash": "c11beba04a5a97e7|small+pad0.3",
+  "heard": "面前になりますか?"
+ },
+ "s07-17": {
+  "hash": "ba9ec3f57a036524|small+pad0.3",
+  "heard": "パスポートの固定字をお願いします。"
+ },
+ "s07-18": {
+  "hash": "40e4c65b397ceafe|small+pad0.3",
+  "heard": "ご自宅用ですか?"
+ },
+ "s07-19": {
+  "hash": "13b0bdd2600d00f4|small+pad0.3",
+  "heard": "プレゼント用に包んでください。"
+ },
+ "s07-19-a1": {
+  "hash": "d67c2d784028d496|small+pad0.3",
+  "heard": "プレゼント用でお願いします。"
+ },
+ "s07-19-a2": {
+  "hash": "56b19932bdc2e087|small+pad0.3",
+  "heard": "ナッピングをお願いします"
+ },
+ "s07-20": {
+  "hash": "2730662deaad6115|small+pad0.3",
+  "heard": "別々の袋に入れてください。"
+ },
+ "s07-20-a1": {
+  "hash": "43025a6c42c38b0f|small+pad0.3",
+  "heard": "別々に入れてください"
+ },
+ "s07-21": {
+  "hash": "d4175cbedef472a7|small+pad0.3",
+  "heard": "現金で払います"
+ },
+ "s07-21-a1": {
+  "hash": "edbdc0a20f52ac2f|small+pad0.3",
+  "heard": "現金でお願いします"
+ },
+ "s07-22": {
+  "hash": "ebb2cb7bd925c435|small+pad0.3",
+  "heard": "1200円のお返しでございます"
+ },
+ "s07-23": {
+  "hash": "8ec1468220b4cc9b|small+pad0.3",
+  "heard": "カードでお願いします"
+ },
+ "s07-24": {
+  "hash": "67ee03a46b8c5dee|small+pad0.3",
+  "heard": "一括払いでよろしいですか"
+ },
+ "s07-25": {
+  "hash": "e053a8384734bc33|small+pad0.3",
+  "heard": "はい、一括でお願いします。"
+ },
+ "s07-26": {
+  "hash": "f48ba01f5ed04224|small+pad0.3",
+  "heard": "日焼け止めはどこにありますか?"
+ },
+ "s07-27": {
+  "hash": "024c94f6babbea54|small+pad0.3",
+  "heard": "どれが一番人気ですか?"
+ },
+ "s07-27-a1": {
+  "hash": "2316fc5d04b2862c|small+pad0.3",
+  "heard": "どれが一番売れていますか?"
+ },
+ "s07-28": {
+  "hash": "6c89805ad9333161|small+pad0.3",
+  "heard": "こちらが一番売れております"
+ },
+ "s07-29": {
+  "hash": "1233f82a3551bd50|small+pad0.3",
+  "heard": "これを返品したいんですが"
+ },
+ "s07-29-a1": {
+  "hash": "7034b3461b996b0d|small+pad0.3",
+  "heard": "これを返品したいです。"
+ },
+ "s07-30": {
+  "hash": "77bfddc6c1b30e0d|small+pad0.3",
+  "heard": "他のサイズに交換できますか"
+ },
+ "s07-30-a1": {
+  "hash": "068363405f2eb587|small+pad0.3",
+  "heard": "他のサイズに交換してもらいますか?"
+ },
+ "s08-01": {
+  "hash": "927853816c47c834|small+pad0.3",
+  "heard": "大人2枚お願いします"
+ },
+ "s08-01-a1": {
+  "hash": "8c47b28dbdf4f522|small+pad0.3",
+  "heard": "大人にマイクださい"
+ },
+ "s08-02": {
+  "hash": "4344069c464fc14a|small+pad0.3",
+  "heard": "2枚で2000円でございます"
+ },
+ "s08-03": {
+  "hash": "725be087cd3cfab2|small+pad0.3",
+  "heard": "学生割引はありますか?"
+ },
+ "s08-03-a1": {
+  "hash": "fb2f835ff3759c45|small+pad0.3",
+  "heard": "学割はありますか?"
+ },
+ "s08-04": {
+  "hash": "132fde94c965f0a9|small+pad0.3",
+  "heard": "はい学生賞はお餅ですか"
+ },
+ "s08-05": {
+  "hash": "8c0d652c3fa4394f|small+pad0.3",
+  "heard": "入り口はどこですか?"
+ },
+ "s08-05-a1": {
+  "hash": "a3ff4b1b9a9e5226|small+pad0.3",
+  "heard": "入り口はどちらですか"
+ },
+ "s08-06": {
+  "hash": "d504ff6ab565d9cb|small+pad0.3",
+  "heard": "今日は被害でいますか?"
+ },
+ "s08-06-a1": {
+  "hash": "39d97457a9a4d9cb|small+pad0.3",
+  "heard": "今日は、やっていますか?"
+ },
+ "s08-07": {
+  "hash": "23f7cd4ced922855|small+pad0.3",
+  "heard": "何時から何時までですか?"
+ },
+ "s08-08": {
+  "hash": "7e39b328dd756903|small+pad0.3",
+  "heard": "9時から5時までで最終入場は4時半です"
+ },
+ "s08-09": {
+  "hash": "fe848700d36ff58a|small+pad0.3",
+  "heard": "休みは内容日ですか?"
+ },
+ "s08-09-a1": {
+  "hash": "c13616766f12f4da|small+pad0.3",
+  "heard": "おやすみは何曜日ですか?"
+ },
+ "s08-10": {
+  "hash": "c415349cbb4480a0|small+pad0.3",
+  "heard": "毎週月曜日が休館日となっております。"
+ },
+ "s08-11": {
+  "hash": "f4f0fbd23cb7e0d0|small+pad0.3",
+  "heard": "写真を撮ってもらえますか?"
+ },
+ "s08-11-a1": {
+  "hash": "9b54ebab430f70f5|small+pad0.3",
+  "heard": "写真を撮っていただけますか?"
+ },
+ "s08-12": {
+  "hash": "3cb00f0581c38594|small+pad0.3",
+  "heard": "ここを押してください。"
+ },
+ "s08-13": {
+  "hash": "05ce1c516892fb9c|small+pad0.3",
+  "heard": "取りますよ。はい、チーズ。"
+ },
+ "s08-14": {
+  "hash": "9d4158ef728b9377|small+pad0.3",
+  "heard": "もう一枚お願いします。"
+ },
+ "s08-15": {
+  "hash": "ab9fb844f71bf162|small+pad0.3",
+  "heard": "ここで写真を撮ってもいいですか"
+ },
+ "s08-16": {
+  "hash": "90ff01e6b38dd9a8|small+pad0.3",
+  "heard": "荷物を預けるところはありますか?"
+ },
+ "s08-17": {
+  "hash": "2d62ed518600d51c|small+pad0.3",
+  "heard": "入口の横にコインドッカーがございます。"
+ },
+ "s08-18": {
+  "hash": "996acf4e3d0eb0ae|small+pad0.3",
+  "heard": "中国語の音声ガイドはありますか?"
+ },
+ "s08-19": {
+  "hash": "6d1744fa5fec4863|small+pad0.3",
+  "heard": "シズをもらえますか"
+ },
+ "s08-19-a1": {
+  "hash": "8a1417083b20d794|small+pad0.3",
+  "heard": "地図を頂けますか?"
+ },
+ "s08-20": {
+  "hash": "df524e67b68b6441|small+pad0.3",
+  "heard": "一番近いトイレはどこですか?"
+ },
+ "s08-21": {
+  "hash": "670b66e27f136596|small+pad0.3",
+  "heard": "お参りの仕方を教えてください"
+ },
+ "s08-21-a1": {
+  "hash": "29af40f1162f89c3|small+pad0.3",
+  "heard": "参拝の仕方を教えてください。"
+ },
+ "s08-22": {
+  "hash": "4e42be15c168b2c8|small+pad0.3",
+  "heard": "2回おじぎをして、2回腕を叩いて、もう1回おじぎをします。"
+ },
+ "s08-23": {
+  "hash": "db9298226632b5eb|small+pad0.3",
+  "heard": "お守りはどこでいただけますか?"
+ },
+ "s08-23-a1": {
+  "hash": "532ec1f503afb2dc|small+pad0.3",
+  "heard": "お守りはどこで買えますか?"
+ },
+ "s08-24": {
+  "hash": "e9706747c0400c3c|small+pad0.3",
+  "heard": "おみくじを引きたいんですが"
+ },
+ "s08-24-a1": {
+  "hash": "195b9f36baa9d68c|small+pad0.3",
+  "heard": "おみくじを引きたいです。"
+ },
+ "s08-25": {
+  "hash": "de53113af72ce653|small+pad0.3",
+  "heard": "中に入ってもいいですか?"
+ },
+ "s08-26": {
+  "hash": "8b9f02cec0052594|small+pad0.3",
+  "heard": "予約は必要ですか?"
+ },
+ "s08-26-a1": {
+  "hash": "c20684a3dec7d1e2|small+pad0.3",
+  "heard": "予約は 要りますか"
+ },
+ "s08-27": {
+  "hash": "07902618e9b41a95|small+pad0.3",
+  "heard": "予約は必要ありません。そのままを並びください。"
+ },
+ "s08-28": {
+  "hash": "e2db5a2768db23f1|small+pad0.3",
+  "heard": "これは何の列ですか"
+ },
+ "s08-29": {
+  "hash": "c8f1271499087092|small+pad0.3",
+  "heard": "待ち時間はどのくらいですか?"
+ },
+ "s08-29-a1": {
+  "hash": "5e7f9e5b67697c01|small+pad0.3",
+  "heard": "どのくらい待ちますか?"
+ },
+ "s08-30": {
+  "hash": "807cc34419a282de|small+pad0.3",
+  "heard": "最高日はどこですか?"
+ },
+ "s08-30-a1": {
+  "hash": "3cabf409b607fd51|small+pad0.3",
+  "heard": "列の最後はどこですか?"
+ },
+ "s09-01": {
+  "hash": "25f7b735cdfbe0d2|small+pad0.3",
+  "heard": "すみません電車に財布を忘れました"
+ },
+ "s09-02": {
+  "hash": "3e20cb9f980795a5|small+pad0.3",
+  "heard": "どのようなお財布ですか?色や形を教えてください。"
+ },
+ "s09-03": {
+  "hash": "9c748d8474fed969|small+pad0.3",
+  "heard": "黒い皮の裁布です"
+ },
+ "s09-04": {
+  "hash": "cfa114e075b6278f|small+pad0.3",
+  "heard": "こちらには届いていませんね。忘れ物センターで聞いてみてください。"
+ },
+ "s09-05": {
+  "hash": "ec0cc276a71c599b|small+pad0.3",
+  "heard": "忘れ物センターはどこですか?"
+ },
+ "s09-06": {
+  "hash": "91eb0644b84df0cc|small+pad0.3",
+  "heard": "頭が痛くて熱もあります"
+ },
+ "s09-07": {
+  "hash": "40086a64c15f55ff|small+pad0.3",
+  "heard": "お腹も少し痛いです。"
+ },
+ "s09-08": {
+  "hash": "b22bf28f2fc5206e|small+pad0.3",
+  "heard": "たせ役はありますか?"
+ },
+ "s09-08-a1": {
+  "hash": "9b5e794eecb9d4dc|small+pad0.3",
+  "heard": "本物薬はありますか?"
+ },
+ "s09-09": {
+  "hash": "bfaeb9a4645dce2b|small+pad0.3",
+  "heard": "1日に何回飲みますか?"
+ },
+ "s09-09-a1": {
+  "hash": "b06f551dda7d16a8|small+pad0.3",
+  "heard": "1日何回飲みますか?"
+ },
+ "s09-10": {
+  "hash": "5d3d9d015c14e4bb|small+pad0.3",
+  "heard": "1日3回、食後に二重ずつ飲んでください。"
+ },
+ "s09-11": {
+  "hash": "a8398886717cd35f|small+pad0.3",
+  "heard": "侵察を受けたいんですが"
+ },
+ "s09-11-a1": {
+  "hash": "c949c89030e21c97|small+pad0.3",
+  "heard": "新冊をお願いします。"
+ },
+ "s09-12": {
+  "hash": "bf0752b508f575d4|small+pad0.3",
+  "heard": "日本の保健に入っていません。"
+ },
+ "s09-12-a1": {
+  "hash": "b7e07a4c199f2f66|small+pad0.3",
+  "heard": "日本の保健所はありません"
+ },
+ "s09-13": {
+  "hash": "20ff7a060503b76d|small+pad0.3",
+  "heard": "今日はどうされましたか?"
+ },
+ "s09-14": {
+  "hash": "1d4d5ba5e3e3060f|small+pad0.3",
+  "heard": "昨日の夜から喉が痛いです。"
+ },
+ "s09-15": {
+  "hash": "591ae781da88dd01|small+pad0.3",
+  "heard": "薬のアレルギーがあります。"
+ },
+ "s09-16": {
+  "hash": "73826855c4ff765b|small+pad0.3",
+  "heard": "すみません。ちょっと聞いてもいいですか?"
+ },
+ "s09-16-a1": {
+  "hash": "82a113b8573f812a|small+pad0.3",
+  "heard": "すいません、ちょっといいですか?"
+ },
+ "s09-17": {
+  "hash": "7e46236320e6b9c2|small+pad0.3",
+  "heard": "道に迷いました"
+ },
+ "s09-17-a1": {
+  "hash": "4cfaf23f5721ad9b|small+pad0.3",
+  "heard": "道に迷ってしまいました。"
+ },
+ "s09-18": {
+  "hash": "9bcd25f97f124fbd|small+pad0.3",
+  "heard": "ここはどこですか?"
+ },
+ "s09-19": {
+  "hash": "ca89c426462ad72f|small+pad0.3",
+  "heard": "どこに行きたいんですか?"
+ },
+ "s09-20": {
+  "hash": "4b930b5a7041881b|small+pad0.3",
+  "heard": "駅までの行き方を教えてください"
+ },
+ "s09-20-a1": {
+  "hash": "6172d38511362921|small+pad0.3",
+  "heard": "駅までの生き方を教えてもらえますか?"
+ },
+ "s09-21": {
+  "hash": "aa1f8924d0625053|small+pad0.3",
+  "heard": "助けてください"
+ },
+ "s09-22": {
+  "hash": "e4222ad95099f7a0|small+pad0.3",
+  "heard": "救急車を読んでください。"
+ },
+ "s09-22-a1": {
+  "hash": "c0d06afe07cb1dd6|small+pad0.3",
+  "heard": "救急車をお願いします"
+ },
+ "s09-23": {
+  "hash": "52c98a1ceaa112b5|small+pad0.3",
+  "heard": "警察に電話してください。"
+ },
+ "s09-23-a1": {
+  "hash": "3fc93bbd3dd088e6|small+pad0.3",
+  "heard": "警察を読んでください"
+ },
+ "s09-24": {
+  "hash": "de4fc0c225c2cebe|small+pad0.3",
+  "heard": "緊急地震速報です。強い揺れに警戒してください。"
+ },
+ "s09-25": {
+  "hash": "4aefad3cf4fe558c|small+pad0.3",
+  "heard": "ただいま、地震が発生しました。落ち着いて行動してください。"
+ },
+ "s09-26": {
+  "hash": "794150e64df8c24d|small+pad0.3",
+  "heard": "ここでスマホを充電できますか?"
+ },
+ "s09-27": {
+  "hash": "adab4d4969195294|small+pad0.3",
+  "heard": "カードが使えません"
+ },
+ "s09-27-a1": {
+  "hash": "b5b4e3c2044b42bc|small+pad0.3",
+  "heard": "カードが使えないんですが"
+ },
+ "s09-28": {
+  "hash": "8aa593d4e96e72bf|small+pad0.3",
+  "heard": "パスポートをなくしました。"
+ },
+ "s09-29": {
+  "hash": "82d67b98ff044c22|small+pad0.3",
+  "heard": "いつ、どこで亡くしましたか?"
+ },
+ "s09-30": {
+  "hash": "5101b43b4adb9aee|small+pad0.3",
+  "heard": "中国大使館に連絡したいです。"
+ },
+ "s09-30-a1": {
+  "hash": "597008e4ff01f409|small+pad0.3",
+  "heard": "中国大使館に連絡したいんですが"
+ },
+ "s10-01": {
+  "hash": "53b3ae8da64614af|small+pad0.3",
+  "heard": "ワンと言います。"
+ },
+ "s10-01-a1": {
+  "hash": "72b7bc402c43cd01|small+pad0.3",
+  "heard": "ワンデス"
+ },
+ "s10-02": {
+  "hash": "e371512493db8fa9|small+pad0.3",
+  "heard": "中国人です"
+ },
+ "s10-03": {
+  "hash": "c272727ced125355|small+pad0.3",
+  "heard": "お名前を聞いてもいいですか?"
+ },
+ "s10-04": {
+  "hash": "cc328ae331872cc5|small+pad0.3",
+  "heard": "田中です。ワンさんは学生さんですか?"
+ },
+ "s10-05": {
+  "hash": "d890a4305241e19c|small+pad0.3",
+  "heard": "いえ、会社員です。"
+ },
+ "s10-06": {
+  "hash": "36b0186a3bf19b8c|small+pad0.3",
+  "heard": "どちらからいらっしゃったんですか"
+ },
+ "s10-07": {
+  "hash": "2d70ba55be82b57d|small+pad0.3",
+  "heard": "中国から旅行できました。"
+ },
+ "s10-07-a1": {
+  "hash": "6357a842fe2bfe6b|small+pad0.3",
+  "heard": "中国から観光できました。"
+ },
+ "s10-08": {
+  "hash": "3bfd541a367203f3|small+pad0.3",
+  "heard": "そうですか 日本は初めてですか"
+ },
+ "s10-09": {
+  "hash": "02b2c854fdb4d2c0|small+pad0.3",
+  "heard": "いいえ、3回目です"
+ },
+ "s10-10": {
+  "hash": "e1f473c322f283af|small+pad0.3",
+  "heard": "今回は1週間います。"
+ },
+ "s10-11": {
+  "hash": "4d0fef81e6921e6c|small+pad0.3",
+  "heard": "今日は暑いですね。"
+ },
+ "s10-12": {
+  "hash": "bfa6dbe46c7b2f6f|small+pad0.3",
+  "heard": "そうですね 前回は春でしたね"
+ },
+ "s10-13": {
+  "hash": "d55c0f7af7835916|small+pad0.3",
+  "heard": "はい 桜がとても綺麗でした"
+ },
+ "s10-14": {
+  "hash": "fe03b45f2ed1fafa|small+pad0.3",
+  "heard": "明日は雨が知りますか?"
+ },
+ "s10-14-a1": {
+  "hash": "4a134781fdc9da99|small+pad0.3",
+  "heard": "明日は雨ですか?"
+ },
+ "s10-15": {
+  "hash": "52340334986405dd|small+pad0.3",
+  "heard": "天気予報では午後から雨みたいですよ"
+ },
+ "s10-16": {
+  "hash": "92265342b93ee979|small+pad0.3",
+  "heard": "食べ物がとても美味しいです"
+ },
+ "s10-17": {
+  "hash": "28961124d89578bc|small+pad0.3",
+  "heard": "街が綺麗で、人も親切です。"
+ },
+ "s10-18": {
+  "hash": "2b5d02fd4811dd16|small+pad0.3",
+  "heard": "日本の居酒屋は面白いですね。"
+ },
+ "s10-19": {
+  "hash": "df58d14fdd5fba22|small+pad0.3",
+  "heard": "ありがとうございます。日本語、お上手ですね。"
+ },
+ "s10-20": {
+  "hash": "c87f3d36d2b6b9f7|small+pad0.3",
+  "heard": "いいえ、まだまだです"
+ },
+ "s10-20-a1": {
+  "hash": "ee6a899017817c54|small+pad0.3",
+  "heard": "いやいや、まだまだです"
+ },
+ "s10-21": {
+  "hash": "894697fb93270c59|small+pad0.3",
+  "heard": "どんなお仕事をしていますか?"
+ },
+ "s10-21-a1": {
+  "hash": "acad2eafb93908d2|small+pad0.3",
+  "heard": "お仕事は何ですか"
+ },
+ "s10-22": {
+  "hash": "2371d22451cf6368|small+pad0.3",
+  "heard": "銀行で働いています"
+ },
+ "s10-23": {
+  "hash": "2b492fbc70c71905|small+pad0.3",
+  "heard": "趣味は何ですか?"
+ },
+ "s10-24": {
+  "hash": "9b33be50f6058bee|small+pad0.3",
+  "heard": "温泉が好きです。ワンさんは何が好きですか?"
+ },
+ "s10-25": {
+  "hash": "51c5f9d5ed22ceaf|small+pad0.3",
+  "heard": "日本のアニメが好きです。"
+ },
+ "s10-26": {
+  "hash": "775196804d3d78b8|small+pad0.3",
+  "heard": "今日は本当に楽しかったです"
+ },
+ "s10-26-a1": {
+  "hash": "a43f354ae8514193|small+pad0.3",
+  "heard": "今日はとても楽しかったです。"
+ },
+ "s10-27": {
+  "hash": "8eb82c85c3b9ec20|small+pad0.3",
+  "heard": "ラインを交換してもいいですか?"
+ },
+ "s10-28": {
+  "hash": "7bca8e1e54e9dac2|small+pad0.3",
+  "heard": "いいですよまた日本に来たら連絡してくださいね"
+ },
+ "s10-29": {
+  "hash": "85308f32e5dc9218|small+pad0.3",
+  "heard": "また、日本に来ます。"
+ },
+ "s10-30": {
+  "hash": "b660623679c980d2|small+pad0.3",
+  "heard": "今度一緒にご飯に行きましょう。"
+ }
+}

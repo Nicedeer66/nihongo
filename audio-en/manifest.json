@@ -1694,5 +1694,105 @@
  "s10-30-a1": {
   "hash": "c7c07235f6dab639",
   "text": "I owe you one. Let me buy you dinner tonight."
+ },
+ "s11-01": {
+  "hash": "6940cf5a0d740897",
+  "text": "Hi, could I speak to Mike, please? He came by last week to give me a quote."
+ },
+ "s11-01-a1": {
+  "hash": "49d08e2986d64f00",
+  "text": "Hi, is Mike available? He gave me an estimate last week."
+ },
+ "s11-02": {
+  "hash": "b5f853cbad863462",
+  "text": "He's actually out on a job right now. Can I take a message?"
+ },
+ "s11-03": {
+  "hash": "c477bb7678882f0e",
+  "text": "Sure. Could you have him call me back when he gets a chance?"
+ },
+ "s11-03-a1": {
+  "hash": "12a37aa270be91e0",
+  "text": "Sure. Could you ask him to call me back?"
+ },
+ "s11-04": {
+  "hash": "f9f4b259fc686009",
+  "text": "Of course. Is this the best number to reach you at?"
+ },
+ "s11-05": {
+  "hash": "37dbb2b02dee7119",
+  "text": "Yeah, this number's fine. Just tell him Lin called about the move on the fifteenth."
+ },
+ "s11-05-a1": {
+  "hash": "984e3d2c646e4785",
+  "text": "Yep, this number works. Just let him know it's about the move on the fifteenth."
+ },
+ "s11-06": {
+  "hash": "8975679b78809d1a",
+  "text": "Thank you for calling. Please listen closely, as our menu options have changed."
+ },
+ "s11-07": {
+  "hash": "fcd36198060b4f6b",
+  "text": "Representative, please. I just need to talk to a real person."
+ },
+ "s11-07-a1": {
+  "hash": "29fa9b2faa040f72",
+  "text": "Agent, please. I'd like to speak to an actual person."
+ },
+ "s11-08": {
+  "hash": "866f7d3cb9accc33",
+  "text": "Please hold. Your call will be answered in the order it was received."
+ },
+ "s11-09": {
+  "hash": "24b437d4edfee4f8",
+  "text": "Oh good, I finally got through. I've been on hold for almost forty minutes."
+ },
+ "s11-09-a1": {
+  "hash": "f54469d1e48b30f0",
+  "text": "Hi, thank goodness. I've been waiting on hold for like forty minutes."
+ },
+ "s11-10": {
+  "hash": "b86559a0cf00dc13",
+  "text": "I just moved, and I need to get the power turned on at my new place."
+ },
+ "s11-10-a1": {
+  "hash": "a83abd23ef6ba8d2",
+  "text": "I just moved, and I need to set up electric service at my new address."
+ },
+ "s11-11": {
+  "hash": "06f99dcb9e3f8be5",
+  "text": "Hi, I was hoping to get a haircut sometime this week. Do you have any openings?"
+ },
+ "s11-12": {
+  "hash": "bb0d1586faab5353",
+  "text": "Sure, let me check. Is there a stylist you usually see, or is anyone okay?"
+ },
+ "s11-13": {
+  "hash": "5e4622ebcf70da42",
+  "text": "Anyone's fine. I'm pretty flexible, but evenings are better for me."
+ },
+ "s11-13-a1": {
+  "hash": "7c7444eec4a8d586",
+  "text": "No preference. My schedule's pretty open, but evenings work better."
+ },
+ "s11-14": {
+  "hash": "f49b9af214485c76",
+  "text": "Okay, I've got Thursday at six fifteen with Tony. Want me to put you down for that?"
+ },
+ "s11-15": {
+  "hash": "77992c5b0140f6c5",
+  "text": "Perfect. Is it okay if I bring a picture of what I want?"
+ },
+ "s11-16": {
+  "hash": "b5aecb5dc9cd91c1",
+  "text": "Hi, I'd like to schedule a cleaning. I'd be a new patient."
+ },
+ "s11-16-a1": {
+  "hash": "9392fe2011606fd1",
+  "text": "Hi, I'm a new patient, and I'm looking to book a cleaning."
+ },
+ "s11-18": {
+  "hash": "f4b153d2e1945e5b",
+  "text": "Do you have anything sooner? One of my back teeth has been bothering me."
  }
 }
