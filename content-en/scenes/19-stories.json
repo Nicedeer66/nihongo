@@ -66,8 +66,8 @@
         {
           "id": "s19-05",
           "type": "say",
-          "en": "By the time we got to Old Faithful, it had just gone off, so we had to wait another hour.",
-          "zh": "我们赶到老忠实泉的时候，它刚喷完，只好又等了一个小时。",
+          "en": "By the time we got to Old Faithful, it had just gone off, so we had to wait over an hour.",
+          "zh": "我们赶到老忠实泉的时候，它刚喷完，只好又等了一个多小时。",
           "words": [
             ["By the time we got to", "等我们到了……的时候（某事已经发生了）"],
             ["had just gone off", "刚刚喷发过；go off 也说闹钟响、警报响"]
@@ -205,7 +205,7 @@
           ],
           "grammar": ["past-continuous"],
           "chinglish": [
-            { "bad": "When I ran to the bus, a car splashed water on my whole body.", "why": "on my whole body 是直译，说 splashed me 就行；跑着用 was running。" }
+            { "bad": "When I ran to the bus, a car splashed water on my whole body.", "why": "splashed me 就够了，on my whole body 是直译；正在跑用进行时。" }
           ]
         },
         {
@@ -266,7 +266,7 @@
           ],
           "grammar": ["reported-speech", "indirect-question"],
           "chinglish": [
-            { "bad": "The first time when a cashier asked me how am I, I told her everything.", "why": "转述问题用陈述语序、时态往前退：how I was；the first time 后不用加 when。" }
+            { "bad": "The first time when a cashier asked me how am I, I told her everything.", "why": "转述问题用陈述语序、时态退一步：how I was；the first time 后不加 when。" }
           ],
           "note": "收银员问 How are you doing? 只是打招呼，回 Good, thanks. You? 就行。"
         },
@@ -310,7 +310,7 @@
           ],
           "grammar": ["reported-speech"],
           "chinglish": [
-            { "bad": "Later my colleague explained me it's just a greeting.", "why": "explain 后面不直接接人，要说 explained to me 或 explained that。" }
+            { "bad": "Later my colleague explained me it's just a greeting.", "why": "explain 不直接接人，要说 explained to me 或 explained that。" }
           ],
           "note": "转述的是一直成立的事，时态可以不往前退，所以这里用 it's。"
         }
@@ -419,12 +419,13 @@
           "zh": "勉强吧！我老家那边不怎么下雪。上个月之前，我从来没见过真正的大雪。",
           "words": [
             ["Barely", "勉强（撑得住），带点玩笑"],
-            ["We don't get much snow where I'm from", "我老家不怎么下雪；说某地天气常用 get"],
-            ["I'd never seen a real snowstorm until last month", "直到上个月才第一次见到大雪；never…until 是“直到……才”"]
+            ["don't get much snow", "不怎么下雪；说某地的天气常用 get"],
+            ["where I'm from", "我老家那边；比 my hometown 口语"],
+            ["I'd never seen", "（那之前）从没见过；常和 until 连用，表示“直到……才”"]
           ],
           "grammar": ["past-perfect"],
           "chinglish": [
-            { "bad": "My hometown seldom snows.", "why": "家乡不能当 snow 的主语；说 My hometown doesn't get much snow。" },
+            { "bad": "My hometown seldom snows.", "why": "家乡不能当 snow 的主语，要说 doesn't get much snow。" },
             { "bad": "Before last month, I have never seen a real snowstorm.", "why": "有了过去的时间点，就不能用现在完成时；要用 I'd never seen。" }
           ]
         },
@@ -467,8 +468,8 @@
           ],
           "grammar": ["wish"],
           "chinglish": [
-            { "bad": "My roommate recorded the whole process.", "why": "whole process 是直译“整个过程”，像说实验步骤；口语说 the whole thing。" },
-            { "bad": "I really hope she didn't record it.", "why": "hope 说还不知道结果的事；已经发生、改不了的事用 I wish she hadn't。" }
+            { "bad": "My roommate recorded the whole process.", "why": "whole process 像在说实验步骤；“整个过程”口语说 the whole thing。" },
+            { "bad": "I really wish she didn't record it.", "why": "说过去的事，wish 后面用过去完成时 hadn't；didn't 说的是现在。" }
           ],
           "alt": [
             { "en": "My roommate filmed the whole thing. I'll never live it down.", "note": "never live it down 是“这件糗事永远翻不了篇”，换个角度说尴尬。" }

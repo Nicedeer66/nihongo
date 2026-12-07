@@ -100,7 +100,7 @@
           ],
           "grammar": [],
           "chinglish": [
-            { "bad": "Are you free? I met a problem with this table.", "why": "“遇到问题”说 run into a problem；Excel 那种表格叫 spreadsheet。" }
+            { "bad": "Are you free? I met a problem with this table.", "why": "“遇到问题”说 run into a problem；Excel 表格叫 spreadsheet。" }
           ],
           "alt": [
             { "en": "Hey, got a sec? I could use some help with this spreadsheet.", "note": "got a sec 是“有空吗”的随意说法；I could use 是“我挺需要”。" }
@@ -110,10 +110,10 @@
           "id": "s16-07",
           "type": "hear",
           "who": "同事",
-          "en": "Sure, pull up a chair. What are you trying to do?",
-          "zh": "行啊，拉把椅子坐过来。你想弄成什么样？",
+          "en": "Sure, scoot over. What are you trying to do?",
+          "zh": "行啊，你往边上挪挪。你想弄成什么样？",
           "words": [
-            ["pull up a chair", "拉把椅子过来坐"],
+            ["scoot over", "往旁边挪一挪，给别人腾个地方"],
             ["What are you trying to do", "你想做到什么；先问清对方的目标"]
           ],
           "grammar": []
@@ -393,7 +393,7 @@
           "grammar": ["modal-should", "conditional"],
           "chinglish": [
             { "bad": "I will come back tomorrow if my body is OK.", "why": "“身体好了”说成 my body is OK 很怪；说 if I'm feeling better。" },
-            { "bad": "If there is any change, I will tell you in time.", "why": "in time 是“来得及”或“迟早”，不是“及时”；说 I'll let you know 就行。" }
+            { "bad": "If there is any change, I will tell you in time.", "why": "直译“及时告诉你”，in time 用在这儿很别扭；说 I'll let you know 就行。" }
           ]
         }
       ]
@@ -444,7 +444,7 @@
           ],
           "grammar": [],
           "chinglish": [
-            { "bad": "Don't work too late. Pay attention to your body.", "why": "pay attention to your body 直译“注意身体”，很怪；说 take care。" }
+            { "bad": "Don't work too late. Pay attention to your body.", "why": "pay attention to your body 是直译“注意身体”；说 take care。" }
           ]
         },
         {
@@ -469,7 +469,7 @@
           ],
           "grammar": ["phrasal-verb"],
           "chinglish": [
-            { "bad": "Do we need to collect money to buy her a gift?", "why": "collect money 像收账或募捐；同事之间凑钱说 chip in。" }
+            { "bad": "Do we need to collect money to buy her a gift?", "why": "collect money 也能说，但像要专人去收钱；同事凑钱买礼物口语常说 chip in。" }
           ],
           "alt": [
             { "en": "I'll be there! Is everyone pitching in on a gift?", "note": "pitch in 和 chip in 一样，是大家凑钱、出一份力。" }

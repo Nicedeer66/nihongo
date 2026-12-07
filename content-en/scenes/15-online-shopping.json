@@ -91,13 +91,13 @@
         {
           "id": "s15-06",
           "type": "say",
-          "en": "Hi, I'm calling about an order that was supposed to arrive last week.",
-          "zh": "你好，我打电话是想问一个订单，本来上周就该到的。",
+          "en": "Hi, I'm calling to check on an order that was supposed to arrive last week.",
+          "zh": "你好，我打电话来问一个订单的情况，本来上周就该到的。",
           "words": [
-            ["I'm calling about", "我打电话是为了……；电话里说明来意的开头"],
+            ["calling to check on", "打电话来问问……的进展；to 表示目的"],
             ["was supposed to arrive", "本来应该到（言下之意是没到）"]
           ],
-          "grammar": ["supposed-to", "relative-clause"],
+          "grammar": ["supposed-to", "relative-clause", "so-that"],
           "chinglish": [
             { "bad": "Hello, I want to ask about my order. It should arrive last week.", "why": "说过去“本该到”要用 should have arrived 或 was supposed to。" }
           ],
@@ -131,7 +131,7 @@
           "grammar": ["present-perfect", "polite-request"],
           "chinglish": [
             { "bad": "It has not moved since one week.", "why": "since 后面接时间点，比如 since Monday；一段时间用 in 或 for。" },
-            { "bad": "Can you check my receiving address again?", "why": "“收货地址”美国网站都叫 shipping address，不说 receiving address。" }
+            { "bad": "Can you check my receiving address again?", "why": "收货地址美国网站都叫 shipping address，不说 receiving。" }
           ]
         },
         {
@@ -158,8 +158,8 @@
           ],
           "grammar": ["would-rather", "past-simple"],
           "chinglish": [
-            { "bad": "I would rather to get a refund.", "why": "would rather 后面直接跟动词原形，不加 to。" },
-            { "bad": "I choose refund.", "why": "像在点选项，还漏了冠词；说 I'd rather get a refund 就好。" }
+            { "bad": "I choose refund.", "why": "像在点选项，还漏了冠词；说 I'd rather get a refund 就好。" },
+            { "bad": "Finally I bought one at a store nearby.", "why": "finally 是“终于”，带着盼了很久的意思；“结果还是买了”说 ended up buying。" }
           ],
           "alt": [
             { "en": "A refund would be great. I already bought one somewhere else.", "note": "用 would be great 接受对方给的选项，也很常用。" }
@@ -329,23 +329,24 @@
     },
     {
       "title": "被扣了两次",
-      "intro": "你发现同一个订单被扣了两次钱。",
+      "intro": "同一个订单被扣了两次钱，你第二次找客服。",
       "sentences": [
         {
           "id": "s15-21",
           "type": "say",
-          "en": "Hi, I just noticed I got charged twice for the same order.",
-          "zh": "你好，我刚发现同一个订单被扣了两次钱。",
+          "en": "Hi, I got charged twice for the same order, and it still hasn't been fixed.",
+          "zh": "你好，同一个订单扣了我两次钱，到现在还没解决。",
           "words": [
             ["got charged twice", "被扣了两次钱；get 加过去分词是口语里的被动"],
-            ["for the same order", "为同一个订单"]
+            ["for the same order", "为同一个订单"],
+            ["still hasn't been fixed", "到现在还没解决；现在完成时加被动"]
           ],
-          "grammar": ["passive", "past-simple"],
+          "grammar": ["passive", "past-simple", "present-perfect"],
           "chinglish": [
-            { "bad": "You deducted my money two times.", "why": "deduct 偏书面，多指从工资里扣，还像在指责对方；被收了钱说 I got charged。" }
+            { "bad": "You deducted my money two times.", "why": "deduct 偏书面，多说从工资、押金里扣，还像在指责对方；被收了钱说 I got charged。" }
           ],
           "alt": [
-            { "en": "Hi, it looks like I was charged twice for one order.", "note": "开头加 it looks like 更委婉；was charged 略正式一点。" }
+            { "en": "Hi, I'm following up on a double charge. It still hasn't been fixed.", "note": "follow up on 是“跟进（之前说过的事）”；double charge 是重复扣款。" }
           ]
         },
         {
@@ -373,7 +374,7 @@
           "grammar": ["relative-clause", "present-perfect"],
           "chinglish": [
             { "bad": "Last time your colleague also said like this.", "why": "“这么说”不是 said like this；说 said the same thing。" },
-            { "bad": "It has passed ten days.", "why": "“过了十天”说 It's been ten days；It has passed 不能接一段时间。" }
+            { "bad": "It has passed ten days.", "why": "pass 的主语该是时间，不能是 it；口语说 It's been ten days。" }
           ]
         },
         {
@@ -422,10 +423,10 @@
           "grammar": ["can-i"],
           "chinglish": [
             { "bad": "I want artificial customer service.", "why": "artificial 是“人造的”，就是人工智能那个“人工”，正好说反了。" },
-            { "bad": "Please transfer me to manual service.", "why": "manual 是“手动的”；转人工说 a real person 或 a live agent。" }
+            { "bad": "Please transfer me to manual service.", "why": "manual 是“手动的”；在线聊天转人工说 a live agent。" }
           ],
           "alt": [
-            { "en": "None of these work for me. Can I talk to a person?", "note": "work for me 是“对我有用”；a person 就是真人，更随意。" }
+            { "en": "None of these work for me. Can I talk to a human?", "note": "work for me 是“对我有用”；跟机器人聊天时，human 就是真人。" }
           ],
           "note": "有的机器人客服要你打 agent 或 representative 才会转人工。",
           "sound": "live 这里是形容词，和 five 押韵，不念“住”的 live"

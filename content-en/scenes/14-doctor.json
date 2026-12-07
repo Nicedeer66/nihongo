@@ -18,7 +18,7 @@
           ],
           "grammar": [],
           "chinglish": [
-            { "bad": "Do you still receive new patients?", "why": "receive 是“收到”东西；“收新病人”说 accept 或 take new patients。" }
+            { "bad": "Do you still receive new patients?", "why": "receive 是收到东西；收新病人说 accept 或 take new patients。" }
           ],
           "alt": [
             { "en": "Hi, I'm looking for a family doctor. Are you taking new patients?", "note": "family doctor 意思差不多；taking 比 accepting 更口语。" }
@@ -59,10 +59,10 @@
           "id": "s14-04",
           "type": "hear",
           "who": "前台",
-          "en": "Okay. The earliest Dr. Patel can see you in person is next Thursday, but we could do a video visit tomorrow.",
+          "en": "Okay. The earliest Doctor Patel can see you in person is next Thursday, but we could do a video visit tomorrow.",
           "zh": "好的。帕特尔医生最早要下周四才能当面看，不过明天可以安排视频看诊。",
           "words": [
-            ["The earliest Dr. Patel can see you", "帕特尔医生最早能给你看病的时间"],
+            ["The earliest Doctor Patel can see you", "帕特尔医生最早能给你看病的时间"],
             ["in person", "当面、本人到场"],
             ["a video visit", "视频看诊，用手机或电脑看医生"]
           ],
@@ -80,7 +80,7 @@
           ],
           "grammar": ["would-rather"],
           "chinglish": [
-            { "bad": "Do you have Chinese doctors?", "why": "Chinese doctor 容易听成“中医”或“华裔医生”；找会说中文的要问 speak Mandarin。" }
+            { "bad": "Do you have Chinese doctors?", "why": "Chinese doctors 像问有没有华裔医生；找会说中文的，问 speak Mandarin。" }
           ],
           "alt": [
             { "en": "I'd prefer an in-person visit. Is there a doctor there who speaks Mandarin?", "note": "in-person visit 是“当面看诊”；who speaks 是定语从句。" }
@@ -105,8 +105,7 @@
           ],
           "grammar": ["present-perfect", "should-have"],
           "chinglish": [
-            { "bad": "My stomach has been hurting, sometimes good, sometimes bad.", "why": "“时好时坏”逐字直译，很别扭；断断续续地疼说 on and off。" },
-            { "bad": "I should come earlier.", "why": "本该做却没做的事用 should have come；should come 是“现在该来”。" }
+            { "bad": "My stomach has been hurting, sometimes good, sometimes bad.", "why": "“时好时坏”逐字直译，很别扭；断断续续地疼说 on and off。" }
           ],
           "sound": "should've 弱读成 SHOULD-uv，听着像 should of"
         },
@@ -167,7 +166,7 @@
           ],
           "grammar": ["present-perfect-continuous"],
           "chinglish": [
-            { "bad": "I always want to vomit.", "why": "想吐的“想”不是 want；恶心说 I feel nauseous 或 sick to my stomach。" }
+            { "bad": "I always want to vomit.", "why": "want 是“想要”；想吐说 I feel nauseous 或 I feel sick。" }
           ],
           "sound": "nauseous 念 NAW-shus，只有两个音节"
         }
@@ -200,7 +199,7 @@
           ],
           "grammar": [],
           "chinglish": [
-            { "bad": "I also take some health care products.", "why": "“保健品”直译 health care products 像医疗用品；维生素这类叫 supplements。" }
+            { "bad": "I also take some health care products.", "why": "直译“保健品”，像在说医疗用品；维生素这类东西叫 supplements。" }
           ],
           "note": "布洛芬在美国常见的牌子是 Advil 和 Motrin，医生说牌子名也要听得懂。",
           "sound": "ibuprofen 念 eye-byoo-PRO-fen，重音在 PRO"
@@ -244,7 +243,7 @@
           ],
           "grammar": [],
           "chinglish": [
-            { "bad": "Do I need to keep an empty stomach?", "why": "“保持空腹”逐字直译；验血前不吃东西说 fast，空腹吃药才说 on an empty stomach。" }
+            { "bad": "Do I need to keep an empty stomach?", "why": "直译“保持空腹”；说 fast 或 come in on an empty stomach。" }
           ],
           "alt": [
             { "en": "Okay. Should I skip breakfast before the blood work?", "note": "skip breakfast 是“不吃早饭”，说得更具体。" }
@@ -311,7 +310,7 @@
           ],
           "grammar": ["modal-should"],
           "chinglish": [
-            { "bad": "Will you notify me the results?", "why": "notify 太正式，还漏了 of；说 call me with the results 或 let me know。" }
+            { "bad": "Will you notify me the results?", "why": "notify 太正式，后面还缺 of；口语说 call me with the results。" }
           ]
         },
         {
@@ -347,7 +346,7 @@
           ],
           "grammar": ["phrasal-verb"],
           "chinglish": [
-            { "bad": "I'm here to take my medicine.", "why": "take medicine 是“吃药”，像来这儿吃药；取药说 pick up a prescription。" }
+            { "bad": "I'm here to take my medicine.", "why": "take my medicine 是吃药；取药说 pick up a prescription。" }
           ],
           "note": "美国很多诊所直接把处方用电子方式发到你指定的药房，去了报名字和生日就行。"
         },
@@ -484,7 +483,7 @@
             ["double up", "一次吃双倍的量"]
           ],
           "grammar": [],
-          "note": "漏服怎么补，每种药不一样，以药袋上的说明和药剂师说的为准。"
+          "note": "漏服怎么补，每种药不一样，以药瓶标签上的说明和药剂师说的为准。"
         }
       ]
     }

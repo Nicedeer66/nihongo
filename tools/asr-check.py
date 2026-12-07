@@ -14,7 +14,7 @@ tools/audio-check.py 只能发现“句尾多了一段声音”，听不出念�
   pip install faster-whisper librosa
   HF_HUB_DISABLE_XET=1 python3 tools/asr-check.py          检查全部，列出对不上的
   加 --course ja                                            检查日语课：识别结果用 SudachiPy 转成假名读音，和注音逐字对比
-                                                            （需要 pip install sudachipy sudachidict_core，模型用多语言的 small）
+                                                            （需要 pip install sudachipy sudachidict_core，模型用多语言的 turbo，约 1.6GB）
   加 --ids                                                  只输出可疑的编号（一行一个）
   加 --accept s02-01 s03-03-a1                              确认这几段没问题（核对过识别结果之后）
 注意：识别程序自己也会听错，列出来的要看一眼识别结果再决定要不要重做。
@@ -31,7 +31,7 @@ CONTENT = ROOT / ("content" if JA else "content-en") / "scenes"
 FIELD = "ja" if JA else "en"
 CACHE = AUDIO / "asr.json"
 ACCEPTED = AUDIO / "asr-ok.json"
-MODEL = "small" if JA else "small.en"
+MODEL = "turbo" if JA else "small.en"   # 日语用 large-v3-turbo，small 的日语听错太多
 METHOD = MODEL + "+pad0.3"   # 识别方法变了就重新识别
 RUBY = re.compile(r"\{([^{}|]+)\|([^{}|]+)\}")
 
@@ -43,6 +43,15 @@ def hira(text: str) -> str:
 _tok = None
 
 
+def sudachi_only(text: str) -> str:
+    """给不带注音的句子用分词词典标读音（返回片假名），用来和识别结果在同一个标准下比较"""
+    global _tok
+    if _tok is None:
+        from sudachipy import dictionary
+        _tok = dictionary.Dictionary().create()
+    return "".join(m.reading_form() for m in _tok.tokenize(text))
+
+
 def reading(text: str) -> str:
     """日语句子的假名读音：带注音标记的取标好的读音，识别结果用 SudachiPy 标读音。只留假名和长音符号。"""
     global _tok
@@ -52,7 +61,7 @@ def reading(text: str) -> str:
         if _tok is None:
             from sudachipy import dictionary
             _tok = dictionary.Dictionary().create()
-        t = "".join(m.reading_form() for m in _tok.tokenize(text))
+        t = "".join(m.reading_form() for m in _tok.tokenize(re.sub(r"[\s?？!！、。,.「」…]", "", text)))
     return re.sub(r"[^ぁ-ゖー]", "", hira(t))
 
 UNITS = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
@@ -154,6 +163,13 @@ def main() -> None:
         reasons = []
         if JA:
             import difflib
+            # 识别结果只有汉字，看不出汉字念的是哪个音，所以这里只能查出整个词念错、多了或漏了音的情况。
+            # 文字和原句一样（标点、空格、数字写法不算）就算通过；不一样的，用同一个分词词典给两边标读音再比，
+            # 读音一样也算通过（比如识别程序写成了同音的别的汉字）。
+            pt = lambda x: re.sub(r"[\s、。，．,.!！?？「」『』（）()・…〜~ー-]", "", x)
+            plain_ref = RUBY.sub(r"\1", ref)
+            if pt(plain_ref) == pt(heard) or reading(sudachi_only(plain_ref)) == reading(heard) or reading(ref) == reading(heard):
+                continue
             a, b = reading(ref), reading(heard)
             sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
             for op, i1, i2, j1, j2 in sm.get_opcodes():

@@ -10,10 +10,10 @@
         {
           "id": "s13-01",
           "type": "say",
-          "en": "Hi, I just moved here, and I'd like to open a checking account.",
+          "en": "Hi, I'm new in town, and I'd like to open a checking account.",
           "zh": "你好，我刚搬来这边，想开一个支票账户。",
           "words": [
-            ["just moved here", "刚搬来这儿；说明自己是新来的"],
+            ["new in town", "刚来这儿；说自己是新搬来的"],
             ["open a checking account", "开一个支票账户，就是日常收付款用的活期账户"]
           ],
           "grammar": ["would-like"],
@@ -21,7 +21,7 @@
             { "bad": "Hi, I want to open a bank card.", "why": "卡不能 open。“办卡”其实是开户：open an account，借记卡是开户后给的。" }
           ],
           "alt": [
-            { "en": "Hi, I'm new in town, and I'm looking to open an account.", "note": "I'm looking to 是“我打算”，口语常用；new in town 是“刚来这儿”。" }
+            { "en": "Hi, I just moved here, and I'm looking to open an account.", "note": "just moved here 是“刚搬来”；I'm looking to 是“我打算”，口语常用。" }
           ],
           "note": "常见两种账户：checking 用来日常收付款、绑借记卡，savings 用来存钱。"
         },
@@ -75,13 +75,12 @@
           "en": "Also, can I use my lease as proof of address? I don't have any bills in my name yet.",
           "zh": "另外，我能用租房合同当地址证明吗？我名下还没有任何账单。",
           "words": [
-            ["my lease", "我的租房合同；美国人一般就叫 lease"],
             ["proof of address", "地址证明，比如水电账单、银行对账单"],
             ["in my name", "在我名下"]
           ],
           "grammar": ["can-i"],
           "chinglish": [
-            { "bad": "Can I use my rental contract to prove my address?", "why": "美国人很少说 rental contract，租房合同一般就叫 lease。" }
+            { "bad": "Can I use my lease as an address certificate?", "why": "“证明”不都是 certificate，那是证书；地址证明固定说 proof of address。" }
           ],
           "note": "开户要带哪些材料各家银行不一样，去之前最好打电话或上网问清楚。"
         }
@@ -301,7 +300,7 @@
           ],
           "grammar": ["polite-request"],
           "chinglish": [
-            { "bad": "Can you help me check whether it can use here?", "why": "手机不能当 use 的主语；东西能用说 it works，以人为主语才说 I can use it。" }
+            { "bad": "My phone has no lock. I bought it in China.", "why": "has no lock 像在说手机没设锁屏密码；没锁网说 it's unlocked。" }
           ],
           "alt": [
             { "en": "I think it's unlocked. Can you double-check that it'll work on your network?", "note": "double-check 是“再核实一下”；network 指运营商的网络。" }
@@ -385,7 +384,7 @@
           ],
           "grammar": ["present-perfect", "although"],
           "chinglish": [
-            { "bad": "I tried both, but only my home has this problem.", "why": "照“只有我家有这问题”直译，像房子出了毛病；说 it only happens at my place。" }
+            { "bad": "I tried both, but only my home has this problem.", "why": "直译“只有我家有这问题”，像房子坏了；说 it only happens at my place。" }
           ],
           "alt": [
             { "en": "Yep, did both. It only happens when I'm at home.", "note": "省掉主语的 did both 很口语；when I'm at home 说得更具体。" }
@@ -441,7 +440,7 @@
           ],
           "grammar": ["comparative"],
           "chinglish": [
-            { "bad": "Why my bill is so high this month?", "why": "直接问句要把 is 提前：Why is my bill so high? 只有间接问句才用陈述语序。" }
+            { "bad": "I want to consult about my bill.", "why": "consult 是请教专家、找顾问；问客服说 I have a question about。" }
           ],
           "alt": [
             { "en": "Hi, my bill looks a lot higher than usual. Can you tell me why?", "note": "先描述情况再问原因，语气更缓和。" }
@@ -471,7 +470,7 @@
           ],
           "grammar": ["reported-speech"],
           "chinglish": [
-            { "bad": "The salesman said there will be no activation fee.", "why": "转述过去说的话，时态一般往前退一步：will 变成 would。" }
+            { "bad": "The salesman told there would be no activation fee.", "why": "tell 后面要先接人：told me that…；不提听的人就用 said。" }
           ],
           "alt": [
             { "en": "Really? I was told at the store that there'd be no activation fee.", "note": "I was told 是“有人告诉我”，不点名是谁说的。" }

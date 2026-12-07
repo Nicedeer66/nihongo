@@ -99,7 +99,7 @@
           "en": "Thank you for calling. Please listen closely, as our menu options have changed.",
           "zh": "感谢您的来电。我们的菜单选项有变动，请仔细收听。",
           "words": [
-            ["listen closely", "仔细听"],
+            ["listen closely", "仔细听；语音菜单也常说 listen carefully"],
             ["menu options have changed", "菜单选项有变动；语音菜单的常见开场白"]
           ],
           "grammar": ["present-perfect"],
@@ -157,7 +157,7 @@
           "id": "s11-10",
           "type": "say",
           "en": "I just moved, and I need to get the power turned on at my new place.",
-          "zh": "我刚搬了家，新住处需要通电。",
+          "zh": "我刚搬了家，得把新住处的电开通。",
           "words": [
             ["I just moved", "我刚搬家；move 单用就是搬家"],
             ["get the power turned on", "把电开通；get 东西 done 是让人把事办好"],
@@ -187,7 +187,7 @@
             ["get a haircut", "（找人）剪头发"],
             ["any openings", "还有空档吗；opening 指还能约的时段"]
           ],
-          "grammar": ["softener", "causative"],
+          "grammar": ["softener"],
           "chinglish": [
             { "bad": "I want to cut my hair this week.", "why": "cut my hair 像自己动手剪；请理发师剪说 get a haircut。" },
             { "bad": "Do you have free time this week?", "why": "free time 是业余时间，像在约对方出去玩；问店里有没有空档说 openings。" }
@@ -381,7 +381,7 @@
             { "bad": "Can I advance it to Wednesday?", "why": "advance 不这么用；预约往前挪说 move it up，往后挪说 push it back。" }
           ],
           "alt": [
-            { "en": "I'm stuck at work that day. Any chance I could switch to Wednesday?", "note": "stuck at work 是被工作绊住走不开；switch 提前推后都能用。" }
+            { "en": "I'll be stuck at work that day. Any chance I could switch to Wednesday?", "note": "stuck at work 是被工作绊住走不开；switch 提前推后都能用。" }
           ]
         },
         {

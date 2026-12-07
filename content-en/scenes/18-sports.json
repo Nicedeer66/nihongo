@@ -227,7 +227,7 @@
           ],
           "grammar": ["conditional", "phrasal-verb"],
           "chinglish": [
-            { "bad": "If I ask for leave, can I have a supplementary class?", "why": "ask for leave 是向单位请假；补课说 make it up，supplementary 太书面。" }
+            { "bad": "If I ask for leave, can I have a supplementary class?", "why": "ask for leave 是跟单位请假；补课说 make it up 就行。" }
           ],
           "note": "能不能补课、怎么补，各家规定不同，报名时问清楚。"
         }
@@ -249,7 +249,7 @@
           ],
           "grammar": ["past-simple"],
           "chinglish": [
-            { "bad": "Is this the gathering place of the running club?", "why": "gathering place 直译“集合地点”，很生硬；说 Is this where we meet?" }
+            { "bad": "Is this the gathering place of the running club?", "why": "gathering place 太生硬；问集合地点说 Is this where we meet?" }
           ]
         },
         {
@@ -430,7 +430,7 @@
           ],
           "grammar": ["should-have"],
           "chinglish": [
-            { "bad": "I should warm up before.", "why": "后悔没做的事用 should have warmed up；should warm up 指以后。" }
+            { "bad": "I should have warm up first.", "why": "should have 后面接过去分词 warmed，不能用原形 warm。" }
           ],
           "sound": "should have 口语常弱读成 should've，像 shoulda"
         },

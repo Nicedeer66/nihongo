@@ -50,7 +50,7 @@
           ],
           "grammar": ["going-to"],
           "chinglish": [
-            { "bad": "The beach is good, but the people will be too much.", "why": "people 不说 too much，要说 too many people；人挤人常说 packed。" }
+            { "bad": "The beach is good, but the people will be too much.", "why": "people 不说 too much，要说 too many people；人挤人说 packed。" }
           ],
           "alt": [
             { "en": "I love the beach, but it'll be a zoo on a holiday weekend.", "note": "a zoo 口语里形容地方乱哄哄、人挤人。" }
@@ -60,11 +60,11 @@
           "id": "s20-04",
           "type": "hear",
           "who": "朋友",
-          "en": "True. And it'd be cooler up there, too. How far of a drive is it?",
-          "zh": "也对。而且山上也凉快些。开车过去要多远？",
+          "en": "True. And it'd be cooler up there, too. How long of a drive is it?",
+          "zh": "也对。而且山上也凉快些。开车过去要多久？",
           "words": [
             ["it'd be cooler", "会更凉快；it'd 是 it would"],
-            ["How far of a drive", "开车要多远；也常说 How long of a drive"]
+            ["How long of a drive", "开车要多久；口语常这么问，也说 How far is it"]
           ],
           "grammar": ["comparative"]
         },
@@ -78,7 +78,7 @@
           ],
           "grammar": ["conditional"],
           "chinglish": [
-            { "bad": "If we go out early on Friday, we can avoid the traffic jam.", "why": "出发说 leave，go out 多指出去玩、出去吃饭；避开堵车常说 beat the traffic。" }
+            { "bad": "If we go out early on Friday, we can avoid the traffic jam.", "why": "出发说 leave，go out 多指出去玩；避开堵车常说 beat the traffic。" }
           ],
           "alt": [
             { "en": "Like four hours. We'd just have to leave early to beat the traffic.", "note": "We'd have to 是“那咱们就得……”，口气更随意。" }
@@ -114,7 +114,7 @@
           ],
           "grammar": ["softener"],
           "chinglish": [
-            { "bad": "It's good, but I want to stay somewhere close to the nature.", "why": "“大自然”是 nature，前面不加 the；说偏好用 I was kind of hoping 更委婉。" }
+            { "bad": "It's good, but I want to stay somewhere close to the nature.", "why": "“大自然”是 nature，不加 the；用 I was kind of hoping 更委婉。" }
           ],
           "alt": [
             { "en": "That's cool, but I'd kind of prefer a cabin in the woods.", "note": "I'd prefer 直接说偏好，加 kind of 语气软一些。" }
@@ -142,7 +142,7 @@
           ],
           "grammar": [],
           "chinglish": [
-            { "bad": "Why not we do both?", "why": "Why not 后面直接跟动词原形：Why not do both? 或说 Why don't we。" }
+            { "bad": "Why not we do both?", "why": "Why not 直接跟动词原形：Why not do both? 或说 Why don't we。" }
           ],
           "alt": [
             { "en": "Could we do one night of each?", "note": "one night of each 是“两种各住一晚”，更简洁。" }
@@ -159,7 +159,7 @@
           ],
           "grammar": ["relative-clause", "will-offer"],
           "chinglish": [
-            { "bad": "I will find a cabin which Wi-Fi is good.", "why": "“它的网”要用 whose：a cabin whose Wi-Fi is good；口语更常说 that has。" }
+            { "bad": "I will find a cabin which Wi-Fi is good.", "why": "which 不能表示“它的”，要用 whose；口语更常说 a cabin that has。" }
           ]
         }
       ]
@@ -240,7 +240,7 @@
           ],
           "grammar": ["polite-request"],
           "chinglish": [
-            { "bad": "Let's each take a step back. 130 dollars?", "why": "直译“各退一步”，take a step back 是“冷静想想”；说 meet in the middle。" }
+            { "bad": "Let's each take a step back. 130 dollars?", "why": "take a step back 是冷静想想，不是让价；说 meet in the middle。" }
           ],
           "alt": [
             { "en": "Can we split the difference? $130, and I'll pay cash.", "note": "split the difference 是差价对半分，和上句意思一样。" }
@@ -306,7 +306,7 @@
           "grammar": [],
           "chinglish": [
             { "bad": "Listen to me first.", "why": "Listen to me 语气偏重，像要训人；想让对方先听完，说 Hear me out。" },
-            { "bad": "And the road will be very blocked.", "why": "blocked 是路被封了、过不去；堵车说 sit in traffic 或 traffic is bad。" }
+            { "bad": "And the road will be very blocked.", "why": "blocked 是路被封了；堵车说 sit in traffic 或 traffic is bad。" }
           ]
         },
         {
@@ -334,18 +334,18 @@
         {
           "id": "s20-21",
           "type": "say",
-          "en": "Hey, do you have a sec? I wanted to talk about the kitchen.",
-          "zh": "嘿，你有空吗？我想聊聊厨房的事。",
+          "en": "Hey, I wanted to talk to you about the kitchen real quick.",
+          "zh": "嘿，我想跟你简单聊几句厨房的事。",
           "words": [
-            ["do you have a sec", "有空吗？sec 是 second，意思是占用你一会儿"],
-            ["I wanted to talk about", "我想聊聊……；用过去时显得委婉"]
+            ["I wanted to talk to you about", "我想跟你聊聊……；用过去时显得委婉"],
+            ["real quick", "很快、就几句；口语里 quick 常当副词用"]
           ],
           "grammar": ["softener"],
           "chinglish": [
             { "bad": "Do you have time? I have something to discuss with you.", "why": "something to discuss 像要谈严肃的大事，对方会紧张；直接说想聊什么。" }
           ],
           "alt": [
-            { "en": "Hey, got a minute? Can we talk about the kitchen real quick?", "note": "got a minute 是“有一分钟吗”；real quick 表示不会占用太久。" }
+            { "en": "Hey, got a minute? Can we talk about the kitchen?", "note": "先问对方有没有空再说事，也很常见；got a minute 是“有空吗”。" }
           ]
         },
         {
@@ -428,16 +428,15 @@
         {
           "id": "s20-27",
           "type": "say",
-          "en": "That's really nice of you, but I'd rather just get an Uber.",
-          "zh": "你真好，不过我还是叫个 Uber 吧。",
+          "en": "I appreciate it, but I think I'll play it safe and get an Uber.",
+          "zh": "谢谢你的好意，不过我还是稳妥点，叫个 Uber 吧。",
           "words": [
-            ["That's really nice of you", "你真好；先领对方的好意"],
-            ["I'd rather just", "我还是……吧；would rather 后面直接跟动词原形"]
+            ["I appreciate it, but", "谢谢你的好意，不过……；先领情再婉拒"],
+            ["play it safe", "稳妥起见、不冒险；也不用点破对方喝了酒"]
           ],
-          "grammar": ["would-rather"],
+          "grammar": ["softener", "will-offer"],
           "chinglish": [
-            { "bad": "Thanks, but I'd rather to take an Uber.", "why": "would rather 后面直接跟动词原形，不加 to。" },
-            { "bad": "You drank, so I won't take your car.", "why": "take your car 像要把车开走，“坐你的车”是 ride with you；点破喝酒也像指责。" }
+            { "bad": "You drank, so I won't take your car.", "why": "take your car 像要把车开走，坐车说 ride with you；直接点破喝酒也像指责。" }
           ]
         },
         {
@@ -464,7 +463,7 @@
           ],
           "grammar": ["conditional", "softener"],
           "chinglish": [
-            { "bad": "For safety, you'd better not drive.", "why": "For safety 是直译“为了安全”，像告示牌；you'd better 带命令口气，对朋友显得冲。" }
+            { "bad": "For safety, you'd better not drive.", "why": "For safety 像告示牌用语；you'd better 带命令口气，对朋友显得冲。" }
           ],
           "alt": [
             { "en": "I know, but humor me and leave the car here tonight.", "note": "humor me 是“就依我这一回”，半开玩笑地坚持。" }
@@ -474,15 +473,16 @@
         {
           "id": "s20-30",
           "type": "say",
-          "en": "You can pick it up tomorrow. I'll even come with you.",
-          "zh": "车明天再来取嘛。我还可以陪你一起来。",
+          "en": "We can split an Uber, and I'll come with you to pick up the car tomorrow.",
+          "zh": "咱们合叫一辆 Uber 吧，明天我陪你来取车。",
           "words": [
-            ["pick it up", "把（车）取回来"],
-            ["I'll even", "我甚至还可以……；表示愿意多做一步"]
+            ["split an Uber", "合叫一辆 Uber，一起坐、车费平摊"],
+            ["come with you", "陪你一起去；比 accompany 口语"],
+            ["pick up the car", "把车取回来"]
           ],
           "grammar": ["phrasal-verb", "will-offer"],
           "chinglish": [
-            { "bad": "I can accompany you tomorrow.", "why": "accompany 偏正式，像陪同领导视察；口语说 I'll come with you。" }
+            { "bad": "Tomorrow I can accompany you to take the car.", "why": "accompany 像陪同视察，太正式；口语说 come with you，取车说 pick up。" }
           ]
         }
       ]

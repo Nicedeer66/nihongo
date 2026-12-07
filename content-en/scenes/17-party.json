@@ -31,7 +31,7 @@
           ],
           "grammar": ["fixed"],
           "chinglish": [
-            { "bad": "OK, what do I need to prepare?", "why": "prepare 听着郑重，像要准备材料；问聚餐带什么，说 bring 或 make 就行。" }
+            { "bad": "OK, count me one! What do people usually bring?", "why": "直译“算我一个”，英语不这么说；要说 count me in，in 是“算在里面”。" }
           ],
           "alt": [
             { "en": "I'm in! What should I bring?", "note": "更简短；I'm in 和 count me in 一样是“算我一个”。" }
@@ -158,7 +158,7 @@
           ],
           "grammar": ["so-such", "present-perfect"],
           "chinglish": [
-            { "bad": "Your home is very warm.", "why": "warm 说的是温度；“温馨”说 cozy。" },
+            { "bad": "Your home is very warm.", "why": "warm 容易听成屋里暖和；“温馨”说 cozy。" },
             { "bad": "Your house is decorated very beautifully.", "why": "被动句像在点评装修；夸人家布置说 I love what you've done with it。" }
           ],
           "alt": [
@@ -202,7 +202,7 @@
         {
           "id": "s17-13",
           "type": "say",
-          "en": "This pie is amazing. Did you make it from scratch?",
+          "en": "This pie is so good. Did you make it from scratch?",
           "zh": "这个派太好吃了。是你从零开始自己做的吗？",
           "words": [
             ["from scratch", "从零开始做，不用现成的半成品"]

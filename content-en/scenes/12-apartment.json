@@ -298,7 +298,7 @@
           ],
           "grammar": ["gerund-infinitive"],
           "chinglish": [
-            { "bad": "The key always gets stuck and can't screw.", "why": "转钥匙用 turn，screw 是拧螺丝；东西怎么也弄不动说 won't turn。" }
+            { "bad": "My key is always stuck in the lock.", "why": "always stuck 像一直卡着拔不出来；老是卡住说 keeps getting stuck。" }
           ]
         },
         {
@@ -457,7 +457,7 @@
           ],
           "grammar": ["past-simple"],
           "chinglish": [
-            { "bad": "These scratches are not made by me.", "why": "划痕是以前弄的，不能用 are made；说 were already there 只摆事实。" },
+            { "bad": "These scratches are not made by me.", "why": "时态不对，该用 weren't；而且像急着撇清，说 were already there 只摆事实。" },
             { "bad": "When I lived in, there were already these scratches.", "why": "“搬进来”是 move in；live in 是“住在”，后面要跟地点。" }
           ],
           "alt": [
