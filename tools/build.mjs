@@ -4,6 +4,7 @@
 //   dist/static.html     纯本地：不同步，回翻后自己对照打分，双击就能打开
 //   dist/artifact.html   在线试用页用的片段（不带 <html>/<body> 外壳）
 //   dist/content.json    服务器批改时用来查句子
+import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, copyFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -49,7 +50,11 @@ const audioDir = join(root, EN ? 'audio-en' : 'audio');
 const audio = existsSync(audioDir)
   ? readdirSync(audioDir).filter(f => f.endsWith('.mp3')).map(f => f.replace(/\.mp3$/, ''))
   : [];
-const content = { scenes, grammar, audio };
+// 每段音频的版本号（按文件内容算）。页面请求 audio/编号.mp3?v=版本号，音频重新生成后地址跟着变，
+// 手机就不会继续放缓存里的旧音频（音频允许缓存 7 天）
+const fileVersion = file => createHash('sha1').update(readFileSync(file)).digest('hex').slice(0, 8);
+const audioV = Object.fromEntries(audio.map(id => [id, fileVersion(join(audioDir, id + '.mp3'))]));
+const content = { scenes, grammar, audio, audioV };
 mkdirSync(join(root, 'src/app/generated'), { recursive: true });
 writeFileSync(join(root, 'src/app/generated/content.json'), JSON.stringify(content));
 
@@ -63,8 +68,9 @@ if (hasFonts) {
   const core = JSON.parse(read('fonts/ranges.json')).core;
   for (const w of [500, 700]) {
     // 后声明的优先：核心字用小文件，其余汉字才会触发下载补充文件
-    fontCss += `@font-face{font-family:'NH Maru';font-weight:${w};font-display:swap;src:url(fonts/nh-maru-${w}-ext.woff2) format('woff2');unicode-range:U+3400-4DBF,U+4E00-9FFF,U+F900-FAFF}\n`;
-    fontCss += `@font-face{font-family:'NH Maru';font-weight:${w};font-display:swap;src:url(fonts/nh-maru-${w}-core.woff2) format('woff2');unicode-range:${core}}\n`;
+    const v = f => fileVersion(join(root, 'fonts', f));
+    fontCss += `@font-face{font-family:'NH Maru';font-weight:${w};font-display:swap;src:url(fonts/nh-maru-${w}-ext.woff2?v=${v(`nh-maru-${w}-ext.woff2`)}) format('woff2');unicode-range:U+3400-4DBF,U+4E00-9FFF,U+F900-FAFF}\n`;
+    fontCss += `@font-face{font-family:'NH Maru';font-weight:${w};font-display:swap;src:url(fonts/nh-maru-${w}-core.woff2?v=${v(`nh-maru-${w}-core.woff2`)}) format('woff2');unicode-range:${core}}\n`;
   }
 }
 const ARTIFACT_HEAD = '<meta name="claude:viewport-fit-sides" content="cover">\n' +

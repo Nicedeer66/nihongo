@@ -1,7 +1,8 @@
 // 部署在 Cloudflare Workers 上的版本，和 server/server.mjs 做同样的事：
 // 发网页、口令登录、保存和同步学习记录、调用 AI 批改。
 // 学习记录存在 Cloudflare KV（绑定名 STORE）。网页、字体、音频也存在同一个 KV 里，
-// 由 tools/deploy.mjs 上传：每个文件一个 file:/路径 键，asset-manifest 记着每个文件的类型和版本。
+// 由 tools/deploy.mjs 上传：每个文件一个 file:/路径@版本 键，asset-manifest-v2 记着每个文件的类型和版本。
+// 键里带版本，文件一换就是新的键，读的时候可以放心让 Cloudflare 缓存很久，不会读到旧内容。
 //
 // 需要在 Cloudflare 里设置的机密（Settings → Variables and Secrets，类型选 Secret）：
 //   APP_PASSPHRASE   登录口令
@@ -169,7 +170,7 @@ async function handleApi(request, env) {
 let manifestCache = { at: 0, data: null };
 async function manifest(env) {
   if (manifestCache.data && Date.now() - manifestCache.at < 60000) return manifestCache.data;
-  const raw = await env.STORE.get('asset-manifest', { cacheTtl: 60 });
+  const raw = await env.STORE.get('asset-manifest-v2', { cacheTtl: 60 });
   manifestCache = { at: Date.now(), data: raw ? JSON.parse(raw) : {} };
   return manifestCache.data;
 }
@@ -190,7 +191,7 @@ async function serveFile(request, env) {
     'referrer-policy': 'same-origin',
   };
   if (request.headers.get('if-none-match') === etag) return new Response(null, { status: 304, headers });
-  const body = await env.STORE.get(`file:${path}`, { type: 'arrayBuffer', cacheTtl: longCache ? 86400 : 60 });
+  const body = await env.STORE.get(`file:${path}@${info.hash}`, { type: 'arrayBuffer', cacheTtl: 86400 });
   if (!body) return new Response('Not found', { status: 404 });
   return new Response(request.method === 'HEAD' ? null : body, { headers });
 }

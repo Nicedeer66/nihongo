@@ -54,7 +54,8 @@ export function play(sentence, { slow = false, rate = 1, onEnd } = {}) {
   stop();
   const id = sentence && sentence.id;
   if (id && files.has(id)) {
-    current = new Audio(`${AUDIO_BASE}${id}.mp3`);
+    const v = content.audioV && content.audioV[id];
+    current = new Audio(`${AUDIO_BASE}${id}.mp3${v ? `?v=${v}` : ''}`);
     current.playbackRate = (slow ? 0.7 : 1) * rate;
     if (onEnd) current.addEventListener('ended', onEnd);
     current.play().catch(() => {});

@@ -26,7 +26,11 @@ const TYPES = {
   '.mp3': 'audio/mpeg', '.png': 'image/png', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.txt': 'text/plain; charset=utf-8',
 };
 const SKIP = new Set(['artifact.html', 'static.html', '.assetsignore']);
-const MANIFEST_KEY = 'asset-manifest';
+// 文件存在 file:/路径@版本 键里（版本按内容算），清单在 asset-manifest-v2。
+// 以前的做法是 file:/路径 和 asset-manifest，同一个键会被覆盖，Cloudflare 缓存着旧内容时会读到旧文件；
+// 发布时顺便删掉旧做法留下的键。
+const MANIFEST_KEY = 'asset-manifest-v2';
+const OLD_MANIFEST_KEY = 'asset-manifest';
 
 // 每门课各用一个 KV：日语课的写在 wrangler.toml 开头，英语课的写在 [env.en] 下面
 const toml = readFileSync(join(root, 'wrangler.toml'), 'utf8').split('[env.en]');
@@ -78,7 +82,8 @@ const changed = Object.keys(files).filter(p => !old[p] || old[p].hash !== files[
 const removed = Object.keys(old).filter(p => !files[p]);
 console.log(`网页文件共 ${Object.keys(files).length} 个，要上传 ${changed.length} 个，要删除 ${removed.length} 个`);
 
-const entry = p => ({ key: `file:${p}`, value: readFileSync(files[p].file).toString('base64'), base64: true });
+const fileKey = (p, hash) => `file:${p}@${hash}`;
+const entry = p => ({ key: fileKey(p, files[p].hash), value: readFileSync(files[p].file).toString('base64'), base64: true });
 for (let i = 0; i < changed.length;) {
   // 每批不超过约 8MB
   const batch = [];
@@ -108,6 +113,11 @@ if (local) {
   console.log('已写入本地 KV');
 } else {
   await remoteBulk('PUT', manifestEntry);
-  if (removed.length) await remoteBulk('DELETE', removed.map(p => `file:${p}`));
   run(['deploy', ...envArgs]);
+  // 新的 Worker 发布以后，再删掉用不到的旧文件：改过的文件的旧版本、已经删掉的文件、旧做法留下的键
+  const stale = [...changed.filter(p => old[p]), ...removed].map(p => fileKey(p, old[p].hash));
+  const legacy = await remoteGet(OLD_MANIFEST_KEY);
+  if (legacy) stale.push(...Object.keys(JSON.parse(legacy)).map(p => `file:${p}`), OLD_MANIFEST_KEY);
+  for (let i = 0; i < stale.length; i += 5000) await remoteBulk('DELETE', stale.slice(i, i + 5000));
+  if (stale.length) console.log(`删掉旧文件 ${stale.length} 个`);
 }
