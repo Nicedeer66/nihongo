@@ -112,9 +112,11 @@ export const TTS_READING = new Set([
   '最後尾', '番号札', '今日中', '風邪', '風邪薬',
   '十分', '三十分', '四時', '四時半', '四人', '四日', '四番', '三日', '八日', '一日', '一日中', '五日間', '一人', '二人', '一人暮',
 ]);
+// 按注音也念不清的个别词，换一种写法交给语音合成（实测：「しききん」念得像「しきん」）
+export const TTS_SPELLING = new Map([['敷金', '敷き金']]);
 export function ttsText(text, { alt = false } = {}) {
   const useReading = p => p.r && (/[0-9０-９]/.test(p.t) || TTS_READING.has(p.t) || (alt && !p.t.includes('何')));
-  let t = parse(text).map(p => (useReading(p) ? p.r : p.t)).join('');
+  let t = parse(text).map(p => TTS_SPELLING.get(p.t) || (useReading(p) ? p.r : p.t)).join('');
   for (const [latin, katakana] of SPOKEN) t = t.split(latin).join(katakana);
   return t;
 }

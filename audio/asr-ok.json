@@ -3,13 +3,17 @@
   "hash": "d82ac1369dc94c40|turbo+pad0.3",
   "heard": "いえ、ありません。"
  },
- "s03-02-a1": {
-  "hash": "b3d3c13d4d354979|turbo+pad0.3",
-  "heard": "京都まで大人に舞お願いします"
- },
  "s03-14-a1": {
   "hash": "a69e7ff970506a10|turbo+pad0.3",
   "heard": "雷網は何番の出口ですか?"
+ },
+ "s03-28-a1": {
+  "hash": "bc9ec622be04e4ba|turbo+pad0.3",
+  "heard": "キンナ各自はどこで降りればいいですか"
+ },
+ "s03-29": {
+  "hash": "ff93bde65a74cc6f|turbo+pad0.3",
+  "heard": "金隠し道で降りてください"
  },
  "s05-01": {
   "hash": "99bc1ed49fee6e02|turbo+pad0.3",
@@ -26,6 +30,10 @@
  "s08-17": {
   "hash": "2d62ed518600d51c|turbo+pad0.3",
   "heard": "入り口の横にコインドッカーがございます。"
+ },
+ "s09-08": {
+  "hash": "92f9e4a18e1d0eec|turbo+pad0.3",
+  "heard": "風薬はありますか?"
  },
  "s09-16-a1": {
   "hash": "82a113b8573f812a|turbo+pad0.3",
@@ -44,12 +52,16 @@
   "heard": "おはようございます。昨夜はゆっくりお休みになれましたか?"
  },
  "s12-30": {
-  "hash": "475774eaf9f53788|turbo+pad0.3",
+  "hash": "b2fa6fdda46cef18|turbo+pad0.3",
   "heard": "じゃあ白川号に一泊しようと思います"
  },
  "s12-30-a1": {
-  "hash": "ced05de4f3e8b06e|turbo+pad0.3",
+  "hash": "4e685a0a358590a6|turbo+pad0.3",
   "heard": "じゃあ、白川号に一泊します。"
+ },
+ "s13-17": {
+  "hash": "52067bbd77a2f46a|turbo+pad0.3",
+  "heard": "こちらが見積もりです時期金、霊金、仲介手数料などが含まれています"
  },
  "s15-09": {
   "hash": "974575a42d0122dc|turbo+pad0.3",
@@ -58,14 +70,6 @@
  "s15-10": {
   "hash": "d9c49dd50db008d4|turbo+pad0.3",
   "heard": "振込もこの絵、TMでできますか?"
- },
- "s16-07": {
-  "hash": "e06fbe3d8f9c7f53|turbo+pad0.3",
-  "heard": "明日は3時が4時半でしたらお取りできます"
- },
- "s16-15-a1": {
-  "hash": "1b103201a5dee6ed|turbo+pad0.3",
-  "heard": "わかりました。4時頃いきます。"
  },
  "s16-29": {
   "hash": "0b4e948501610e82|turbo+pad0.3",
@@ -84,16 +88,12 @@
   "heard": "え?もう行ったんだ。どうだった?"
  },
  "s18-10": {
-  "hash": "d49bebd43376c085|turbo+pad0.3",
-  "heard": "うん、30分くらい並んだよ。"
+  "hash": "6f4b629a38d8bc2f|turbo+pad0.3",
+  "heard": "うん、30分くらい並んだよ"
  },
  "s18-10-a1": {
-  "hash": "492a91aa1f93f5de|turbo+pad0.3",
+  "hash": "2c521d22a593d657|turbo+pad0.3",
   "heard": "うん、30分くらい待ったよ"
- },
- "s18-14": {
-  "hash": "f79ab837ae7417af|turbo+pad0.3",
-  "heard": "日曜日は一日中家でゴロゴロしてた"
  },
  "s18-18": {
   "hash": "150e8743fe19f510|turbo+pad0.3",
@@ -122,9 +122,5 @@
  "s19-27": {
   "hash": "037c540160e96e7c|turbo+pad0.3",
   "heard": "入口の近くにいるよ青い子と来てる"
- },
- "s19-29": {
-  "hash": "0683dc69e51789fd|turbo+pad0.3",
-  "heard": "うーん気にしないで映画まだ間に合うよ"
  }
 }

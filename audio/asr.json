@@ -552,12 +552,12 @@
   "heard": "金閣事はどこでおりますか"
  },
  "s03-28-a1": {
-  "hash": "0c1c7c65ba1e0030|turbo+pad0.3",
-  "heard": "亀角寺はどこで降りればいいですか"
+  "hash": "bc9ec622be04e4ba|turbo+pad0.3",
+  "heard": "キンナ各自はどこで降りればいいですか"
  },
  "s03-29": {
-  "hash": "1f691f8c7056cf77|turbo+pad0.3",
-  "heard": "カネカク自動で降りてください"
+  "hash": "ff93bde65a74cc6f|turbo+pad0.3",
+  "heard": "金隠し道で降りてください"
  },
  "s03-30": {
   "hash": "93e5e021c719503e|turbo+pad0.3",
@@ -700,8 +700,8 @@
   "heard": "部屋を変えてもらえますか?"
  },
  "s04-23-a1": {
-  "hash": "bb49316cb0e616d7|turbo+pad0.3",
-  "heard": "部屋を変えたいんですか?"
+  "hash": "09158535e9033668|turbo+pad0.3",
+  "heard": "部屋を変えたいんですが"
  },
  "s04-24": {
   "hash": "651156e773e356f8|turbo+pad0.3",
@@ -1080,8 +1080,8 @@
   "heard": "お会計をお願いします。"
  },
  "s06-21-a1": {
-  "hash": "2aa5fe692956e629|turbo+pad0.3",
-  "heard": "いつ、お会計お願いします。"
+  "hash": "f7d4ce27c800453a|turbo+pad0.3",
+  "heard": "お会計お願いします"
  },
  "s06-21-a2": {
   "hash": "4266aaf133243d5e|turbo+pad0.3",
@@ -1544,11 +1544,11 @@
   "heard": "お腹も少し痛いです。"
  },
  "s09-08": {
-  "hash": "6d6e9d24d9b63886|turbo+pad0.3",
-  "heard": "肺薬はありますか?"
+  "hash": "92f9e4a18e1d0eec|turbo+pad0.3",
+  "heard": "風薬はありますか?"
  },
  "s09-08-a1": {
-  "hash": "91d77862e9c9b751|turbo+pad0.3",
+  "hash": "0dcb4a3c8e750ab1|turbo+pad0.3",
   "heard": "風邪の薬はありますか?"
  },
  "s09-09": {
@@ -1856,8 +1856,8 @@
   "heard": "先にお風呂に入りたいので7時でお願いします"
  },
  "s11-07-a1": {
-  "hash": "0416b21c05a9ff56|turbo+pad0.3",
-  "heard": "滝にお風呂に入りたいので7時にします。"
+  "hash": "8a3fdf82208a690b|turbo+pad0.3",
+  "heard": "先にお風呂に入りたいので、7時にします。"
  },
  "s11-08": {
   "hash": "4207be85f6f6e02d|turbo+pad0.3",
@@ -2124,11 +2124,11 @@
   "heard": "週末は混むので予約しておくと安心ですよ"
  },
  "s12-30": {
-  "hash": "a067dea544c4338c|turbo+pad0.3",
-  "heard": "じゃあ、白川豪に一泊しようと思います。"
+  "hash": "b2fa6fdda46cef18|turbo+pad0.3",
+  "heard": "じゃあ白川号に一泊しようと思います"
  },
  "s12-30-a1": {
-  "hash": "f4dba5b3dad7717d|turbo+pad0.3",
+  "hash": "4e685a0a358590a6|turbo+pad0.3",
   "heard": "じゃあ、白川号に一泊します。"
  },
  "s13-01": {
@@ -2224,8 +2224,8 @@
   "heard": "初期費用はいくらぐらいですか?"
  },
  "s13-17": {
-  "hash": "5ed081af77a16efd|turbo+pad0.3",
-  "heard": "こちらが見積もりです資金、霊金、仲介手数料などが含まれています"
+  "hash": "52067bbd77a2f46a|turbo+pad0.3",
+  "heard": "こちらが見積もりです時期金、霊金、仲介手数料などが含まれています"
  },
  "s13-18": {
   "hash": "bfe893aa8e747eb9|turbo+pad0.3",
@@ -3000,11 +3000,11 @@
   "heard": "いいなあ、並んだ?"
  },
  "s18-10": {
-  "hash": "d8229ff7eae21110|turbo+pad0.3",
+  "hash": "6f4b629a38d8bc2f|turbo+pad0.3",
   "heard": "うん、30分くらい並んだよ"
  },
  "s18-10-a1": {
-  "hash": "78dbaf1b26300929|turbo+pad0.3",
+  "hash": "2c521d22a593d657|turbo+pad0.3",
   "heard": "うん、30分くらい待ったよ"
  },
  "s18-11": {
@@ -3096,8 +3096,8 @@
   "heard": "今週の土曜日、暇。"
  },
  "s19-01-a1": {
-  "hash": "9c71c151a6b33f30|turbo+pad0.3",
-  "heard": "温州の土曜日、空いてる?"
+  "hash": "d451b733e7ada744|turbo+pad0.3",
+  "heard": "今週の土曜日空いてる?"
  },
  "s19-02": {
   "hash": "4ab85d455bbf614b|turbo+pad0.3",

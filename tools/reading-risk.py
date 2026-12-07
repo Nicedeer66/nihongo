@@ -20,6 +20,10 @@ from sudachipy import dictionary, tokenizer
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RUBY = re.compile(r"\{([^{}|]+)\|([^{}|]+)\}")
 KANJI = re.compile(r"[㐀-䶿一-鿿々〆ヶ]")
+# src/shared/ruby.mjs 里 TTS_READING、TTS_SPELLING 登记过的词，交给语音合成时用的是注音（或指定写法），不用再听
+_ruby = (ROOT / "src" / "shared" / "ruby.mjs").read_text(encoding="utf8")
+BY_READING = set(re.findall(r"'([^']+)'", re.search(r"TTS_READING = new Set\(\[(.*?)\]\)", _ruby, re.S).group(1)))
+BY_READING |= set(re.findall(r"\['([^']+)',", re.search(r"TTS_SPELLING = new Map\(\[(.*?)\]\)", _ruby, re.S).group(1)))
 
 
 def hira(text: str) -> str:
@@ -45,7 +49,8 @@ def risks(markup: str, tok):
     # 注音片段的边界和每个字的“我们的读音”
     ours, bounds, pos = [], {0}, 0
     for text, reading in ps:
-        ours.append((pos, pos + len(text), reading if reading else text, bool(reading) and not re.search(r"[0-9０-９]", text)))
+        ours.append((pos, pos + len(text), reading if reading else text,
+                     bool(reading) and not re.search(r"[0-9０-９]", text) and text not in BY_READING))
         pos += len(text)
         bounds.add(pos)
     tokens, pos = [], 0

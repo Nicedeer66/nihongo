@@ -9,6 +9,7 @@
 //   node tools/tts.mjs s06-24     只重做这一句（包括它的备选说法）
 //   加 --course en                英语课：读 content-en/，存到 audio-en/
 //   node tools/tts.mjs --course en s01-23 s06-02-a1   英语课重做这几段（编号要写全，备选说法写 -a1）
+//   加 --exact                     日语也只重做写出的这几段，不带上备选说法
 //   再加 --alt                     用备用写法（英语 it 写成 itt；日语汉字词换成注音），重做几次还念错时用
 // 英语课生成后要跑 tools/asr-check.py（语音识别检查），念错的按上面的方法重做。
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, unlinkSync, rmSync } from 'node:fs';
@@ -24,6 +25,9 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
 const ci = args.indexOf('--course');
 const course = getCourse(ci >= 0 ? args.splice(ci, 2)[1] : 'ja');
+const xi = args.indexOf('--exact');
+const EXACT = xi >= 0;
+if (EXACT) args.splice(xi, 1);
 const ai = args.indexOf('--alt');
 const ALT = ai >= 0;
 if (ALT) args.splice(ai, 1);
@@ -71,7 +75,7 @@ for (const id of Object.keys(manifest)) {
 // 版本号按平常的朗读文字算；用了备用写法的，实际交给语音合成的文字另外记在 text 里
 const spoken = (src, alt) => course.ttsText(src, { alt });
 const todo = [...items].filter(([id, src]) => {
-  if (only.length) return EN ? only.includes(id) : only.some(o => id === o || id.startsWith(o + '-a'));
+  if (only.length) return EN || EXACT ? only.includes(id) : only.some(o => id === o || id.startsWith(o + '-a'));
   return !manifest[id] || manifest[id].hash !== hash(spoken(src, false)) || !existsSync(join(audioDir, `${id}.mp3`));
 });
 if (only.length && !todo.length) console.error(`没找到这些编号：${only.join(' ')}`);
