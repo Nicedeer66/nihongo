@@ -76,11 +76,13 @@ function spokenNumbers(text) {
 }
 
 // 交给 DeepSeek 语音合成的文字。它主要是为中文训练的，碰到短的、看不出语言的写法会自己猜：
-// 「Ugh」常被念成字母 U（听着像 you），写成 Uhh-g 念出来才接近 ugh。
+// 「Ugh」常被念成字母 U（听着像 you），写成 Uhh-g 念出来才接近 ugh。下面几条都是实测出来的。
 // alt：备用写法，it 写成 itt，重做几次还念成字母 I T 时用（tools/tts.mjs --alt）。
 export function ttsTextEn(text, { alt = false } = {}) {
   let t = spokenNumbers(text);
   t = t.replace(/\bUgh\b/g, 'Uhh-g');
+  // 「That's it」里的 it 在句首重读，常被念成字母 I T；连写成 That'sit 才念对
+  t = t.replace(/\b([Tt]hat)'s it\b/g, "$1'sit");
   if (alt) t = t.replace(/\b([Ii])t\b/g, '$1tt');
   return t;
 }

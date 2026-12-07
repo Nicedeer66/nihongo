@@ -1816,8 +1816,8 @@
   "heard": "Great, I'll take it. Is there anything I need to bring?"
  },
  "s11-21": {
-  "hash": "21f4b36f94c5888c|small.en+pad0.3",
-  "heard": "Hi, you've reached Bella here. Sorry we missed your call. Leave us a message and we'll get back to you soon."
+  "hash": "d3f8e7acb5440093|small.en+pad0.3",
+  "heard": "Hi, you've reached Bella hair. Sorry. We missed your call. Leave us a message and we'll get back to you soon"
  },
  "s11-22": {
   "hash": "b93628a260f32cb2|small.en+pad0.3",
@@ -1840,12 +1840,12 @@
   "heard": "Sorry for the short notice. You can reach me at this number. Thanks."
  },
  "s11-26": {
-  "hash": "83fb0b3e90e0ef83|small.en+pad0.3",
-  "heard": "Hey, I tease Ling, is this a bad time?"
+  "hash": "7a51535196946fe4|small.en+pad0.3",
+  "heard": "Hey, it's Ling. Is this a bad time?"
  },
  "s11-26-a1": {
-  "hash": "342dce66b8f16200|small.en+pad0.3",
-  "heard": "Hey, I teach Ling, do you have a minute?"
+  "hash": "faa21add00dcbb5f|small.en+pad0.3",
+  "heard": "Hey, it's Ling, do you have a minute?"
  },
  "s11-27": {
   "hash": "b8bdc5d27fcd6817|small.en+pad0.3",
@@ -1912,8 +1912,8 @@
   "heard": "Oh, and I am having the carpets clean before you move in."
  },
  "s12-10": {
-  "hash": "c5aa5b00278cb3f8|small.en+pad0.3",
-  "heard": "Great, would you mind putting that in the list, just so we're on the same page?"
+  "hash": "2571eb109c2a2c3c|small.en+pad0.3",
+  "heard": "Great, would you mind putting that in the list just so we're on the same page?"
  },
  "s12-10-a1": {
   "hash": "ed66f8f2c0b448e7|small.en+pad0.3",
@@ -1928,8 +1928,8 @@
   "heard": "It's just a slow drip, but the cabinet underneath is already soaked."
  },
  "s12-13": {
-  "hash": "e4d4e139275324a8|small.en+pad0.3",
-  "heard": "I shut off the valve for now and put a bucket under IT just in case."
+  "hash": "5ed6c5042770cea8|small.en+pad0.3",
+  "heard": "I shut off the valve for now and put a bucket under it, just in case."
  },
  "s12-14": {
   "hash": "105bc752616d1489|small.en+pad0.3",
@@ -2080,8 +2080,8 @@
   "heard": "Hi, there are a few charges on my account that I didn't make."
  },
  "s13-11-a1": {
-  "hash": "c0cd3edd6244f9a1|small.en+pad0.3",
-  "heard": "Hi, I am seeing some charges on my account that were me."
+  "hash": "d3e23d2bb7fd8647|small.en+pad0.3",
+  "heard": "Hi, I'm seeing some charges on my account that weren't me"
  },
  "s13-12": {
   "hash": "c2d811ba144f8a41|small.en+pad0.3",
@@ -2172,8 +2172,8 @@
   "heard": "Hi, I have a question about my bill. Why is it so much higher this month?"
  },
  "s13-26-a1": {
-  "hash": "4a88abc5aac25e1f|small.en+pad0.3",
-  "heard": "Hi, my build looks a lot higher than usual. Can you tell me why?"
+  "hash": "48f8acd0e1bdbd02|small.en+pad0.3",
+  "heard": "Hi, my bill looks a lot higher than usual. Can you tell me why?"
  },
  "s13-27": {
   "hash": "d60e21aaf4e05bb3|small.en+pad0.3",
@@ -2300,8 +2300,8 @@
   "heard": "Exactly. And try to stay away from greasy food and alcohol until we get your results back."
  },
  "s14-19": {
-  "hash": "84567348e0ad5421|small.en+pad0.3",
-  "heard": "Will you calm you with the results or should I make a follow-up appointment?"
+  "hash": "66031a35dd723ca1|small.en+pad0.3",
+  "heard": "Will you call me with the results, or should I make a follow-up appointment?"
  },
  "s14-20": {
   "hash": "4b4ec61bfd4fe022|small.en+pad0.3",
@@ -2332,8 +2332,8 @@
   "heard": "Yes, actually, does this interact with ibuprofen?"
  },
  "s14-26": {
-  "hash": "dc94b89e3aa8b5ec|small.en+pad0.3",
-  "heard": "I'd hold off on ibuprofen for now. It can be hard on your stomach. For pain, tylenol is safe for bed."
+  "hash": "42f8ea46315b1b14|small.en+pad0.3",
+  "heard": "I'd hold off on ibuprofen for now. It can be hard on your stomach. For pain, Tylenol is a safer bet."
  },
  "s14-27": {
   "hash": "ed95a7904594d651|small.en+pad0.3",
@@ -2396,8 +2396,8 @@
   "heard": "Yeah, and it hasn't moved in over a week. Could you double check the shipping address?"
  },
  "s15-09": {
-  "hash": "56bc00f9a47a247a|small.en+pad0.3",
-  "heard": "The address looks right, so it might have got a lost. I can send you a replacement or reform due."
+  "hash": "47e2ac20a5450d9a|small.en+pad0.3",
+  "heard": "The address looks right, so it might have gotten lost. I can send you a replacement or refund you."
  },
  "s15-10": {
   "hash": "c3879814d7b9b2e3|small.en+pad0.3",
@@ -2468,8 +2468,8 @@
   "heard": "The last person I talked to said the same thing, but it's been 10 days."
  },
  "s15-24": {
-  "hash": "9d0b975def2eaa45|small.en+pad0.3",
-  "heard": "You are right. I am sorry. That one's honest. I just refunded the duplicate charge."
+  "hash": "660bb7d534504dc4|small.en+pad0.3",
+  "heard": "You are right, I am sorry. That one's on us. I just refunded the duplicate charge."
  },
  "s15-25": {
   "hash": "e053753b697df0a6|small.en+pad0.3",
@@ -2500,8 +2500,8 @@
   "heard": "Perfect. That's all I needed. Thanks so much for your help."
  },
  "s15-30-a1": {
-  "hash": "5e6c62b265d4b33b|small.en+pad0.3",
-  "heard": "That's IT for me. Thanks for your help, Marcus."
+  "hash": "fbc2496c665fb121|small.en+pad0.3",
+  "heard": "That's it for me. Thanks for your help, Marcus."
  },
  "s16-01": {
   "hash": "c5cd37310ee670b2|small.en+pad0.3",
@@ -2568,8 +2568,8 @@
   "heard": "Want me to give them a nudge? They've been pretty slow lately."
  },
  "s16-15": {
-  "hash": "defef1f3e271303c|small.en+pad0.3",
-  "heard": "That'll be great. As long as I get them by Wednesday, I can still have it done by Friday."
+  "hash": "0bab74bba3c89832|small.en+pad0.3",
+  "heard": "That'd be great. As long as I get them by Wednesday, I can still have it done by Friday."
  },
  "s16-16": {
   "hash": "8762bd3044971ead|small.en+pad0.3",
@@ -2632,8 +2632,8 @@
   "heard": "Yeah, I've got to finish this deck for tomorrow, probably another hour or so."
  },
  "s16-28": {
-  "hash": "a23bac571e515666|small.en+pad0.3",
-  "heard": "You are. That's rough. Well, don't stay too late."
+  "hash": "e5706497acd77e93|small.en+pad0.3",
+  "heard": "Uh, that's rough. Well, don't stay too late."
  },
  "s16-29": {
   "hash": "ef6ed23a9b72ab36|small.en+pad0.3",
@@ -2708,8 +2708,8 @@
   "heard": "Everything smells amazing. Is there anything I can help with?"
  },
  "s17-12": {
-  "hash": "b7e6047b85b44b89|small.en+pad0.3",
-  "heard": "Nope, I've got IT all under control. Just grab a plate and dig in."
+  "hash": "d18b50846f692131|small.en+pad0.3",
+  "heard": "Nope, I've got it all under control. Just grab a plate and dig in."
  },
  "s17-13": {
   "hash": "349015c7a47b65ca|small.en+pad0.3",
@@ -2808,8 +2808,8 @@
   "heard": "Do you guys do free trials? I'd like to try it out before I commit."
  },
  "s18-05-a1": {
-  "hash": "fa51808e4f0244db|small.en+pad0.3",
-  "heard": "Can I get a day pass and try IT out first?"
+  "hash": "7dc94855a239446b|small.en+pad0.3",
+  "heard": "Can I get a day pass and try it out first?"
  },
  "s18-06": {
   "hash": "f293be38cda62fda|small.en+pad0.3",
@@ -2820,8 +2820,8 @@
   "heard": "Hey, mind if I work in with you?"
  },
  "s18-07": {
-  "hash": "343edea36a01736a|small.en+pad0.3",
-  "heard": "I've got one more set and then I tease all yours."
+  "hash": "4e552b3ef2f8888b|small.en+pad0.3",
+  "heard": "I've got one more set, and then it is all yours."
  },
  "s18-08": {
   "hash": "5f01f4584993e871|small.en+pad0.3",
@@ -2856,8 +2856,8 @@
   "heard": "That's exactly who it's for. Just bring a swimsuit, a towel, and goggles if you have them."
  },
  "s18-15": {
-  "hash": "a742f6c327ad4632|small.en+pad0.3",
-  "heard": "If I have to miss a class, is there any way to make IT up?"
+  "hash": "7dc3cc85907c6fa8|small.en+pad0.3",
+  "heard": "If I have to miss a class, is there any way to make it up?"
  },
  "s18-16": {
   "hash": "1809ab0ec2c080e1|small.en+pad0.3",
@@ -2956,8 +2956,8 @@
   "heard": "Oh no! Please tell me you had a spare."
  },
  "s19-08": {
-  "hash": "1e2f1c80199651d2|small.en+pad0.3",
-  "heard": "He did, but none of us had ever changed a tire before."
+  "hash": "8d6e2ccf0d9cfe73|small.en+pad0.3",
+  "heard": "We did, but none of us had ever changed a tire before."
  },
  "s19-08-a1": {
   "hash": "8748f527f7e05adc|small.en+pad0.3",
@@ -2980,8 +2980,8 @@
   "heard": "Don't even ask. It's been one of those mornings."
  },
  "s19-12-a1": {
-  "hash": "d66b63af74c0160e|small.en+pad0.3",
-  "heard": "You don't ask this morning was a total disaster"
+  "hash": "300fcfe8d0f9abda|small.en+pad0.3",
+  "heard": "Uh, don't ask. This morning was a total disaster."
  },
  "s19-13": {
   "hash": "dee39a172a2a2bcc|small.en+pad0.3",
@@ -2992,8 +2992,8 @@
   "heard": "And of course, the bus pulled away right as I got there. I missed it by like 10 seconds."
  },
  "s19-15": {
-  "hash": "82c1e9fc19d4c7f0|small.en+pad0.3",
-  "heard": "You, I hate it when that happens. Well, it can only get better from here, right?"
+  "hash": "8446b9cb99c28952|small.en+pad0.3",
+  "heard": "Ugh, I hate it when that happens. Well, it can only get better from here, right?"
  },
  "s19-16": {
   "hash": "86f8fcba9d67a64a|small.en+pad0.3",
@@ -3004,8 +3004,8 @@
   "heard": "Oh, definitely. The first time Akashir asked how I was doing, I told her my whole life story."
  },
  "s19-18": {
-  "hash": "ad3067c3f6e15853|small.en+pad0.3",
-  "heard": "Oh no, that's adorable. How does she react?"
+  "hash": "444f71ec413a4fe2|small.en+pad0.3",
+  "heard": "Oh no, that's adorable. How did she react?"
  },
  "s19-19": {
   "hash": "cac2d1c5739e14ee|small.en+pad0.3",
@@ -3136,8 +3136,8 @@
   "heard": "Hi, I am here about the bike. Mind if I take it for a quick spin?"
  },
  "s20-12": {
-  "hash": "d179b146145fed98|small.en+pad0.3",
-  "heard": "Sure go for it. It's in great shape. I barely wrote it"
+  "hash": "254f083fd90834b5|small.en+pad0.3",
+  "heard": "Sure, go for it. It's in great shape. I barely wrote it"
  },
  "s20-13": {
   "hash": "87a98a9da609a027|small.en+pad0.3",
@@ -3180,8 +3180,8 @@
   "heard": "Hear me out parking in Manhattan is a nightmare and we'd probably sit in traffic the whole way"
  },
  "s20-20": {
-  "hash": "0975a173dfd41557|small.en+pad0.3",
-  "heard": "Just try this once. If you hate it, we'll drive next time."
+  "hash": "21f58b1995c9022d|small.en+pad0.3",
+  "heard": "Just try it just once, if you hate it E, we'll drive next time."
  },
  "s20-20-a1": {
   "hash": "8c1bce7136947a97|small.en+pad0.3",

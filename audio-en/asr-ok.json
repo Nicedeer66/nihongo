@@ -91,6 +91,14 @@
   "hash": "f3dd044db26bf1b0|small.en+pad0.3",
   "heard": "Oh, thanks, but it's just a short walk. I'll be fine."
  },
+ "s11-26": {
+  "hash": "7a51535196946fe4|small.en+pad0.3",
+  "heard": "Hey, it's Ling. Is this a bad time?"
+ },
+ "s11-26-a1": {
+  "hash": "faa21add00dcbb5f|small.en+pad0.3",
+  "heard": "Hey, it's Ling, do you have a minute?"
+ },
  "s12-07": {
   "hash": "a349c219f5b56e4a|small.en+pad0.3",
   "heard": "It's a 12-month lease and rents due on the first of every month."
@@ -98,6 +106,10 @@
  "s12-09": {
   "hash": "ba61ba8d4e5b97f6|small.en+pad0.3",
   "heard": "Oh, and I am having the carpets clean before you move in."
+ },
+ "s12-10": {
+  "hash": "2571eb109c2a2c3c|small.en+pad0.3",
+  "heard": "Great, would you mind putting that in the list just so we're on the same page?"
  },
  "s12-11": {
   "hash": "1f6a67833c7e281b|small.en+pad0.3",
@@ -178,5 +190,13 @@
  "s20-09": {
   "hash": "538282b1eda53e4f|small.en+pad0.3",
   "heard": "Why don't we do both, one night in the cabin and one night at your hotel?"
+ },
+ "s20-12": {
+  "hash": "254f083fd90834b5|small.en+pad0.3",
+  "heard": "Sure, go for it. It's in great shape. I barely wrote it"
+ },
+ "s20-20": {
+  "hash": "21f58b1995c9022d|small.en+pad0.3",
+  "heard": "Just try it just once, if you hate it E, we'll drive next time."
  }
 }
