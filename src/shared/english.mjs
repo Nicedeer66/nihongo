@@ -59,7 +59,8 @@ function ordinalWords(n) {
   return w.slice(0, -last.length) + ord;
 }
 
-export function ttsTextEn(text, { alt = false } = {}) {
+// 数字、金额、时间、电话号码换成英语读法。设备自带的语音朗读和 DeepSeek 语音合成都用
+function spokenNumbers(text) {
   let t = String(text);
   t = t.replace(/\b911\b/g, 'nine-one-one');
   // 电话号码、卡号这类用短横线隔开的数字，美国人一位一位地念，0 念 oh
@@ -71,12 +72,21 @@ export function ttsTextEn(text, { alt = false } = {}) {
   t = t.replace(/\b\d+\b/g, n => numberWords(+n));
   // “four or five”念快了像 four-oh-five，中间加个逗号停一下
   t = t.replace(/\b(one|two|three|four|five|six|seven|eight|nine|ten) or (one|two|three|four|five|six|seven|eight|nine|ten)\b/g, '$1, or $2');
+  return t;
+}
+
+// 交给 DeepSeek 语音合成的文字。它主要是为中文训练的，碰到短的、看不出语言的写法会自己猜：
+// 「Ugh」常被念成字母 U（听着像 you），写成 Uhh-g 念出来才接近 ugh。
+// alt：备用写法，it 写成 itt，重做几次还念成字母 I T 时用（tools/tts.mjs --alt）。
+export function ttsTextEn(text, { alt = false } = {}) {
+  let t = spokenNumbers(text);
+  t = t.replace(/\bUgh\b/g, 'Uhh-g');
   if (alt) t = t.replace(/\b([Ii])t\b/g, '$1tt');
   return t;
 }
 
 // 设备自带的语音朗读用：只换数字等写法，不用 itt
-export const speechTextEn = text => ttsTextEn(text);
+export const speechTextEn = text => spokenNumbers(text);
 
 export function sameAnswerEn(answer, reference) {
   return normalizeEn(answer) === normalizeEn(reference);

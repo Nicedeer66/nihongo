@@ -103,6 +103,7 @@ def norm(text: str) -> list[str]:
         w = w.strip("'")
         if not w:
             continue
+        w = {"ugh": "uh", "aww": "aw", "mmm": "hmm", "mm": "hmm"}.get(w, w)   # 感叹词的写法不统一
         w = DECADES.get(w, w)
         w = WORD2NUM.get(w, w)
         # 连着的数字合在一起：fourteen twelve → 1412，seven thirty → 730

@@ -3,7 +3,7 @@ import { course, LANG } from './course.mjs';
 import { h, ja, prose, icon, button, rubyNodes } from './dom.mjs';
 import { scenes, sceneById, sentenceById, grammar, grammarById, sentencesWithGrammar } from './data.mjs';
 import { getState, update, card, today, exportJson, importJson, sync, hasRemote } from './store.mjs';
-import { dueList, nextNewGroup, todayCount, sceneProgress, startDaily, startTest, overview, weakness } from './session.mjs';
+import { dueList, nextNewGroup, todayCount, sceneProgress, startDaily, startTest, overview, weakness, getSession, endSession } from './session.mjs';
 import { streak, isMastered, markEasy, unmarkEasy, recallChance } from '../shared/srs.mjs';
 import { typeName } from '../shared/grading.mjs';
 import { plain } from '../shared/ruby.mjs';
@@ -96,6 +96,18 @@ export function todayView(ctx) {
     message = h('p', { class: 'done-msg' }, '全部句子都学过了，今天没有到期的复习。');
   }
 
+  // 上次没做完的练习（比如中途切到别的应用，手机把页面清掉了）
+  const left = getSession();
+  const resume = left && !left.done && h('div', { class: 'card task-card resume-card' },
+    h('div', { class: 'task-row' },
+      h('div', null,
+        h('div', { class: 'task-title' }, '上次的练习还没做完'),
+        h('div', { class: 'sub' }, `${left.kind === 'test' ? `直接考 · ${left.title} · ` : ''}做到第 ${left.i + 1} 项，共 ${left.queue.length} 项`))),
+    button('btn-primary', '接着做', () => ctx.go('#practice', true)),
+    button('btn-quiet center', '不做了', () => { endSession(); ctx.go('#today', true); }));
+  // 有没做完的练习时，“开始”按钮退一步，免得两个一样醒目
+  if (resume && primary) primary.classList.replace('btn-primary', 'btn-outline');
+
   const shown = [];
   const started = scenes.filter(s => { const p = sceneProgress(s); return p.learned > 0 && p.learned < p.total; });
   const fresh = scenes.filter(s => sceneProgress(s).learned === 0);
@@ -106,6 +118,7 @@ export function todayView(ctx) {
       h('div', { class: 'sub' }, `${now.getMonth() + 1}月${now.getDate()}日 周${week}`),
       days > 0 && h('div', { class: 'streak' }, h('span', { class: 'spot' }), `连续 ${days} 天`)),
     h('h1', { class: 'h1' }, '今天的练习'),
+    resume,
     h('div', { class: 'card task-card' }, rows, message, primary, secondary),
     due.length > reviewN && h('p', { class: 'sub pad' }, `另有 ${due.length - reviewN} 句到期的留到明天，免得一次太多。`),
     h('div', { class: 'section-head' }, h('div', { class: 'label' }, '场景'), h('a', { href: '#library', class: 'link' }, '全部场景')),

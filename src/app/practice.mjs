@@ -359,7 +359,7 @@ export function practiceView(ctx) {
     const area = h('textarea', {
       id: 'answer', lang: LANG, class: 'answer-input', rows: '3', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false',
       placeholder: `在这里写${course.langName}`, disabled: ui.busy,
-      onInput: e => { ui.text = e.target.value; submitBtn.disabled = !ui.text.trim(); },
+      onInput: e => { ui.text = e.target.value; submitBtn.disabled = !ui.text.trim(); session.saveDraft(itemKey, ui); },
       onKeydown: e => {
         if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && e.keyCode !== 229) {
           e.preventDefault();
@@ -575,12 +575,14 @@ export function practiceView(ctx) {
     else {
       const s = sentenceById.get(item.sid);
       const key = `${session.i}:${item.sid}`;
-      if (key !== itemKey) { itemKey = key; ui = {}; }
+      // 换了一句就清空画面状态；页面重新打开时从存下的进度里接着来
+      if (key !== itemKey) { itemKey = key; ui = session.draftFor(key) || {}; }
       if (item.mode === 'learn') body = learn(item, s);
       else if (s.type === 'hear') body = listen(item, s);
       else if (ui.phase === 'result') body = result(item, s);
       else body = input(item, s);
     }
+    if (item) session.saveDraft(itemKey, ui);
     root.className = 'practice' + (item && ui.phase === 'result' ? ' wide' : '');
     root.replaceChildren();
     add(root, body);

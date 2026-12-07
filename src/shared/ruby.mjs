@@ -103,9 +103,17 @@ export function speechText(text) {
 // 交给 DeepSeek 语音合成的文字：保持平常带汉字的写法，让模型按上下文念。
 // 实测整句换成假名反而会念错（「…はなんですか」被念成「なに」），带汉字时是对的。
 // 只有数字换成标好的读法（房间号「305」要念「さんまるご」），拉丁字母的词换成片假名。
-// alt：备用写法，汉字词换成标好的读音（带「何」的除外）。个别句子按汉字重做几次还念错时用（tools/tts.mjs --alt）。
+// 有几种常见读法、模型容易挑错的词（TTS_READING），也换成标好的读法：「辛い」会被念成「つらい」，
+// 「十分」会被念成「じゅうぶん」。这类错语音识别查不出来（识别结果还是同样的汉字），只能预先避开。
+// 表里写的是注音标记里的汉字部分，比如 {辛|から}い 写「辛」。往表里加词以后，用到它的句子要重新生成音频。
+// alt：备用写法，汉字词全换成标好的读音（带「何」的除外）。个别句子按汉字重做几次还念错时用（tools/tts.mjs --alt）。
+export const TTS_READING = new Set([
+  '辛', '方', '入', '空', '降', '開', '生', '間', '後', '人気', '上手', '下手', '大人', '金閣寺', '白川郷', '富士山',
+  '最後尾', '番号札', '今日中', '風邪', '風邪薬',
+  '十分', '三十分', '四時', '四時半', '四人', '四日', '四番', '三日', '八日', '一日', '一日中', '五日間', '一人', '二人', '一人暮',
+]);
 export function ttsText(text, { alt = false } = {}) {
-  const useReading = p => p.r && (/[0-9０-９]/.test(p.t) || (alt && !p.t.includes('何')));
+  const useReading = p => p.r && (/[0-9０-９]/.test(p.t) || TTS_READING.has(p.t) || (alt && !p.t.includes('何')));
   let t = parse(text).map(p => (useReading(p) ? p.r : p.t)).join('');
   for (const [latin, katakana] of SPOKEN) t = t.split(latin).join(katakana);
   return t;

@@ -283,6 +283,47 @@ async function staticFlow(browser) {
   assert.equal(st.cards[secondItem.sid].learned, true);
   step('太简单可以跳过，能撤销，也能在“跳过的句子”里恢复');
 
+  // 中途离开：手机把页面清掉以后重新打开，接着做原来那一句，写到一半的答案还在
+  const home = pathToFileURL(join(dist, 'static.html')).href;
+  await page.goto(home + '#library');
+  await page.waitForSelector('h1:has-text("句库")');
+  await page.locator('.scene-row').nth(3).locator('.scene-main').click();
+  await page.click('text=学这个场景');
+  await page.waitForSelector('.stepper');
+  if (await page.locator('.footer >> text=显示原文').count()) await page.click('.footer >> text=显示原文');
+  await page.click('.footer >> text=显示意思');
+  await page.click('.footer .btn-primary');
+  const before = await current(page);
+  assert.equal(before.i, 1);
+  await page.reload();
+  await page.waitForSelector('.stepper');
+  assert.deepEqual(await current(page), before, '刷新后还在原来那一句');
+  await page.goto(home);
+  await page.waitForSelector('.resume-card');
+  assert.match(await page.locator('.resume-card').innerText(), new RegExp(`做到第 2 项，共 ${before.total} 项`));
+  await shot(page, 'today-resume');
+  await page.click('.resume-card >> text=接着做');
+  await page.waitForSelector('.stepper');
+  assert.deepEqual(await current(page), before, '从今日页接着做');
+  await learnGroup(page);
+  while (byId.get((await current(page)).sid).type !== 'say') await answerItem(page, 'right');
+  await page.fill('#answer', 'とちゅうまで');
+  await page.reload();
+  await page.waitForSelector('#answer');
+  assert.equal(await page.inputValue('#answer'), 'とちゅうまで', '写到一半的答案还在');
+  await page.click('.actions >> text=提交');
+  await page.waitForSelector('.result-grid');
+  await page.reload();
+  await page.waitForSelector('.result-grid');
+  assert.match(await page.locator('.result-grid').innerText(), /とちゅうまで/, '批改结果还在');
+  await page.click('.topbar .icon-btn');
+  await page.waitForSelector('text=今天的练习');
+  assert.equal(await page.locator('.resume-card').count(), 0, '退出练习后不再提示接着做');
+  await page.reload();
+  await page.waitForSelector('text=今天的练习');
+  assert.equal(await page.locator('.resume-card').count(), 0);
+  step('中途离开后重新打开，接着做原来那一句，答案和批改结果还在');
+
   assert.deepEqual(problems, []);
   await context.close();
 }

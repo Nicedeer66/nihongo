@@ -6,7 +6,7 @@ import { plain, kana, parse, checkMarkup, hasBareKanji, jaSegments, sameAnswer, 
 import { W, MAX_INTERVAL, schedule, emptyCard, addDays, daysBetween, isDue, isMastered, streak, nextReviewText, markEasy, unmarkEasy, memoryOf, recallChance } from '../src/shared/srs.mjs';
 import { emptyState, sanitizeState, mergeState } from '../src/shared/merge.mjs';
 import { parseGrade } from '../src/shared/grading.mjs';
-import { sameAnswerEn, normalizeEn, ttsTextEn, ERROR_TYPES_EN } from '../src/shared/english.mjs';
+import { sameAnswerEn, normalizeEn, ttsTextEn, speechTextEn, ERROR_TYPES_EN } from '../src/shared/english.mjs';
 import { getCourse } from '../src/shared/course.mjs';
 
 const REF = 'クレジットカードで{払|はら}えますか。';
@@ -63,6 +63,8 @@ test('语音合成文字：保持汉字，只有数字换成读法，拉丁字�
   assert.equal(ttsText('{305|さんまるご}{号室|ごうしつ}です。'), 'さんまるご号室です。');
   assert.equal(ttsText('Suicaを{一枚|いちまい}ください。'), 'スイカを一枚ください。');
   assert.equal(ttsText('{金閣寺|きんかくじ}は{何|なん}{番|ばん}ですか。', { alt: true }), 'きんかくじは何ばんですか。');
+  assert.equal(ttsText('これは{辛|から}いですか。'), 'これはからいですか。');
+  assert.equal(ttsText('{十分|じゅっぷん}{前|まえ}に{来|き}てください。'), 'じゅっぷん前に来てください。');
 });
 
 test('复习安排（FSRS）：新学的句子不管对错明天再考，之后答对间隔越拉越长', () => {
@@ -267,6 +269,8 @@ test('英语答案比对：大小写、标点、缩写不影响，意思不同�
   assert.equal(ttsTextEn('Room 1412 is fine.'), 'Room fourteen twelve is fine.');
   // 数字一律写成英语单词，不然语音合成会念成中文（Terminal 2 念成“二”）
   assert.equal(ttsTextEn('How do I get to Terminal 2 from here?'), 'How do I get to Terminal two from here?');
+  assert.equal(ttsTextEn("Ugh, that's rough."), "Uhh-g, that's rough.");
+  assert.equal(speechTextEn("Ugh, it's 2 o'clock."), "Ugh, it's two o'clock.");
   assert.equal(ttsTextEn('Take the 7 to Grand Central, then switch to the uptown 4 or 5.'),
     'Take the seven to Grand Central, then switch to the uptown four, or five.');
   assert.equal(ttsTextEn("From 6:30 to 10, or 7:05, or 9:00."), "From six thirty to ten, or seven oh five, or nine o'clock.");
